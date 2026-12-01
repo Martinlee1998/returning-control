@@ -61,6 +61,7 @@ def table_inputs(work):
     native = load(work / "native_primary.json")
     native["reset_controls"] = load(work / "native_reset_controls.json")
     native["secondary"] = load(work / "native_secondary.json")
+    timing = read_gz(HERE / "native_development/timing_development/EXPECTED.json.gz")["analysis"]
     return dict(
         primary_scone=primary,
         external_return=external_rows,
@@ -72,6 +73,13 @@ def table_inputs(work):
         expert_margin_sensitivity={margin: cell["equal_fit_mean"]
                                    for margin, cell in margins["per_margin"].items()},
         native_interactive=native,
+        native_public_state_development=load(work / "native_development.json"),
+        native_timing_pilot=load(work / "native_timing_pilot.json"),
+        native_timing_development=dict(
+            raw=timing["raw"],
+            calibrated={scorer: {risk: panel["pooled"] for risk, panel in populations.items()}
+                        for scorer, populations in timing["calibrated"].items()},
+        ),
     )
 
 
@@ -116,6 +124,23 @@ def replay_revisions(work, refit):
     assert (work / "native_secondary_tables.md").read_text(encoding="utf-8") == (
         native / "SECONDARY_TABLES_WITH_CONTROLS.md").read_text(encoding="utf-8")
     print("Independent ALFWorld primary, reset controls, tolerances and task-family replays verified.")
+    run(HERE / "native_development/verify.py", work, work / "native_development.json")
+    print("All 120 public-state handback development cells and complete policy bills verified.")
+    run(HERE / "native_development/burst_veto/verify.py", work, log_name="native_burst_veto")
+    print("Single-burst veto predictions, native labels, all 54 policy cells and acquisition unions verified.")
+    run(HERE / "native_development/acquisition/verify.py", work, log_name="native_acquisition")
+    run(HERE / "native_development/learning_budget/verify.py", work,
+        "--veto-evidence", HERE / "native_development/burst_veto",
+        "--acquisition", HERE / "native_development/acquisition", log_name="native_learning_budget")
+    print("Exact ordered acquisition and all 150 nested learning-budget policy cells verified.")
+    run(HERE / "native_development/timing_pilot/verify.py", work,
+        "--formal", native / "FORMAL_TASKS.jsonl.gz",
+        "--veto", HERE / "native_development/burst_veto",
+        "--output", work / "native_timing_pilot.json", log_name="native_timing_pilot")
+    print("The 96-task timing pilot, weighted comparisons, exact anchors and frozen veto transfer verified.")
+    run(HERE / "native_development/timing_development/verify.py", work,
+        log_name="native_timing_development")
+    print("All 736 timing tasks, 90 calibrated cells, 450 accounts and permanent mixtures verified.")
     if refit:
         run(HERE / "scone/fair_rankers/verify.py", work, "--refit", log_name="ranker_refit")
         fitted = work / "external_refit.json.gz"

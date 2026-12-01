@@ -1,0 +1,9 @@
+{
+  "frozen_gate": 0.12550677366639795,
+  "counts": {
+    "fit_checked": 60,
+    "fit_triggered": 35,
+    "population_checked": 1463,
+    "population_triggered": 877
+  }
+}

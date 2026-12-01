@@ -1,0 +1,112 @@
+{
+  "736": {
+    "best_permanent": {
+      "first": "P2",
+      "second": "P4",
+      "weight_second": 0.7704248366013072,
+      "wins": 406.8169934640523,
+      "base": 18151.143790849674,
+      "expert": 2240.0
+    },
+    "R2": {
+      "wins": 423.0,
+      "base": 19164.0,
+      "expert": 2240.0
+    },
+    "completion_rate_difference": 0.021987780619494156,
+    "paired_resampled_95": [
+      -0.004308520700167157,
+      0.04094235843123932
+    ],
+    "bootstrap_feasible_draws": 5000,
+    "receiver_calls_difference": 1012.8562091503263
+  },
+  "800": {
+    "best_permanent": {
+      "first": "P2",
+      "second": "P4",
+      "weight_second": 0.7663725490196079,
+      "wins": 442.0161977834612,
+      "base": 19740.040068201193,
+      "expert": 2429.391304347826
+    },
+    "R2": {
+      "wins": 459.78260869565213,
+      "base": 20755.130434782608,
+      "expert": 2429.391304347826
+    },
+    "completion_rate_difference": 0.02220801364023863,
+    "paired_resampled_95": [
+      -0.004094180488229349,
+      0.04113912004118857
+    ],
+    "bootstrap_feasible_draws": 5000,
+    "receiver_calls_difference": 1015.0903665814149
+  },
+  "5000": {
+    "best_permanent": {
+      "first": "P2",
+      "second": "P4",
+      "weight_second": 0.7272274509803924,
+      "wins": 2751.9639812446717,
+      "base": 124011.35826939472,
+      "expert": 14858.195652173914
+    },
+    "R2": {
+      "wins": 2873.641304347826,
+      "base": 125173.06521739131,
+      "expert": 14858.195652173914
+    },
+    "completion_rate_difference": 0.024335464620630864,
+    "paired_resampled_95": [
+      -0.0016372731167678975,
+      0.0430931333970993
+    ],
+    "bootstrap_feasible_draws": 5000,
+    "receiver_calls_difference": 1161.7069479965867
+  },
+  "10000": {
+    "best_permanent": {
+      "first": "P2",
+      "second": "P4",
+      "weight_second": 0.7234993464052291,
+      "wins": 5501.901818698494,
+      "base": 248143.87993748224,
+      "expert": 29654.391304347828
+    },
+    "R2": {
+      "wins": 5747.282608695652,
+      "base": 249480.13043478262,
+      "expert": 29654.391304347828
+    },
+    "completion_rate_difference": 0.024538078999715798,
+    "paired_resampled_95": [
+      -0.0013829304463635385,
+      0.04330277625811827
+    ],
+    "bootstrap_feasible_draws": 5000,
+    "receiver_calls_difference": 1336.2504973003815
+  },
+  "20000": {
+    "best_permanent": {
+      "first": "P2",
+      "second": "P4",
+      "weight_second": 0.7216352941176473,
+      "wins": 11001.77749360614,
+      "base": 496408.92327365733,
+      "expert": 59246.782608695656
+    },
+    "R2": {
+      "wins": 11494.565217391304,
+      "base": 498094.26086956525,
+      "expert": 59246.782608695656
+    },
+    "completion_rate_difference": 0.02463938618925822,
+    "paired_resampled_95": [
+      -0.0012557591111611965,
+      0.04340782868236079
+    ],
+    "bootstrap_feasible_draws": 5000,
+    "receiver_calls_difference": 1685.337595907913
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "counts": {
+    "actionable_handback": 1523,
+    "parsed_goal": 1523,
+    "no_first_entry": 109,
+    "first_expert_terminal": 32
+  },
+  "samples": [
+    {
+      "task": "c902f21bed462cc1",
+      "step": 3,
+      "entry": 2,
+      "common_probe_physical_id": 38,
+      "common_expert_physical_id": 37,
+      "choice": 28,
+      "prefix_length": 3,
+      "proposal": "go to coffeemachine 1",
+      "score": 0.14238965898063283,
+      "repeat": false,
+      "goal": "put a clean mug in coffeemachine.",
+      "last_common_step": {
+        "action": "open drawer 1",
+        "observation": "You open the drawer 1. The drawer 1 is open. In it, you see a fork 1."
+      },
+      "current_menu_size": 56,
+      "verified_arms": [
+        "reference",
+        "permanent",
+        "reentry"
+      ]
+    },
+    {
+      "task": "c1fec04cd8bdf324",
+      "step": 6,
+      "entry": 5,
+      "common_probe_physical_id": 78,
+      "common_expert_physical_id": 75,
+      "choice": 14,
+      "prefix_length": 6,
+      "proposal": "use desklamp 1",
+      "score": 0.02591766705946652,
+      "repeat": false,
+      "goal": "look at alarmclock under the desklamp.",
+      "last_common_step": {
+        "action": "go to shelf 2",
+        "observation": "You arrive at shelf 2. On the shelf 2, you see a alarmclock 2, a alarmclock 1, and a desklamp 1."
+      },
+      "current_menu_size": 15,
+      "verified_arms": [
+        "reference",
+        "permanent",
+        "reentry"
+      ]
+    },
+    {
+      "task": "f5b04da32ab74e59",
+      "step": 8,
+      "entry": 7,
+      "common_probe_physical_id": 116,
+      "common_expert_physical_id": 103,
+      "choice": 5,
+      "prefix_length": 8,
+      "proposal": "go to cabinet 4",
+      "score": 0.05872182941301918,
+      "repeat": false,
+      "goal": "put a clean knife in drawer.",
+      "last_common_step": {
+        "action": "open drawer 1",
+        "observation": "You open the drawer 1. The drawer 1 is open. In it, you see a spatula 1."
+      },
+      "current_menu_size": 25,
+      "verified_arms": [
+        "reference",
+        "permanent",
+        "reentry"
+      ]
+    },
+    {
+      "task": "b64224e56fd3fcf2",
+      "step": 8,
+      "entry": 7,
+      "common_probe_physical_id": 117,
+      "common_expert_physical_id": 104,
+      "choice": 39,
+      "prefix_length": 8,
+      "proposal": "open cabinet 3",
+      "score": 0.05467130633649675,
+      "repeat": false,
+      "goal": "put a clean pan in countertop.",
+      "last_common_step": {
+        "action": "go to cabinet 3",
+        "observation": "You arrive at cabinet 3. The cabinet 3 is closed."
+      },
+      "current_menu_size": 40,
+      "verified_arms": [
+        "reference",
+        "permanent",
+        "reentry"
+      ]
+    },
+    {
+      "task": "d04e11c85d237e52",
+      "step": 7,
+      "entry": 6,
+      "common_probe_physical_id": 97,
+      "common_expert_physical_id": 89,
+      "choice": 0,
+      "prefix_length": 7,
+      "proposal": "examine sinkbasin 1",
+      "score": 0.021322179970415744,
+      "repeat": true,
+      "goal": "clean some cloth and put it in drawer.",
+      "last_common_step": {
+        "action": "examine sinkbasin 1",
+        "observation": "On the sinkbasin 1, you see a sink 1."
+      },
+      "current_menu_size": 18,
+      "verified_arms": [
+        "reference",
+        "permanent",
+        "reentry"
+      ]
+    }
+  ]
+}

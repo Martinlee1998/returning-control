@@ -1,0 +1,7 @@
+# Economical acquisition replay
+
+Run `python verify.py --veto-evidence PATH`, where PATH is the released veto portable directory containing `evidence.jsonl.gz` and `features.jsonl.gz`. The default sibling layout is `../burst_veto`. Python's standard library suffices.
+
+The two shared files contain native arm wins and logical calls, room bands and training roles, the frozen veto's predictions, and role-specific receipt numbers remapped separately within each task. This directory adds the frozen 928-task score orders, counts of calls through the common receiver probe and original experiment roles. The 800-task first-handback scores come from the shared feature file. Inputs contain no original physical receipt identifiers or model prompts. Task IDs join the tables.
+
+The verifier reproduces 184 policy/fold/risk comparisons with unchanged cutoffs and deployments and 460 acquisition accounts. These include the five original 800-calibration/800-evaluation accounting variants (full pairing for both risk populations, reference-first for both, and marginal prefix-first), fitted scores on the 928-task training bank and veto controls using the 128+800 allocation. The full-pair original cost includes the historical common 64-task acquisition; the sufficient schedules charge the original sample-size planning and any trigger fitting actually needed. Fitted-domain workload projections hold observed rates fixed and do not provide confirmatory evidence at a new calibration size.

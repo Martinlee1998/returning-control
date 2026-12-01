@@ -1,0 +1,156 @@
+{
+  "strata": {
+    "eligible_no_marker": {
+      "sample_n": 20,
+      "frame_n": 600
+    },
+    "ineligible_at_1": {
+      "sample_n": 8,
+      "frame_n": 44
+    },
+    "ready_at_1": {
+      "sample_n": 20,
+      "frame_n": 139
+    },
+    "ready_at_2": {
+      "sample_n": 24,
+      "frame_n": 71
+    },
+    "ready_at_4": {
+      "sample_n": 24,
+      "frame_n": 74
+    }
+  },
+  "sampling_seed": 202612010201,
+  "native_validation": {
+    "complete": true,
+    "rows": 384,
+    "tasks": 96,
+    "native_steps": 9986,
+    "ledger_rows_by_role": {
+      "base": 2971,
+      "expert": 87
+    },
+    "api_known_usd": 0.0365484,
+    "api_unknown_reservations": 0
+  },
+  "logical_by_source_role": {
+    "formal_base": 5055,
+    "formal_expert": 1118,
+    "pilot_base": 4503,
+    "pilot_expert": 90
+  },
+  "acquisition": {
+    "base": {
+      "ledger_rows": 2971,
+      "predispatch_input_limit": 0,
+      "requests_with_dispatch_artifact": 2971,
+      "status_ok": 2971
+    },
+    "expert": {
+      "ledger_rows": 87,
+      "predispatch_input_limit": 0,
+      "requests_with_dispatch_artifact": 87,
+      "status_ok": 87
+    }
+  },
+  "distinct": {
+    "formal_base": 1972,
+    "formal_expert": 410,
+    "pilot_base": 2971,
+    "pilot_expert": 87
+  },
+  "fallback_counts": {
+    "reference_terminal_or_policy_failure_before_release": 20,
+    "original_ineligibility": 32
+  },
+  "settled_dispatch_nanodollars": [
+    316800,
+    319800,
+    323700,
+    328800,
+    328800,
+    334200,
+    340200,
+    342300,
+    342300,
+    343800,
+    346800,
+    346800,
+    348000,
+    348600,
+    349200,
+    351000,
+    354000,
+    355200,
+    356400,
+    360600,
+    363000,
+    369900,
+    370500,
+    370800,
+    375600,
+    377700,
+    381300,
+    382200,
+    383400,
+    384900,
+    385800,
+    387300,
+    387900,
+    388500,
+    388800,
+    393000,
+    393300,
+    393900,
+    401100,
+    402900,
+    403500,
+    405000,
+    407100,
+    407400,
+    408900,
+    411600,
+    412500,
+    413400,
+    419100,
+    419700,
+    421200,
+    426000,
+    426000,
+    427500,
+    428100,
+    428400,
+    428400,
+    428700,
+    431400,
+    432300,
+    436500,
+    437100,
+    438900,
+    443400,
+    444300,
+    446400,
+    447900,
+    449100,
+    449400,
+    453600,
+    455100,
+    460200,
+    461700,
+    465000,
+    516000,
+    525000,
+    534300,
+    544800,
+    547200,
+    550200,
+    550800,
+    558300,
+    562200,
+    590700,
+    595800,
+    638700,
+    640500
+  ]
+}

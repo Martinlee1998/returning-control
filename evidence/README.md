@@ -12,7 +12,7 @@ The replay uses Python 3.10 or later and NumPy. It works offline with the distri
 python -B evidence/reproduce.py --output-dir replay
 ~~~
 
-The original replay scripts are preserved where possible. The portable entry point uses the numerical inputs to the manuscript figures.
+The original replay scripts are preserved where possible. The portable entry point uses the numeric inputs to the figures. The four manuscript figure PDFs are separate from this directory.
 
 | Evidence | Replay or saved outputs |
 |---|---|
@@ -25,10 +25,11 @@ The original replay scripts are preserved where possible. The portable entry poi
 | First-call allocation | [uniform_entry](scone/uniform_entry/) contains the exact uniform lottery records. [entry_granularity](entry_granularity/) reconstructs the nested two-, four- and eight-task comparisons from the same immediate-return branches. |
 | Household comparisons | [alfworld](alfworld/) contains paired records on 134 official and 96 additional tasks, wait-cap comparisons, and bounds for the incomplete assignment support. [public_receiver](alfworld/public_receiver/) includes the frozen program's decision code and a recorded native action fixture. |
 | Independent native ALFWorld study | [native_interactive](native_interactive/) contains the 64 fitting, 800 calibration and 800 evaluation task records, logical role-specific bills, frozen sources and native verification receipts. The replay reconstructs the primary cutoffs and crossovers, both 800-task reset controls, and the tolerance and six-family analyses. |
+| Public-state and timed native handback development | [native_development](native_development/) contains public inputs and frozen scores, the learned-return and budget studies, ordered acquisition accounts, the 96-task timing pilot and 2,208 new native paths on 736 historical tasks. The replay checks original outcomes, thresholds, complete costs and budget-matched permanent controls. |
 | Data provenance and endpoints | [audit](audit/) contains the margin-development panel, canonical identifier mapping, compact source signatures, and the strict endpoint audit. The replay also checks the program's public-inspection coverage against both household cohorts. |
 | Secondary measurements | [secondary](secondary/) preserves archived timing, model-size and ensemble counts. |
 
-For an optional local refit of the learned comparisons, use Python 3.11 or later, install scikit-learn 1.9.1 and run
+For an optional local refit of the learned comparisons, install scikit-learn 1.9.1 and run
 
 ~~~sh
 python -B evidence/reproduce.py --refit
@@ -36,7 +37,7 @@ python -B evidence/reproduce.py --refit
 
 The refit repeats the training-only folds, posterior sampling, policy selection and first-loss calibration using the distributed numerical records. It includes the original forest recipe for the three added listeners. The optional full source-split verifier accepts the twelve pinned upstream public SCONE TSVs. The default replay verifies their compact signatures and archived split assignments without downloading the original text or state files. [Full source-split verifier](scone/source_split/README.md)
 
-This supplement replays recorded actions, branch outcomes and model scores. The strict endpoint audit checks projected native labels and recorded boundary-case action masks. Timing and native-execution receipts describe the original environment. Re-executing the original language models, simulators or listener training requires upstream software, corpus releases and the original experiment environment. The numerical replay code is included here. The original native collector source and its runtime notes are in [the native experiment directory](../experiments/native_alfworld/). Original third-party data and software remain subject to their respective upstream terms.
+This supplement replays recorded actions, branch outcomes and model scores. The strict endpoint audit checks projected native labels and recorded boundary-case action masks. Timing and native-execution receipts describe the original environment. Re-executing the original language models, simulators or listener training requires upstream software, corpus releases and the original experiment environment. The [public repository](https://github.com/Martinlee1998/returning-control) contains the numerical evidence, offline replay code and native ALFWorld source snapshots. From the repository root, run `python reproduce.py --output-dir replay`. Original third-party data and software remain subject to their respective upstream terms.
 
 The restart stress varies the probability of selecting the other legal candidate after returning control and consulting again. It uses recorded native continuations under an imposed substitution rule. The rates describe the simulation. The native ordering audit uses the original actions and outcomes.
 

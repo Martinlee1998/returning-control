@@ -1,0 +1,16 @@
+{
+  "totals": {
+    "base_formal_logical_calls": 35240,
+    "expert_formal_logical_calls": 5625,
+    "paths": 2208,
+    "native_actions_receipt_checked": 57655,
+    "base_development_logical_calls": 20654,
+    "expert_development_logical_calls": 371
+  },
+  "reachable_paths": {
+    "k2": 1242,
+    "k4": 576
+  },
+  "expected_paths": 2208,
+  "complete": true
+}

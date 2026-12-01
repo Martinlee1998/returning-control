@@ -1,0 +1,3304 @@
+{
+  "raw_heldout_burst": {
+    "tasks": 736,
+    "candidates": 377,
+    "native_positive": 75,
+    "native_negative": 14,
+    "native_neutral": 288,
+    "accept": 310,
+    "reject": 67,
+    "accepted_rescues": 70,
+    "accepted_spoils": 10,
+    "rejected_rescues": 5,
+    "avoided_spoils": 4,
+    "rejected_ref_win_rescues": 3,
+    "avoided_ref_win_spoils": 2,
+    "success_delta_vs_always_buy": -1,
+    "expert_calls_saved_vs_always_buy": 194,
+    "receiver_calls_saved_vs_always_buy": -139,
+    "accepted_rooms": 61,
+    "branches": {
+      "permanent": {
+        "wins": 353,
+        "calls": {
+          "base": 20962,
+          "expert": 658
+        }
+      },
+      "reentry": {
+        "wins": 414,
+        "calls": {
+          "base": 18713,
+          "expert": 1680
+        }
+      },
+      "veto_reentry": {
+        "wins": 413,
+        "calls": {
+          "base": 18852,
+          "expert": 1486
+        }
+      }
+    }
+  },
+  "cells": [
+    {
+      "risk": "marginal",
+      "band": 0,
+      "policies": {
+        "P/P": {
+          "admit": 1,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4663,
+            "expert": 1557
+          },
+          "training_total": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82820.93507627083,
+              "expert": 15604.798536930048
+            },
+            "5000": {
+              "base": 162758.0779334137,
+              "expert": 42296.227108358624
+            },
+            "10000": {
+              "base": 257921.34323953616,
+              "expert": 74071.73731244025
+            },
+            "20000": {
+              "base": 448247.87385178107,
+              "expert": 137622.75772060352
+            }
+          },
+          "cutoff": {
+            "n": 428,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        },
+        "V/P": {
+          "admit": 3,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4663,
+            "expert": 1548
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 17340,
+            "expert": 3419
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 84975.66827382683,
+              "expert": 16542.365975310695
+            },
+            "5000": {
+              "base": 164912.8111309697,
+              "expert": 43079.50883245355
+            },
+            "10000": {
+              "base": 260076.07643709215,
+              "expert": 74671.34556714744
+            },
+            "20000": {
+              "base": 450402.60704933706,
+              "expert": 137855.0190365352
+            }
+          },
+          "cutoff": {
+            "n": 428,
+            "rank": 2,
+            "losses": 65,
+            "cutoff": [
+              0.06746611167545889
+            ]
+          }
+        },
+        "V/V": {
+          "admit": 7,
+          "wins": 153,
+          "ref_losses": 0,
+          "ref_failure_gains": 1,
+          "calls": {
+            "base": 4683,
+            "expert": 1540
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 17340,
+            "expert": 3419
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82592.97439627581,
+              "expert": 17335.2435263311
+            },
+            "5000": {
+              "base": 162872.97439627582,
+              "expert": 43735.243526331105
+            },
+            "10000": {
+              "base": 258444.40296770437,
+              "expert": 75163.81495490253
+            },
+            "20000": {
+              "base": 449587.2601105615,
+              "expert": 138020.95781204538
+            }
+          },
+          "cutoff": {
+            "n": 428,
+            "rank": 2,
+            "losses": 65,
+            "cutoff": [
+              0.060837120597124726
+            ]
+          }
+        },
+        "P/V": {
+          "admit": 4,
+          "wins": 153,
+          "ref_losses": 0,
+          "ref_failure_gains": 1,
+          "calls": {
+            "base": 4704,
+            "expert": 1545
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 85020.81262729125,
+              "expert": 16709.614863460658
+            },
+            "5000": {
+              "base": 165660.81262729125,
+              "expert": 43195.32914917494
+            },
+            "10000": {
+              "base": 261660.81262729125,
+              "expert": 74725.9413940729
+            },
+            "20000": {
+              "base": 453660.81262729125,
+              "expert": 137787.16588386882
+            }
+          },
+          "cutoff": {
+            "n": 428,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.0470150706286829
+            ]
+          }
+        },
+        "V/Pmask": {
+          "admit": 1,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4663,
+            "expert": 1557
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 87334.93507627083,
+              "expert": 15929.798536930048
+            },
+            "5000": {
+              "base": 167272.0779334137,
+              "expert": 42621.227108358624
+            },
+            "10000": {
+              "base": 262435.34323953616,
+              "expert": 74396.73731244025
+            },
+            "20000": {
+              "base": 452761.87385178107,
+              "expert": 137947.75772060352
+            }
+          },
+          "cutoff": {
+            "n": 428,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        },
+        "R/P": {
+          "admit": 3,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4663,
+            "expert": 1548
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 17197,
+            "expert": 3539
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80320.67438380647,
+              "expert": 16418.885323579532
+            },
+            "5000": {
+              "base": 160257.81724094934,
+              "expert": 42956.028180722395
+            },
+            "10000": {
+              "base": 255421.0825470718,
+              "expert": 74547.86491541627
+            },
+            "20000": {
+              "base": 445747.6131593167,
+              "expert": 137731.53838480404
+            }
+          },
+          "cutoff": {
+            "n": 428,
+            "rank": 2,
+            "losses": 65,
+            "cutoff": [
+              0.06746611167545889
+            ]
+          }
+        },
+        "R/R": {
+          "admit": 6,
+          "wins": 153,
+          "ref_losses": 0,
+          "ref_failure_gains": 1,
+          "calls": {
+            "base": 4682,
+            "expert": 1542
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 17197,
+            "expert": 3539
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 77676.71520013301,
+              "expert": 17331.29348684484
+            },
+            "5000": {
+              "base": 157939.57234299014,
+              "expert": 43765.57920113055
+            },
+            "10000": {
+              "base": 253490.5927511534,
+              "expert": 75234.9669562326
+            },
+            "20000": {
+              "base": 444592.6335674799,
+              "expert": 138173.74246643667
+            }
+          },
+          "cutoff": {
+            "n": 428,
+            "rank": 2,
+            "losses": 65,
+            "cutoff": [
+              0.05804850726321486
+            ]
+          }
+        },
+        "P/R": {
+          "admit": 4,
+          "wins": 153,
+          "ref_losses": 0,
+          "ref_failure_gains": 1,
+          "calls": {
+            "base": 4704,
+            "expert": 1545
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80340.81262729125,
+              "expert": 16503.614863460658
+            },
+            "5000": {
+              "base": 160980.81262729125,
+              "expert": 42989.32914917494
+            },
+            "10000": {
+              "base": 256980.81262729125,
+              "expert": 74519.9413940729
+            },
+            "20000": {
+              "base": 448980.81262729125,
+              "expert": 137581.16588386882
+            }
+          },
+          "cutoff": {
+            "n": 428,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.052040583189500986
+            ]
+          }
+        },
+        "R/Pmask": {
+          "admit": 1,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4663,
+            "expert": 1557
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82912.93507627083,
+              "expert": 15610.798536930048
+            },
+            "5000": {
+              "base": 162850.0779334137,
+              "expert": 42302.227108358624
+            },
+            "10000": {
+              "base": 258013.34323953616,
+              "expert": 74077.73731244025
+            },
+            "20000": {
+              "base": 448339.87385178107,
+              "expert": 137628.75772060352
+            }
+          },
+          "cutoff": {
+            "n": 428,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        }
+      }
+    },
+    {
+      "risk": "marginal",
+      "band": 1,
+      "policies": {
+        "P/P": {
+          "admit": 4,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4940,
+            "expert": 1567
+          },
+          "training_total": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 83278.24473203915,
+              "expert": 15592.42475526796
+            },
+            "5000": {
+              "base": 167619.7081466733,
+              "expert": 42346.08329185333
+            },
+            "10000": {
+              "base": 268026.21221171395,
+              "expert": 74195.6767877883
+            },
+            "20000": {
+              "base": 468839.2203417953,
+              "expert": 137894.86377965822
+            }
+          },
+          "cutoff": {
+            "n": 421,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        },
+        "V/P": {
+          "admit": 10,
+          "wins": 145,
+          "ref_losses": 1,
+          "ref_failure_gains": 1,
+          "calls": {
+            "base": 4978,
+            "expert": 1544
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 16829,
+            "expert": 3455
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 85161.5362535258,
+              "expert": 16578.954537912727
+            },
+            "5000": {
+              "base": 170151.78015596484,
+              "expert": 42939.93014766882
+            },
+            "10000": {
+              "base": 271330.6419445827,
+              "expert": 74322.04396880703
+            },
+            "20000": {
+              "base": 473688.36552181846,
+              "expert": 137086.27161108344
+            }
+          },
+          "cutoff": {
+            "n": 421,
+            "rank": 2,
+            "losses": 61,
+            "cutoff": [
+              0.07029387276308652
+            ]
+          }
+        },
+        "V/V": {
+          "admit": 7,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4945,
+            "expert": 1561
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 16829,
+            "expert": 3455
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82606.21918035507,
+              "expert": 17453.239090758256
+            },
+            "5000": {
+              "base": 167033.04844864775,
+              "expert": 44104.458602953375
+            },
+            "10000": {
+              "base": 267541.1785299486,
+              "expert": 75832.10087937614
+            },
+            "20000": {
+              "base": 468557.4386925502,
+              "expert": 139287.38543222166
+            }
+          },
+          "cutoff": {
+            "n": 421,
+            "rank": 2,
+            "losses": 61,
+            "cutoff": [
+              0.060837120597124726
+            ]
+          }
+        },
+        "P/V": {
+          "admit": 6,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4944,
+            "expert": 1561
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 85357.25286212045,
+              "expert": 16716.91256014601
+            },
+            "5000": {
+              "base": 169767.00895968144,
+              "expert": 43368.13207234113
+            },
+            "10000": {
+              "base": 270254.8138377302,
+              "expert": 75095.7743487639
+            },
+            "20000": {
+              "base": 471230.4235938278,
+              "expert": 138551.05890160942
+            }
+          },
+          "cutoff": {
+            "n": 421,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.0470150706286829
+            ]
+          }
+        },
+        "V/Pmask": {
+          "admit": 4,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4940,
+            "expert": 1567
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 87792.24473203915,
+              "expert": 15917.42475526796
+            },
+            "5000": {
+              "base": 172133.7081466733,
+              "expert": 42671.08329185333
+            },
+            "10000": {
+              "base": 272540.21221171395,
+              "expert": 74520.6767877883
+            },
+            "20000": {
+              "base": 473353.2203417953,
+              "expert": 138219.86377965822
+            }
+          },
+          "cutoff": {
+            "n": 421,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        },
+        "R/P": {
+          "admit": 10,
+          "wins": 145,
+          "ref_losses": 1,
+          "ref_failure_gains": 1,
+          "calls": {
+            "base": 4978,
+            "expert": 1544
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 16727,
+            "expert": 3525
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80573.0056412809,
+              "expert": 16374.24025219844
+            },
+            "5000": {
+              "base": 165563.24954371992,
+              "expert": 42735.21586195454
+            },
+            "10000": {
+              "base": 266742.11133233784,
+              "expert": 74117.32968309274
+            },
+            "20000": {
+              "base": 469099.83490957355,
+              "expert": 136881.55732536915
+            }
+          },
+          "cutoff": {
+            "n": 421,
+            "rank": 2,
+            "losses": 61,
+            "cutoff": [
+              0.07029387276308652
+            ]
+          }
+        },
+        "R/R": {
+          "admit": 10,
+          "wins": 144,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4986,
+            "expert": 1541
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 16727,
+            "expert": 3525
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 77893.02190144351,
+              "expert": 17296.484154637466
+            },
+            "5000": {
+              "base": 163019.85116973618,
+              "expert": 43606.24025219845
+            },
+            "10000": {
+              "base": 264361.31458437035,
+              "expert": 74927.37846358056
+            },
+            "20000": {
+              "base": 467044.2414136387,
+              "expert": 137569.6548863448
+            }
+          },
+          "cutoff": {
+            "n": 421,
+            "rank": 2,
+            "losses": 61,
+            "cutoff": [
+              0.0581441257637566
+            ]
+          }
+        },
+        "P/R": {
+          "admit": 6,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4944,
+            "expert": 1561
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80677.25286212045,
+              "expert": 16510.91256014601
+            },
+            "5000": {
+              "base": 165087.00895968144,
+              "expert": 43162.13207234113
+            },
+            "10000": {
+              "base": 265574.8138377302,
+              "expert": 74889.7743487639
+            },
+            "20000": {
+              "base": 466550.4235938278,
+              "expert": 138345.05890160942
+            }
+          },
+          "cutoff": {
+            "n": 421,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.052040583189500986
+            ]
+          }
+        },
+        "R/Pmask": {
+          "admit": 4,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4940,
+            "expert": 1567
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 83370.24473203915,
+              "expert": 15598.42475526796
+            },
+            "5000": {
+              "base": 167711.7081466733,
+              "expert": 42352.08329185333
+            },
+            "10000": {
+              "base": 268118.21221171395,
+              "expert": 74201.6767877883
+            },
+            "20000": {
+              "base": 468931.2203417953,
+              "expert": 137900.86377965822
+            }
+          },
+          "cutoff": {
+            "n": 421,
+            "rank": 2,
+            "losses": 101,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        }
+      }
+    },
+    {
+      "risk": "marginal",
+      "band": 2,
+      "policies": {
+        "P/P": {
+          "admit": 13,
+          "wins": 171,
+          "ref_losses": 2,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4190,
+            "expert": 1413
+          },
+          "training_total": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82710.25383432396,
+              "expert": 15323.596491957273
+            },
+            "5000": {
+              "base": 154538.82526289538,
+              "expert": 39546.45363481442
+            },
+            "10000": {
+              "base": 240049.02934452804,
+              "expert": 68383.18832869196
+            },
+            "20000": {
+              "base": 411069.43750779337,
+              "expert": 126056.65771644707
+            }
+          },
+          "cutoff": {
+            "n": 429,
+            "rank": 2,
+            "losses": 84,
+            "cutoff": [
+              0.07029387276308652
+            ]
+          }
+        },
+        "V/P": {
+          "admit": 13,
+          "wins": 172,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4166,
+            "expert": 1415
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18273,
+            "expert": 3572
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 84872.97406375993,
+              "expert": 16357.367430067752
+            },
+            "5000": {
+              "base": 156290.1169209028,
+              "expert": 40614.51028721061
+            },
+            "10000": {
+              "base": 241310.5250841681,
+              "expert": 69492.06130761877
+            },
+            "20000": {
+              "base": 411351.3414106987,
+              "expert": 127247.1633484351
+            }
+          },
+          "cutoff": {
+            "n": 429,
+            "rank": 2,
+            "losses": 58,
+            "cutoff": [
+              0.07029387276308652
+            ]
+          }
+        },
+        "V/V": {
+          "admit": 18,
+          "wins": 171,
+          "ref_losses": 2,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4196,
+            "expert": 1395
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18273,
+            "expert": 3572
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82522.9332474334,
+              "expert": 17111.061307618773
+            },
+            "5000": {
+              "base": 154454.36181886197,
+              "expert": 41025.34702190448
+            },
+            "10000": {
+              "base": 240087.01488008647,
+              "expert": 69494.73477700652
+            },
+            "20000": {
+              "base": 411352.32100253546,
+              "expert": 126433.5102872106
+            }
+          },
+          "cutoff": {
+            "n": 429,
+            "rank": 2,
+            "losses": 58,
+            "cutoff": [
+              0.06949506527924978
+            ]
+          }
+        },
+        "P/V": {
+          "admit": 15,
+          "wins": 171,
+          "ref_losses": 2,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4202,
+            "expert": 1402
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 84815.43750779334,
+              "expert": 16431.678124610335
+            },
+            "5000": {
+              "base": 156849.72322207905,
+              "expert": 40465.96383889605
+            },
+            "10000": {
+              "base": 242604.82526289538,
+              "expert": 69078.20873685523
+            },
+            "20000": {
+              "base": 414115.02934452804,
+              "expert": 126302.6985327736
+            }
+          },
+          "cutoff": {
+            "n": 429,
+            "rank": 2,
+            "losses": 84,
+            "cutoff": [
+              0.06270930348306993
+            ]
+          }
+        },
+        "V/Pmask": {
+          "admit": 13,
+          "wins": 172,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4166,
+            "expert": 1415
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 87145.88648738519,
+              "expert": 15655.127104202169
+            },
+            "5000": {
+              "base": 158563.02934452804,
+              "expert": 39912.26996134503
+            },
+            "10000": {
+              "base": 243583.43750779337,
+              "expert": 68789.82098175319
+            },
+            "20000": {
+              "base": 413624.25383432396,
+              "expert": 126544.92302256952
+            }
+          },
+          "cutoff": {
+            "n": 429,
+            "rank": 2,
+            "losses": 84,
+            "cutoff": [
+              0.07029387276308652
+            ]
+          }
+        },
+        "R/P": {
+          "admit": 13,
+          "wins": 172,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4166,
+            "expert": 1415
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18082,
+            "expert": 3670
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80139.77243443203,
+              "expert": 16198.041564487303
+            },
+            "5000": {
+              "base": 151556.9152915749,
+              "expert": 40455.18442163016
+            },
+            "10000": {
+              "base": 236577.3234548402,
+              "expert": 69332.73544203833
+            },
+            "20000": {
+              "base": 406618.1397813708,
+              "expert": 127087.83748285467
+            }
+          },
+          "cutoff": {
+            "n": 429,
+            "rank": 2,
+            "losses": 56,
+            "cutoff": [
+              0.07029387276308652
+            ]
+          }
+        },
+        "R/R": {
+          "admit": 17,
+          "wins": 171,
+          "ref_losses": 2,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4190,
+            "expert": 1399
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18082,
+            "expert": 3670
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 77512.1397813708,
+              "expert": 17077.79666652812
+            },
+            "5000": {
+              "base": 149340.71120994224,
+              "expert": 41060.65380938526
+            },
+            "10000": {
+              "base": 234850.9152915749,
+              "expert": 69611.67421754851
+            },
+            "20000": {
+              "base": 405871.3234548402,
+              "expert": 126713.71503387505
+            }
+          },
+          "cutoff": {
+            "n": 429,
+            "rank": 2,
+            "losses": 56,
+            "cutoff": [
+              0.06499855491124412
+            ]
+          }
+        },
+        "P/R": {
+          "admit": 16,
+          "wins": 171,
+          "ref_losses": 2,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4205,
+            "expert": 1398
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80145.23342616069,
+              "expert": 16212.616900120538
+            },
+            "5000": {
+              "base": 152230.94771187496,
+              "expert": 40178.331185834824
+            },
+            "10000": {
+              "base": 238047.2742424872,
+              "expert": 68708.94343073278
+            },
+            "20000": {
+              "base": 409679.92730371165,
+              "expert": 125770.1679205287
+            }
+          },
+          "cutoff": {
+            "n": 429,
+            "rank": 2,
+            "losses": 84,
+            "cutoff": [
+              0.05854859298326223
+            ]
+          }
+        },
+        "R/Pmask": {
+          "admit": 13,
+          "wins": 172,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4166,
+            "expert": 1415
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82723.88648738519,
+              "expert": 15336.127104202169
+            },
+            "5000": {
+              "base": 154141.02934452804,
+              "expert": 39593.26996134503
+            },
+            "10000": {
+              "base": 239161.43750779337,
+              "expert": 68470.82098175319
+            },
+            "20000": {
+              "base": 409202.25383432396,
+              "expert": 126225.92302256952
+            }
+          },
+          "cutoff": {
+            "n": 429,
+            "rank": 2,
+            "losses": 84,
+            "cutoff": [
+              0.07029387276308652
+            ]
+          }
+        }
+      }
+    },
+    {
+      "risk": "conditional",
+      "band": 0,
+      "policies": {
+        "P/P": {
+          "admit": 0,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4661,
+            "expert": 1560
+          },
+          "training_total": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82814.40446402594,
+              "expert": 15614.594455297392
+            },
+            "5000": {
+              "base": 162717.26160688308,
+              "expert": 42357.45159815454
+            },
+            "10000": {
+              "base": 257839.71058647492,
+              "expert": 74194.18629203209
+            },
+            "20000": {
+              "base": 448084.6085456586,
+              "expert": 137867.6556797872
+            }
+          },
+          "cutoff": {
+            "n": 255,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.003094767960611348
+            ]
+          }
+        },
+        "V/P": {
+          "admit": 1,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4663,
+            "expert": 1557
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 17340,
+            "expert": 3419
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 84975.66827382683,
+              "expert": 16571.753730412736
+            },
+            "5000": {
+              "base": 164912.8111309697,
+              "expert": 43263.18230184131
+            },
+            "10000": {
+              "base": 260076.07643709215,
+              "expert": 75038.69250592294
+            },
+            "20000": {
+              "base": 450402.60704933706,
+              "expert": 138589.7129140862
+            }
+          },
+          "cutoff": {
+            "n": 255,
+            "rank": 1,
+            "losses": 65,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        },
+        "V/V": {
+          "admit": 4,
+          "wins": 153,
+          "ref_losses": 0,
+          "ref_failure_gains": 1,
+          "calls": {
+            "base": 4682,
+            "expert": 1551
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 17340,
+            "expert": 3419
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82589.70909015337,
+              "expert": 17371.161893678043
+            },
+            "5000": {
+              "base": 162852.5662330105,
+              "expert": 43959.73332224947
+            },
+            "10000": {
+              "base": 258403.58664117375,
+              "expert": 75612.79454673927
+            },
+            "20000": {
+              "base": 449505.62745750026,
+              "expert": 138918.91699571887
+            }
+          },
+          "cutoff": {
+            "n": 255,
+            "rank": 1,
+            "losses": 65,
+            "cutoff": [
+              0.0470150706286829
+            ]
+          }
+        },
+        "P/V": {
+          "admit": 1,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4663,
+            "expert": 1557
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 84886.93507627083,
+              "expert": 16748.798536930048
+            },
+            "5000": {
+              "base": 164824.0779334137,
+              "expert": 43440.227108358624
+            },
+            "10000": {
+              "base": 259987.34323953616,
+              "expert": 75215.73731244025
+            },
+            "20000": {
+              "base": 450313.87385178107,
+              "expert": 138766.75772060352
+            }
+          },
+          "cutoff": {
+            "n": 255,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.009363343782634485
+            ]
+          }
+        },
+        "V/Pmask": {
+          "admit": 0,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4661,
+            "expert": 1560
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 87328.40446402594,
+              "expert": 15939.594455297392
+            },
+            "5000": {
+              "base": 167231.26160688308,
+              "expert": 42682.45159815454
+            },
+            "10000": {
+              "base": 262353.7105864749,
+              "expert": 74519.18629203209
+            },
+            "20000": {
+              "base": 452598.6085456586,
+              "expert": 138192.6556797872
+            }
+          },
+          "cutoff": {
+            "n": 255,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.003094767960611348
+            ]
+          }
+        },
+        "R/P": {
+          "admit": 1,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4663,
+            "expert": 1557
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 17197,
+            "expert": 3539
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80320.67438380647,
+              "expert": 16448.273078681574
+            },
+            "5000": {
+              "base": 160257.81724094934,
+              "expert": 43139.701650110146
+            },
+            "10000": {
+              "base": 255421.0825470718,
+              "expert": 74915.21185419179
+            },
+            "20000": {
+              "base": 445747.6131593167,
+              "expert": 138466.23226235504
+            }
+          },
+          "cutoff": {
+            "n": 255,
+            "rank": 1,
+            "losses": 65,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        },
+        "R/R": {
+          "admit": 4,
+          "wins": 153,
+          "ref_losses": 0,
+          "ref_failure_gains": 1,
+          "calls": {
+            "base": 4682,
+            "expert": 1551
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 17197,
+            "expert": 3539
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 77676.71520013301,
+              "expert": 17360.68124194688
+            },
+            "5000": {
+              "base": 157939.57234299014,
+              "expert": 43949.25267051831
+            },
+            "10000": {
+              "base": 253490.5927511534,
+              "expert": 75602.3138950081
+            },
+            "20000": {
+              "base": 444592.6335674799,
+              "expert": 138908.4363439877
+            }
+          },
+          "cutoff": {
+            "n": 255,
+            "rank": 1,
+            "losses": 65,
+            "cutoff": [
+              0.052040583189500986
+            ]
+          }
+        },
+        "P/R": {
+          "admit": 1,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4663,
+            "expert": 1557
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80206.93507627083,
+              "expert": 16542.798536930048
+            },
+            "5000": {
+              "base": 160144.0779334137,
+              "expert": 43234.227108358624
+            },
+            "10000": {
+              "base": 255307.34323953616,
+              "expert": 75009.73731244025
+            },
+            "20000": {
+              "base": 445633.87385178107,
+              "expert": 138560.75772060352
+            }
+          },
+          "cutoff": {
+            "n": 255,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.009320579548538547
+            ]
+          }
+        },
+        "R/Pmask": {
+          "admit": 0,
+          "wins": 152,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4661,
+            "expert": 1560
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18788,
+            "expert": 3025
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82906.40446402594,
+              "expert": 15620.594455297392
+            },
+            "5000": {
+              "base": 162809.26160688308,
+              "expert": 42363.45159815454
+            },
+            "10000": {
+              "base": 257931.71058647492,
+              "expert": 74200.18629203209
+            },
+            "20000": {
+              "base": 448176.6085456586,
+              "expert": 137873.6556797872
+            }
+          },
+          "cutoff": {
+            "n": 255,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.003094767960611348
+            ]
+          }
+        }
+      }
+    },
+    {
+      "risk": "conditional",
+      "band": 1,
+      "policies": {
+        "P/P": {
+          "admit": 0,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4930,
+            "expert": 1581
+          },
+          "training_total": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 83245.7244068359,
+              "expert": 15637.953210552514
+            },
+            "5000": {
+              "base": 167416.45611415297,
+              "expert": 42630.63613738178
+            },
+            "10000": {
+              "base": 267619.7081466733,
+              "expert": 74764.7824788452
+            },
+            "20000": {
+              "base": 468026.21221171395,
+              "expert": 139033.07516177202
+            }
+          },
+          "cutoff": {
+            "n": 256,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.003094767960611348
+            ]
+          }
+        },
+        "V/P": {
+          "admit": 4,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4940,
+            "expert": 1567
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 16829,
+            "expert": 3455
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 85037.95901775344,
+              "expert": 16653.751285880207
+            },
+            "5000": {
+              "base": 169379.4224323876,
+              "expert": 43407.409822465575
+            },
+            "10000": {
+              "base": 269785.92649742827,
+              "expert": 75257.00331840053
+            },
+            "20000": {
+              "base": 470598.93462750956,
+              "expert": 138956.19031027047
+            }
+          },
+          "cutoff": {
+            "n": 256,
+            "rank": 1,
+            "losses": 61,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        },
+        "V/V": {
+          "admit": 6,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4942,
+            "expert": 1564
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 16829,
+            "expert": 3455
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82596.4630827941,
+              "expert": 17462.99518831923
+            },
+            "5000": {
+              "base": 166972.07283889165,
+              "expert": 44165.43421270947
+            },
+            "10000": {
+              "base": 267419.22731043637,
+              "expert": 75954.05209888834
+            },
+            "20000": {
+              "base": 468313.5362535258,
+              "expert": 139531.28787124605
+            }
+          },
+          "cutoff": {
+            "n": 256,
+            "rank": 1,
+            "losses": 61,
+            "cutoff": [
+              0.0470150706286829
+            ]
+          }
+        },
+        "P/V": {
+          "admit": 2,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4935,
+            "expert": 1574
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 85327.98456943753,
+              "expert": 16759.188982910237
+            },
+            "5000": {
+              "base": 169584.08213041315,
+              "expert": 43632.35971461755
+            },
+            "10000": {
+              "base": 269888.96017919364,
+              "expert": 75624.22963331675
+            },
+            "20000": {
+              "base": 470498.7162767546,
+              "expert": 139607.96947071512
+            }
+          },
+          "cutoff": {
+            "n": 256,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.009363343782634485
+            ]
+          }
+        },
+        "V/Pmask": {
+          "admit": 0,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4930,
+            "expert": 1581
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 87759.7244068359,
+              "expert": 15962.953210552514
+            },
+            "5000": {
+              "base": 171930.45611415297,
+              "expert": 42955.63613738178
+            },
+            "10000": {
+              "base": 272133.7081466733,
+              "expert": 75089.7824788452
+            },
+            "20000": {
+              "base": 472540.21221171395,
+              "expert": 139358.07516177202
+            }
+          },
+          "cutoff": {
+            "n": 256,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.003094767960611348
+            ]
+          }
+        },
+        "R/P": {
+          "admit": 4,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4940,
+            "expert": 1567
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 16727,
+            "expert": 3525
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80449.42840550854,
+              "expert": 16449.03700016592
+            },
+            "5000": {
+              "base": 164790.8918201427,
+              "expert": 43202.695536751286
+            },
+            "10000": {
+              "base": 265197.39588518336,
+              "expert": 75052.28903268625
+            },
+            "20000": {
+              "base": 466010.4040152647,
+              "expert": 138751.47602455618
+            }
+          },
+          "cutoff": {
+            "n": 256,
+            "rank": 1,
+            "losses": 61,
+            "cutoff": [
+              0.027141131529380174
+            ]
+          }
+        },
+        "R/R": {
+          "admit": 6,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4942,
+            "expert": 1564
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 16727,
+            "expert": 3525
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 77749.93247054919,
+              "expert": 17371.280902604944
+            },
+            "5000": {
+              "base": 162125.54222664676,
+              "expert": 44073.71992699519
+            },
+            "10000": {
+              "base": 262572.69669819146,
+              "expert": 75862.33781317405
+            },
+            "20000": {
+              "base": 463467.0056412809,
+              "expert": 139439.57358553176
+            }
+          },
+          "cutoff": {
+            "n": 256,
+            "rank": 1,
+            "losses": 61,
+            "cutoff": [
+              0.052040583189500986
+            ]
+          }
+        },
+        "P/R": {
+          "admit": 2,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4935,
+            "expert": 1574
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80647.98456943753,
+              "expert": 16553.188982910237
+            },
+            "5000": {
+              "base": 164904.08213041315,
+              "expert": 43426.35971461755
+            },
+            "10000": {
+              "base": 265208.96017919364,
+              "expert": 75418.22963331675
+            },
+            "20000": {
+              "base": 465818.7162767546,
+              "expert": 139401.96947071512
+            }
+          },
+          "cutoff": {
+            "n": 256,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.009320579548538547
+            ]
+          }
+        },
+        "R/Pmask": {
+          "admit": 0,
+          "wins": 145,
+          "ref_losses": 0,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4930,
+            "expert": 1581
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18516,
+            "expert": 3004
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 83337.7244068359,
+              "expert": 15643.953210552514
+            },
+            "5000": {
+              "base": 167508.45611415297,
+              "expert": 42636.63613738178
+            },
+            "10000": {
+              "base": 267711.7081466733,
+              "expert": 74770.7824788452
+            },
+            "20000": {
+              "base": 468118.21221171395,
+              "expert": 139039.07516177202
+            }
+          },
+          "cutoff": {
+            "n": 256,
+            "rank": 1,
+            "losses": 101,
+            "cutoff": [
+              0.003094767960611348
+            ]
+          }
+        }
+      }
+    },
+    {
+      "risk": "conditional",
+      "band": 2,
+      "policies": {
+        "P/P": {
+          "admit": 13,
+          "wins": 171,
+          "ref_losses": 2,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4190,
+            "expert": 1413
+          },
+          "training_total": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82710.25383432396,
+              "expert": 15323.596491957273
+            },
+            "5000": {
+              "base": 154538.82526289538,
+              "expert": 39546.45363481442
+            },
+            "10000": {
+              "base": 240049.02934452804,
+              "expert": 68383.18832869196
+            },
+            "20000": {
+              "base": 411069.43750779337,
+              "expert": 126056.65771644707
+            }
+          },
+          "cutoff": {
+            "n": 235,
+            "rank": 1,
+            "losses": 84,
+            "cutoff": [
+              0.06746611167545889
+            ]
+          }
+        },
+        "V/P": {
+          "admit": 13,
+          "wins": 172,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4166,
+            "expert": 1415
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18273,
+            "expert": 3572
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 84872.97406375993,
+              "expert": 16357.367430067752
+            },
+            "5000": {
+              "base": 156290.1169209028,
+              "expert": 40614.51028721061
+            },
+            "10000": {
+              "base": 241310.5250841681,
+              "expert": 69492.06130761877
+            },
+            "20000": {
+              "base": 411351.3414106987,
+              "expert": 127247.1633484351
+            }
+          },
+          "cutoff": {
+            "n": 235,
+            "rank": 1,
+            "losses": 58,
+            "cutoff": [
+              0.06746611167545889
+            ]
+          }
+        },
+        "V/V": {
+          "admit": 15,
+          "wins": 171,
+          "ref_losses": 2,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4181,
+            "expert": 1407
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 18273,
+            "expert": 3572
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82473.95365559666,
+              "expert": 17150.24498108816
+            },
+            "5000": {
+              "base": 154148.2393698824,
+              "expert": 41270.24498108816
+            },
+            "10000": {
+              "base": 239474.76998212727,
+              "expert": 69984.53069537388
+            },
+            "20000": {
+              "base": 410127.83120661706,
+              "expert": 127413.1021239453
+            }
+          },
+          "cutoff": {
+            "n": 235,
+            "rank": 1,
+            "losses": 58,
+            "cutoff": [
+              0.06270930348306993
+            ]
+          }
+        },
+        "P/V": {
+          "admit": 14,
+          "wins": 171,
+          "ref_losses": 2,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4193,
+            "expert": 1409
+          },
+          "training_total": {
+            "base": 39049,
+            "expert": 6736
+          },
+          "head_training_calls": {
+            "base": 34451,
+            "expert": 6411
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 84,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 84786.0497526913,
+              "expert": 16454.535267467476
+            },
+            "5000": {
+              "base": 156666.0497526913,
+              "expert": 40608.82098175319
+            },
+            "10000": {
+              "base": 242237.47832411987,
+              "expert": 69363.92302256952
+            },
+            "20000": {
+              "base": 413380.335466977,
+              "expert": 126874.12710420217
+            }
+          },
+          "cutoff": {
+            "n": 235,
+            "rank": 1,
+            "losses": 84,
+            "cutoff": [
+              0.06051205210690349
+            ]
+          }
+        },
+        "V/Pmask": {
+          "admit": 13,
+          "wins": 172,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4166,
+            "expert": 1415
+          },
+          "training_total": {
+            "base": 41497,
+            "expert": 5917
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 4514,
+            "expert": 325
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 87145.88648738519,
+              "expert": 15655.127104202169
+            },
+            "5000": {
+              "base": 158563.02934452804,
+              "expert": 39912.26996134503
+            },
+            "10000": {
+              "base": 243583.43750779337,
+              "expert": 68789.82098175319
+            },
+            "20000": {
+              "base": 413624.25383432396,
+              "expert": 126544.92302256952
+            }
+          },
+          "cutoff": {
+            "n": 235,
+            "rank": 1,
+            "losses": 84,
+            "cutoff": [
+              0.06746611167545889
+            ]
+          }
+        },
+        "R/P": {
+          "admit": 13,
+          "wins": 172,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4166,
+            "expert": 1415
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18082,
+            "expert": 3670
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80139.77243443203,
+              "expert": 16198.041564487303
+            },
+            "5000": {
+              "base": 151556.9152915749,
+              "expert": 40455.18442163016
+            },
+            "10000": {
+              "base": 236577.3234548402,
+              "expert": 69332.73544203833
+            },
+            "20000": {
+              "base": 406618.1397813708,
+              "expert": 127087.83748285467
+            }
+          },
+          "cutoff": {
+            "n": 235,
+            "rank": 1,
+            "losses": 56,
+            "cutoff": [
+              0.06746611167545889
+            ]
+          }
+        },
+        "R/R": {
+          "admit": 14,
+          "wins": 172,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4169,
+            "expert": 1411
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 18082,
+            "expert": 3670
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 77443.56835279937,
+              "expert": 17116.980339997506
+            },
+            "5000": {
+              "base": 148912.1397813708,
+              "expert": 41305.55176856894
+            },
+            "10000": {
+              "base": 233993.772434432,
+              "expert": 70101.47013591588
+            },
+            "20000": {
+              "base": 404157.0377405544,
+              "expert": 127693.30687060975
+            }
+          },
+          "cutoff": {
+            "n": 235,
+            "rank": 1,
+            "losses": 56,
+            "cutoff": [
+              0.05804850726321486
+            ]
+          }
+        },
+        "P/R": {
+          "admit": 14,
+          "wins": 171,
+          "ref_losses": 2,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4193,
+            "expert": 1409
+          },
+          "training_total": {
+            "base": 34369,
+            "expert": 6530
+          },
+          "head_training_calls": {
+            "base": 34180,
+            "expert": 6524
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 189,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 80106.0497526913,
+              "expert": 16248.535267467476
+            },
+            "5000": {
+              "base": 151986.0497526913,
+              "expert": 40402.82098175319
+            },
+            "10000": {
+              "base": 237557.47832411987,
+              "expert": 69157.92302256952
+            },
+            "20000": {
+              "base": 408700.335466977,
+              "expert": 126668.12710420217
+            }
+          },
+          "cutoff": {
+            "n": 235,
+            "rank": 1,
+            "losses": 84,
+            "cutoff": [
+              0.05804850726321486
+            ]
+          }
+        },
+        "R/Pmask": {
+          "admit": 13,
+          "wins": 172,
+          "ref_losses": 1,
+          "ref_failure_gains": 0,
+          "calls": {
+            "base": 4166,
+            "expert": 1415
+          },
+          "training_total": {
+            "base": 37075,
+            "expert": 5598
+          },
+          "head_training_calls": {
+            "base": 36983,
+            "expert": 5592
+          },
+          "veto_training_calls": {
+            "base": 0,
+            "expert": 0
+          },
+          "extra_prior_gate_training_calls": {
+            "base": 92,
+            "expert": 6
+          },
+          "calibration_calls": {
+            "base": 19668,
+            "expert": 3141
+          },
+          "projected_complete_bill": {
+            "800": {
+              "base": 82723.88648738519,
+              "expert": 15336.127104202169
+            },
+            "5000": {
+              "base": 154141.02934452804,
+              "expert": 39593.26996134503
+            },
+            "10000": {
+              "base": 239161.43750779337,
+              "expert": 68470.82098175319
+            },
+            "20000": {
+              "base": 409202.25383432396,
+              "expert": 126225.92302256952
+            }
+          },
+          "cutoff": {
+            "n": 235,
+            "rank": 1,
+            "losses": 84,
+            "cutoff": [
+              0.06746611167545889
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "P928": {
+    "marginal": {
+      "baseline": {
+        "admit": 19,
+        "wins": 468,
+        "ref_losses": 2,
+        "ref_failure_gains": 0,
+        "calls": {
+          "base": 13793,
+          "expert": 4536
+        },
+        "training_total": {
+          "base": 43053,
+          "expert": 6506
+        },
+        "calibration_calls": {
+          "base": 28486,
+          "expert": 4585
+        },
+        "projected_complete_bill": {
+          "800": {
+            "base": 89008.43478260869,
+            "expert": 16420.130434782608
+          },
+          "5000": {
+            "base": 167718.48913043475,
+            "expert": 42304.91304347826
+          },
+          "10000": {
+            "base": 261420.93478260867,
+            "expert": 73120.1304347826
+          },
+          "20000": {
+            "base": 448825.8260869565,
+            "expert": 134750.5652173913
+          }
+        }
+      },
+      "veto": {
+        "admit": 32,
+        "wins": 469,
+        "ref_losses": 2,
+        "ref_failure_gains": 1,
+        "calls": {
+          "base": 13824,
+          "expert": 4496
+        },
+        "training_total": {
+          "base": 39049,
+          "expert": 6736
+        },
+        "calibration_calls": {
+          "base": 26221,
+          "expert": 5223
+        },
+        "projected_complete_bill": {
+          "800": {
+            "base": 82576.17391304349,
+            "expert": 17300.130434782608
+          },
+          "5000": {
+            "base": 161463.13043478262,
+            "expert": 42956.65217391304
+          },
+          "10000": {
+            "base": 255376.17391304352,
+            "expert": 73500.13043478261
+          },
+          "20000": {
+            "base": 443202.26086956525,
+            "expert": 134587.08695652173
+          }
+        }
+      },
+      "contrast": {
+        "base": {
+          "upfront_premium": -6465.95652173913,
+          "deployment_saving_per_task": -0.042119565217391304,
+          "break_even_tasks": null,
+          "complete_delta": {
+            "800": -6432.260869565217,
+            "5000": -6255.358695652173,
+            "10000": -6044.760869565217,
+            "20000": -5623.565217391304
+          }
+        },
+        "expert": {
+          "upfront_premium": 923.4782608695652,
+          "deployment_saving_per_task": 0.05434782608695652,
+          "break_even_tasks": 16992,
+          "complete_delta": {
+            "800": 880.0,
+            "5000": 651.7391304347826,
+            "10000": 380.0,
+            "20000": -163.47826086956525
+          }
+        }
+      }
+    },
+    "conditional": {
+      "baseline": {
+        "admit": 13,
+        "wins": 468,
+        "ref_losses": 2,
+        "ref_failure_gains": 0,
+        "calls": {
+          "base": 13781,
+          "expert": 4554
+        },
+        "training_total": {
+          "base": 43053,
+          "expert": 6506
+        },
+        "calibration_calls": {
+          "base": 28486,
+          "expert": 4585
+        },
+        "projected_complete_bill": {
+          "800": {
+            "base": 88995.39130434782,
+            "expert": 16439.695652173912
+          },
+          "5000": {
+            "base": 167636.96739130432,
+            "expert": 42427.19565217391
+          },
+          "10000": {
+            "base": 261257.8913043478,
+            "expert": 73364.69565217392
+          },
+          "20000": {
+            "base": 448499.73913043475,
+            "expert": 135239.69565217392
+          }
+        }
+      },
+      "veto": {
+        "admit": 25,
+        "wins": 469,
+        "ref_losses": 2,
+        "ref_failure_gains": 1,
+        "calls": {
+          "base": 13805,
+          "expert": 4522
+        },
+        "training_total": {
+          "base": 39049,
+          "expert": 6736
+        },
+        "calibration_calls": {
+          "base": 26221,
+          "expert": 5223
+        },
+        "projected_complete_bill": {
+          "800": {
+            "base": 82555.52173913043,
+            "expert": 17328.391304347824
+          },
+          "5000": {
+            "base": 161334.0543478261,
+            "expert": 43133.28260869565
+          },
+          "10000": {
+            "base": 255118.02173913043,
+            "expert": 73853.39130434782
+          },
+          "20000": {
+            "base": 442685.95652173914,
+            "expert": 135293.60869565216
+          }
+        }
+      },
+      "contrast": {
+        "base": {
+          "upfront_premium": -6465.95652173913,
+          "deployment_saving_per_task": -0.03260869565217391,
+          "break_even_tasks": null,
+          "complete_delta": {
+            "800": -6439.869565217391,
+            "5000": -6302.91304347826,
+            "10000": -6139.869565217391,
+            "20000": -5813.782608695652
+          }
+        },
+        "expert": {
+          "upfront_premium": 923.4782608695652,
+          "deployment_saving_per_task": 0.043478260869565216,
+          "break_even_tasks": 21240,
+          "complete_delta": {
+            "800": 888.6956521739131,
+            "5000": 706.0869565217391,
+            "10000": 488.69565217391306,
+            "20000": 53.913043478260875
+          }
+        }
+      }
+    }
+  }
+}
