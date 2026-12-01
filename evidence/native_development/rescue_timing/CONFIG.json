@@ -1,0 +1,21 @@
+{
+  "source_roster": "results/timing_development_20261201/ROSTER.json",
+  "source_bands": "results/timing_development_20261201/DEVELOPMENT_BANDS.json",
+  "source_tasks": 736,
+  "tasks": 180,
+  "tasks_per_band": 60,
+  "selection_seed": "rescue-timing-20261201-select-v1",
+  "execution_seed": "rescue-timing-20261201-order-v1",
+  "ordering": "ascending SHA-256 hex of UTF-8 seed + '|' + task id, ties by task id",
+  "release_expert_actions": 2,
+  "receiver_actions_before_burst": {"D0": 1, "D1": 2, "D2": 3},
+  "expected_new_scheduled_records": 540,
+  "expert_window_actions_including_entry": 8,
+  "burst_limit": 1,
+  "max_burst_actions": 3,
+  "native_horizon": 40,
+  "alpha": 0.005,
+  "phase1_oracle_gates": {"min_wins": 470,"max_operating_expert": 4546,"max_ref_losses": 3,"min_r2_restored_ref_wins": 1},
+  "phase1_post_probe_gates": {"logistic_C": 0.1, "pooled_ap_must_improve": true, "minimum_improved_bands_per_same_label": 2, "qualifying_labels_needed": 1},
+  "fresh_ids_allocated": 0
+}

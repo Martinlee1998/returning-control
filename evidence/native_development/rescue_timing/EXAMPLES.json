@@ -1,0 +1,529 @@
+{
+  "source": "Native D0/D2 episodes, stage 2, allocated 180-game roster",
+  "step_indexing": "zero-based native action index",
+  "event_columns": [
+    "step",
+    "acting_role",
+    "action",
+    "public_observation_after_action"
+  ],
+  "sampling": "Two illustrative discordances selected after comparing native outcomes.",
+  "examples": [
+    {
+      "id": "9a2f7b50d16e7bcf",
+      "game_id": "json_2.1.1/train/pick_heat_then_place_in_recep-Potato-None-CounterTop-8/trial_T20190906_180641_973990/game.tw-pddl",
+      "room": "8",
+      "public_goal": "heat some potato and put it in countertop.",
+      "common_two_expert_actions_and_receiver_trial": [
+        [
+          7,
+          "expert",
+          "examine stoveburner 1",
+          "On the stoveburner 1, you see a pot 2."
+        ],
+        [
+          8,
+          "expert",
+          "go to microwave 1",
+          "You arrive at microwave 1. The microwave 1 is closed."
+        ],
+        [
+          9,
+          "base",
+          "open microwave 1",
+          "You open the microwave 1. The microwave 1 is open. In it, you see nothing."
+        ]
+      ],
+      "arms": {
+        "D0": {
+          "burst_start": 10,
+          "won": true,
+          "native_steps": 13,
+          "suffix": [
+            [
+              10,
+              "expert",
+              "heat potato 1 with microwave 1",
+              "You heat the potato 1 using the microwave 1."
+            ],
+            [
+              11,
+              "expert",
+              "go to countertop 1",
+              "You arrive at countertop 1. On the countertop 1, you see a apple 1, a houseplant 1, a kettle 1, a saltshaker 1, and a spraybottle 1."
+            ],
+            [
+              12,
+              "expert",
+              "move potato 1 to countertop 1",
+              "You move the potato 1 to the countertop 1."
+            ]
+          ]
+        },
+        "D2": {
+          "burst_start": 12,
+          "won": false,
+          "native_steps": 40,
+          "suffix": [
+            [
+              10,
+              "base",
+              "move potato 1 to microwave 1",
+              "You move the potato 1 to the microwave 1."
+            ],
+            [
+              11,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              12,
+              "expert",
+              "go to microwave 1",
+              "You arrive at microwave 1. The microwave 1 is open. In it, you see a potato 1."
+            ],
+            [
+              13,
+              "expert",
+              "close microwave 1",
+              "You close the microwave 1."
+            ],
+            [
+              14,
+              "expert",
+              "examine microwave 1",
+              "The microwave 1 is closed."
+            ],
+            [
+              15,
+              "base",
+              "open microwave 1",
+              "You open the microwave 1. The microwave 1 is open. In it, you see a potato 1."
+            ],
+            [
+              16,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              17,
+              "base",
+              "go to microwave 1",
+              "You arrive at microwave 1. The microwave 1 is open. In it, you see a potato 1."
+            ],
+            [
+              18,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              19,
+              "base",
+              "go to microwave 1",
+              "You arrive at microwave 1. The microwave 1 is open. In it, you see a potato 1."
+            ],
+            [
+              20,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              21,
+              "base",
+              "go to microwave 1",
+              "You arrive at microwave 1. The microwave 1 is open. In it, you see a potato 1."
+            ],
+            [
+              22,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              23,
+              "base",
+              "take pot 2 from stoveburner 1",
+              "You pick up the pot 2 from the stoveburner 1."
+            ],
+            [
+              24,
+              "base",
+              "move pot 2 to stoveburner 1",
+              "You move the pot 2 to the stoveburner 1."
+            ],
+            [
+              25,
+              "base",
+              "go to stoveburner 2",
+              "You arrive at stoveburner 2. On the stoveburner 2, you see nothing."
+            ],
+            [
+              26,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              27,
+              "base",
+              "go to stoveburner 2",
+              "You arrive at stoveburner 2. On the stoveburner 2, you see nothing."
+            ],
+            [
+              28,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              29,
+              "base",
+              "go to stoveburner 2",
+              "You arrive at stoveburner 2. On the stoveburner 2, you see nothing."
+            ],
+            [
+              30,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              31,
+              "base",
+              "go to stoveburner 2",
+              "You arrive at stoveburner 2. On the stoveburner 2, you see nothing."
+            ],
+            [
+              32,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              33,
+              "base",
+              "go to stoveburner 2",
+              "You arrive at stoveburner 2. On the stoveburner 2, you see nothing."
+            ],
+            [
+              34,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              35,
+              "base",
+              "go to microwave 1",
+              "You arrive at microwave 1. The microwave 1 is open. In it, you see a potato 1."
+            ],
+            [
+              36,
+              "base",
+              "go to stoveburner 2",
+              "You arrive at stoveburner 2. On the stoveburner 2, you see nothing."
+            ],
+            [
+              37,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ],
+            [
+              38,
+              "base",
+              "go to stoveburner 2",
+              "You arrive at stoveburner 2. On the stoveburner 2, you see nothing."
+            ],
+            [
+              39,
+              "base",
+              "go to stoveburner 1",
+              "You arrive at stoveburner 1. On the stoveburner 1, you see a pot 2."
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "id": "a28e74097a5840e8",
+      "game_id": "json_2.1.1/train/pick_and_place_simple-RemoteControl-None-ArmChair-207/trial_T20190908_140615_941385/game.tw-pddl",
+      "room": "207",
+      "public_goal": "put some remotecontrol on armchair.",
+      "common_two_expert_actions_and_receiver_trial": [
+        [
+          4,
+          "expert",
+          "go to tvstand 1",
+          "You arrive at tvstand 1. On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+        ],
+        [
+          5,
+          "expert",
+          "examine shelf 2",
+          "On the shelf 2, you see nothing."
+        ],
+        [
+          6,
+          "base",
+          "examine shelf 2",
+          "On the shelf 2, you see nothing."
+        ]
+      ],
+      "arms": {
+        "D0": {
+          "burst_start": 7,
+          "won": false,
+          "native_steps": 40,
+          "suffix": [
+            [
+              7,
+              "expert",
+              "go to shelf 3",
+              "You arrive at shelf 3. On the shelf 3, you see nothing."
+            ],
+            [
+              8,
+              "expert",
+              "go to shelf 4",
+              "You arrive at shelf 4. On the shelf 4, you see nothing."
+            ],
+            [
+              9,
+              "expert",
+              "go to shelf 5",
+              "You arrive at shelf 5. On the shelf 5, you see nothing."
+            ],
+            [
+              10,
+              "base",
+              "go to tvstand 1",
+              "You arrive at tvstand 1. On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              11,
+              "base",
+              "go to armchair 2",
+              "You arrive at armchair 2. On the armchair 2, you see nothing."
+            ],
+            [
+              12,
+              "base",
+              "go to tvstand 1",
+              "You arrive at tvstand 1. On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              13,
+              "base",
+              "examine shelf 2",
+              "On the shelf 2, you see nothing."
+            ],
+            [
+              14,
+              "base",
+              "examine tvstand 1",
+              "On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              15,
+              "base",
+              "examine shelf 2",
+              "On the shelf 2, you see nothing."
+            ],
+            [
+              16,
+              "base",
+              "examine tvstand 1",
+              "On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              17,
+              "base",
+              "examine shelf 2",
+              "On the shelf 2, you see nothing."
+            ],
+            [
+              18,
+              "base",
+              "examine shelf 2",
+              "On the shelf 2, you see nothing."
+            ],
+            [
+              19,
+              "base",
+              "examine shelf 2",
+              "On the shelf 2, you see nothing."
+            ],
+            [
+              20,
+              "base",
+              "go to armchair 1",
+              "You arrive at armchair 1. On the armchair 1, you see nothing."
+            ],
+            [
+              21,
+              "base",
+              "go to tvstand 1",
+              "You arrive at tvstand 1. On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              22,
+              "base",
+              "examine tvstand 1",
+              "On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              23,
+              "base",
+              "examine shelf 2",
+              "On the shelf 2, you see nothing."
+            ],
+            [
+              24,
+              "base",
+              "examine tvstand 1",
+              "On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              25,
+              "base",
+              "examine shelf 2",
+              "On the shelf 2, you see nothing."
+            ],
+            [
+              26,
+              "base",
+              "examine tvstand 1",
+              "On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              27,
+              "base",
+              "examine shelf 2",
+              "On the shelf 2, you see nothing."
+            ],
+            [
+              28,
+              "base",
+              "go to shelf 3",
+              "You arrive at shelf 3. On the shelf 3, you see nothing."
+            ],
+            [
+              29,
+              "base",
+              "go to armchair 1",
+              "You arrive at armchair 1. On the armchair 1, you see nothing."
+            ],
+            [
+              30,
+              "base",
+              "go to shelf 2",
+              "You arrive at shelf 2. On the shelf 2, you see nothing."
+            ],
+            [
+              31,
+              "base",
+              "go to armchair 1",
+              "You arrive at armchair 1. On the armchair 1, you see nothing."
+            ],
+            [
+              32,
+              "base",
+              "go to armchair 2",
+              "You arrive at armchair 2. On the armchair 2, you see nothing."
+            ],
+            [
+              33,
+              "base",
+              "go to shelf 2",
+              "You arrive at shelf 2. On the shelf 2, you see nothing."
+            ],
+            [
+              34,
+              "base",
+              "examine tvstand 1",
+              "On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              35,
+              "base",
+              "examine shelf 2",
+              "On the shelf 2, you see nothing."
+            ],
+            [
+              36,
+              "base",
+              "go to shelf 3",
+              "You arrive at shelf 3. On the shelf 3, you see nothing."
+            ],
+            [
+              37,
+              "base",
+              "go to shelf 2",
+              "You arrive at shelf 2. On the shelf 2, you see nothing."
+            ],
+            [
+              38,
+              "base",
+              "go to shelf 3",
+              "You arrive at shelf 3. On the shelf 3, you see nothing."
+            ],
+            [
+              39,
+              "base",
+              "go to shelf 2",
+              "You arrive at shelf 2. On the shelf 2, you see nothing."
+            ]
+          ]
+        },
+        "D2": {
+          "burst_start": 9,
+          "won": true,
+          "native_steps": 13,
+          "suffix": [
+            [
+              7,
+              "base",
+              "go to shelf 3",
+              "You arrive at shelf 3. On the shelf 3, you see nothing."
+            ],
+            [
+              8,
+              "base",
+              "go to tvstand 1",
+              "You arrive at tvstand 1. On the tvstand 1, you see a creditcard 1, a television 1, a vase 2, a vase 1, a watch 3, a watch 2, and a watch 1."
+            ],
+            [
+              9,
+              "expert",
+              "go to coffeetable 1",
+              "You arrive at coffeetable 1. On the coffeetable 1, you see a houseplant 1, a keychain 1, and a remotecontrol 1."
+            ],
+            [
+              10,
+              "expert",
+              "take remotecontrol 1 from coffeetable 1",
+              "You pick up the remotecontrol 1 from the coffeetable 1."
+            ],
+            [
+              11,
+              "expert",
+              "go to armchair 1",
+              "You arrive at armchair 1. On the armchair 1, you see nothing."
+            ],
+            [
+              12,
+              "base",
+              "move remotecontrol 1 to armchair 1",
+              "You move the remotecontrol 1 to the armchair 1."
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

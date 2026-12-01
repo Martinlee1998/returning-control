@@ -1,0 +1,10 @@
+{
+  "fitted_heads_checked": 60,
+  "max_abs_training_prediction_delta": 5.828670879282072e-16,
+  "valid_training_rows": [
+    49,
+    55,
+    50
+  ],
+  "observed_trial_preemption_probe_costs_checked": 59
+}

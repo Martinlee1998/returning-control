@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "native_steps": 12842,
+  "wins": {
+    "D0": 112,
+    "D1": 116,
+    "D2": 116,
+    "P2": 93
+  },
+  "oracle_wins": 131,
+  "paired_counts": {
+    "D2_only": 15,
+    "rescued": 26,
+    "D0_only": 11
+  },
+  "gain_rooms": 8,
+  "loss_rooms": 12,
+  "discordant_rooms": 14,
+  "rescue_rooms": 18,
+  "mean_D0_minus_D2": {
+    "wins": -0.022282608695652174,
+    "expert": 0.20552536231884058,
+    "base": 0.1678215579710145
+  },
+  "ci_D0_minus_D2": {
+    "wins": [
+      -0.071304926058046,
+      0.02497393121090739
+    ],
+    "expert": [
+      0.12048210951764919,
+      0.30192024264179423
+    ],
+    "base": [
+      -0.8290734812445208,
+      1.2761552021718499
+    ]
+  },
+  "unique_paired_training_label_calls": {
+    "base": 7264,
+    "expert": 1268
+  }
+}

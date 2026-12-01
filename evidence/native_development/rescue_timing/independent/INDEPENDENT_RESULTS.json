@@ -1,0 +1,42 @@
+{
+  "policy_totals": {
+    "adaptive": {
+      "wins": 467,
+      "losses": 4,
+      "admitted": 37,
+      "operating_expert": 4486,
+      "complete_expert": 10875
+    },
+    "permanent": {
+      "wins": 469,
+      "losses": 1,
+      "admitted": 10,
+      "operating_expert": 4547,
+      "complete_expert": 10239
+    },
+    "fixed_delay": {
+      "wins": 465,
+      "losses": 7,
+      "admitted": 44,
+      "operating_expert": 4447,
+      "complete_expert": 10459
+    },
+    "fixed_trigger": {
+      "wins": 467,
+      "losses": 3,
+      "admitted": 12,
+      "operating_expert": 4541,
+      "complete_expert": 10566
+    }
+  },
+  "whole_policy_pair_with_permanent": {
+    "0": 732,
+    "-1": 3,
+    "1": 1
+  },
+  "adaptive_T_vs_P2_at_same_mask": {
+    "0": 26,
+    "1": 6,
+    "-1": 1
+  }
+}

@@ -1,0 +1,2144 @@
+{
+  "fixed_scores": {
+    "original": {
+      "P1": {
+        "marginal": [
+          {
+            "band": 0,
+            "original_calibration_n": 428,
+            "rank": 2,
+            "finite_calibration_losses": 101,
+            "calibration_threshold": [
+              0,
+              0.013984007711357549
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "c0ab4ce533df6bb3"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.00943138480062844
+            ],
+            "first_assessed_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 5,
+            "accepted_loss": 2,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 421,
+            "rank": 2,
+            "finite_calibration_losses": 101,
+            "calibration_threshold": [
+              0,
+              0.00943138480062844
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.013984007711357549
+            ],
+            "first_assessed_loss_ids": [
+              "c0ab4ce533df6bb3"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 429,
+            "rank": 2,
+            "finite_calibration_losses": 84,
+            "calibration_threshold": [
+              0,
+              0.012405404931953301
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "375c90245ed60330"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.0061261341746026154
+            ],
+            "first_assessed_loss_ids": [
+              "9d10d02bee2c9894"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 4,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          }
+        ],
+        "conditional": [
+          {
+            "band": 0,
+            "original_calibration_n": 255,
+            "rank": 1,
+            "finite_calibration_losses": 101,
+            "calibration_threshold": [
+              0,
+              0.0061261341746026154
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "9d10d02bee2c9894"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.00943138480062844
+            ],
+            "first_assessed_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 256,
+            "rank": 1,
+            "finite_calibration_losses": 101,
+            "calibration_threshold": [
+              0,
+              0.0061261341746026154
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "9d10d02bee2c9894"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.013984007711357549
+            ],
+            "first_assessed_loss_ids": [
+              "c0ab4ce533df6bb3"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 235,
+            "rank": 1,
+            "finite_calibration_losses": 84,
+            "calibration_threshold": [
+              0,
+              0.00943138480062844
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.0061261341746026154
+            ],
+            "first_assessed_loss_ids": [
+              "9d10d02bee2c9894"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 3,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          }
+        ]
+      },
+      "R1": {
+        "marginal": [
+          {
+            "band": 0,
+            "original_calibration_n": 428,
+            "rank": 2,
+            "finite_calibration_losses": 65,
+            "calibration_threshold": [
+              0,
+              0.018078142021572097
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "a46f6ea4091becb7"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.00943138480062844
+            ],
+            "first_assessed_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 7,
+            "accepted_loss": 3,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 421,
+            "rank": 2,
+            "finite_calibration_losses": 61,
+            "calibration_threshold": [
+              0,
+              0.00943138480062844
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.018078142021572097
+            ],
+            "first_assessed_loss_ids": [
+              "a46f6ea4091becb7"
+            ],
+            "assessment_before_first_loss": 4,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 5,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 429,
+            "rank": 2,
+            "finite_calibration_losses": 56,
+            "calibration_threshold": [
+              0,
+              0.012405404931953301
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "375c90245ed60330"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.0061261341746026154
+            ],
+            "first_assessed_loss_ids": [
+              "9d10d02bee2c9894"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 4,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          }
+        ],
+        "conditional": [
+          {
+            "band": 0,
+            "original_calibration_n": 255,
+            "rank": 1,
+            "finite_calibration_losses": 65,
+            "calibration_threshold": [
+              0,
+              0.0061261341746026154
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "9d10d02bee2c9894"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.00943138480062844
+            ],
+            "first_assessed_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 256,
+            "rank": 1,
+            "finite_calibration_losses": 61,
+            "calibration_threshold": [
+              0,
+              0.0061261341746026154
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "9d10d02bee2c9894"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.018078142021572097
+            ],
+            "first_assessed_loss_ids": [
+              "a46f6ea4091becb7"
+            ],
+            "assessment_before_first_loss": 3,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 4,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 235,
+            "rank": 1,
+            "finite_calibration_losses": 56,
+            "calibration_threshold": [
+              0,
+              0.00943138480062844
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.0061261341746026154
+            ],
+            "first_assessed_loss_ids": [
+              "9d10d02bee2c9894"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 3,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          }
+        ]
+      },
+      "P2": {
+        "marginal": [
+          {
+            "band": 0,
+            "original_calibration_n": 428,
+            "rank": 2,
+            "finite_calibration_losses": 81,
+            "calibration_threshold": [
+              0,
+              0.010782225408000112
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "9a2f7b50d16e7bcf"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.00542827404385271
+            ],
+            "first_assessed_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 1,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 421,
+            "rank": 2,
+            "finite_calibration_losses": 85,
+            "calibration_threshold": [
+              0,
+              0.010577779692484413
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "6a00adc88160dc65"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.010782225408000112
+            ],
+            "first_assessed_loss_ids": [
+              "9a2f7b50d16e7bcf"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 429,
+            "rank": 2,
+            "finite_calibration_losses": 78,
+            "calibration_threshold": [
+              0,
+              0.010782225408000112
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "9a2f7b50d16e7bcf"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.010577779692484413
+            ],
+            "first_assessed_loss_ids": [
+              "6a00adc88160dc65"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 2,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          }
+        ],
+        "conditional": [
+          {
+            "band": 0,
+            "original_calibration_n": 255,
+            "rank": 1,
+            "finite_calibration_losses": 81,
+            "calibration_threshold": [
+              0,
+              0.010577779692484413
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "6a00adc88160dc65"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.00542827404385271
+            ],
+            "first_assessed_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 1,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 256,
+            "rank": 1,
+            "finite_calibration_losses": 85,
+            "calibration_threshold": [
+              0,
+              0.00542827404385271
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.010782225408000112
+            ],
+            "first_assessed_loss_ids": [
+              "9a2f7b50d16e7bcf"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 235,
+            "rank": 1,
+            "finite_calibration_losses": 78,
+            "calibration_threshold": [
+              0,
+              0.00542827404385271
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.010577779692484413
+            ],
+            "first_assessed_loss_ids": [
+              "6a00adc88160dc65"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          }
+        ]
+      },
+      "R2": {
+        "marginal": [
+          {
+            "band": 0,
+            "original_calibration_n": 428,
+            "rank": 2,
+            "finite_calibration_losses": 57,
+            "calibration_threshold": [
+              0,
+              0.01289567734145769
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "e1d7639937be36af"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.00542827404385271
+            ],
+            "first_assessed_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 2,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 421,
+            "rank": 2,
+            "finite_calibration_losses": 58,
+            "calibration_threshold": [
+              0,
+              0.010577779692484413
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "6a00adc88160dc65"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.03141865046393466
+            ],
+            "first_assessed_loss_ids": [
+              "524356ad0035ba82"
+            ],
+            "assessment_before_first_loss": 26,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 27,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 429,
+            "rank": 2,
+            "finite_calibration_losses": 51,
+            "calibration_threshold": [
+              0,
+              0.016199282200241694
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "5b524b43c2564428"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.010577779692484413
+            ],
+            "first_assessed_loss_ids": [
+              "6a00adc88160dc65"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 5,
+            "accepted_loss": 3,
+            "accepted_ref_failure_gain": 0
+          }
+        ],
+        "conditional": [
+          {
+            "band": 0,
+            "original_calibration_n": 255,
+            "rank": 1,
+            "finite_calibration_losses": 57,
+            "calibration_threshold": [
+              0,
+              0.010577779692484413
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "6a00adc88160dc65"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.00542827404385271
+            ],
+            "first_assessed_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 1,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 256,
+            "rank": 1,
+            "finite_calibration_losses": 58,
+            "calibration_threshold": [
+              0,
+              0.00542827404385271
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.03141865046393466
+            ],
+            "first_assessed_loss_ids": [
+              "524356ad0035ba82"
+            ],
+            "assessment_before_first_loss": 11,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 12,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 235,
+            "rank": 1,
+            "finite_calibration_losses": 51,
+            "calibration_threshold": [
+              0,
+              0.00542827404385271
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "d7bd571d112830dd"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.010577779692484413
+            ],
+            "first_assessed_loss_ids": [
+              "6a00adc88160dc65"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          }
+        ]
+      },
+      "P4": {
+        "marginal": [
+          {
+            "band": 0,
+            "original_calibration_n": 428,
+            "rank": 2,
+            "finite_calibration_losses": 56,
+            "calibration_threshold": [
+              0,
+              0.016056761534093633
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "61ed85eef4291bcf"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.010010849967989918
+            ],
+            "first_assessed_loss_ids": [
+              "99c51806a847d1a0"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 5,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 421,
+            "rank": 2,
+            "finite_calibration_losses": 51,
+            "calibration_threshold": [
+              0,
+              0.014567403445410632
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "703828ea0007219e"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.016056761534093633
+            ],
+            "first_assessed_loss_ids": [
+              "61ed85eef4291bcf"
+            ],
+            "assessment_before_first_loss": 6,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 7,
+            "accepted": 6,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 429,
+            "rank": 2,
+            "finite_calibration_losses": 53,
+            "calibration_threshold": [
+              0,
+              0.016056761534093633
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "61ed85eef4291bcf"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.014567403445410632
+            ],
+            "first_assessed_loss_ids": [
+              "703828ea0007219e"
+            ],
+            "assessment_before_first_loss": 3,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 4,
+            "accepted": 6,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          }
+        ],
+        "conditional": [
+          {
+            "band": 0,
+            "original_calibration_n": 255,
+            "rank": 1,
+            "finite_calibration_losses": 56,
+            "calibration_threshold": [
+              0,
+              0.014567403445410632
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "703828ea0007219e"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.010010849967989918
+            ],
+            "first_assessed_loss_ids": [
+              "99c51806a847d1a0"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 4,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 256,
+            "rank": 1,
+            "finite_calibration_losses": 51,
+            "calibration_threshold": [
+              0,
+              0.010010849967989918
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "99c51806a847d1a0"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.016056761534093633
+            ],
+            "first_assessed_loss_ids": [
+              "61ed85eef4291bcf"
+            ],
+            "assessment_before_first_loss": 6,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 7,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 235,
+            "rank": 1,
+            "finite_calibration_losses": 53,
+            "calibration_threshold": [
+              0,
+              0.010010849967989918
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "99c51806a847d1a0"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0,
+              0.014567403445410632
+            ],
+            "first_assessed_loss_ids": [
+              "703828ea0007219e"
+            ],
+            "assessment_before_first_loss": 3,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 4,
+            "accepted": 2,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          }
+        ]
+      }
+    },
+    "learned": {
+      "P2": {
+        "marginal": [
+          {
+            "band": 0,
+            "original_calibration_n": 428,
+            "rank": 2,
+            "finite_calibration_losses": 81,
+            "calibration_threshold": [
+              0.031216167568352108
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "8239aafd67d59dfb"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.035418783191959034
+            ],
+            "first_assessed_loss_ids": [
+              "01c0d9f4e8410655"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 421,
+            "rank": 2,
+            "finite_calibration_losses": 85,
+            "calibration_threshold": [
+              0.04204644414918843
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "b5a9f572ec2bc4f8"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.02666844046273721
+            ],
+            "first_assessed_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 7,
+            "accepted_loss": 2,
+            "accepted_ref_failure_gain": 1
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 429,
+            "rank": 2,
+            "finite_calibration_losses": 78,
+            "calibration_threshold": [
+              0.031216167568352108
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "8239aafd67d59dfb"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.04204644414918843
+            ],
+            "first_assessed_loss_ids": [
+              "b5a9f572ec2bc4f8"
+            ],
+            "assessment_before_first_loss": 2,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 3,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          }
+        ],
+        "conditional": [
+          {
+            "band": 0,
+            "original_calibration_n": 255,
+            "rank": 1,
+            "finite_calibration_losses": 81,
+            "calibration_threshold": [
+              0.02666844046273721
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.035418783191959034
+            ],
+            "first_assessed_loss_ids": [
+              "01c0d9f4e8410655"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 256,
+            "rank": 1,
+            "finite_calibration_losses": 85,
+            "calibration_threshold": [
+              0.035418783191959034
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "01c0d9f4e8410655"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.02666844046273721
+            ],
+            "first_assessed_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 7,
+            "accepted_loss": 2,
+            "accepted_ref_failure_gain": 1
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 235,
+            "rank": 1,
+            "finite_calibration_losses": 78,
+            "calibration_threshold": [
+              0.02666844046273721
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.04204644414918843
+            ],
+            "first_assessed_loss_ids": [
+              "b5a9f572ec2bc4f8"
+            ],
+            "assessment_before_first_loss": 1,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 2,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          }
+        ]
+      },
+      "R2": {
+        "marginal": [
+          {
+            "band": 0,
+            "original_calibration_n": 428,
+            "rank": 2,
+            "finite_calibration_losses": 57,
+            "calibration_threshold": [
+              0.024594108511475938
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "8239aafd67d59dfb"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.0286798494714001
+            ],
+            "first_assessed_loss_ids": [
+              "01c0d9f4e8410655"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 421,
+            "rank": 2,
+            "finite_calibration_losses": 58,
+            "calibration_threshold": [
+              0.0337536250486574
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "b5a9f572ec2bc4f8"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.0195532253289473
+            ],
+            "first_assessed_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "assessment_before_first_loss": 2,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 3,
+            "accepted": 9,
+            "accepted_loss": 2,
+            "accepted_ref_failure_gain": 1
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 429,
+            "rank": 2,
+            "finite_calibration_losses": 51,
+            "calibration_threshold": [
+              0.024594108511475938
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "8239aafd67d59dfb"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.0337536250486574
+            ],
+            "first_assessed_loss_ids": [
+              "b5a9f572ec2bc4f8"
+            ],
+            "assessment_before_first_loss": 5,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 6,
+            "accepted": 2,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          }
+        ],
+        "conditional": [
+          {
+            "band": 0,
+            "original_calibration_n": 255,
+            "rank": 1,
+            "finite_calibration_losses": 57,
+            "calibration_threshold": [
+              0.0195532253289473
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.0286798494714001
+            ],
+            "first_assessed_loss_ids": [
+              "01c0d9f4e8410655"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 256,
+            "rank": 1,
+            "finite_calibration_losses": 58,
+            "calibration_threshold": [
+              0.0286798494714001
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "01c0d9f4e8410655"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.0195532253289473
+            ],
+            "first_assessed_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "assessment_before_first_loss": 2,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 3,
+            "accepted": 7,
+            "accepted_loss": 2,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 235,
+            "rank": 1,
+            "finite_calibration_losses": 51,
+            "calibration_threshold": [
+              0.0195532253289473
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.0337536250486574
+            ],
+            "first_assessed_loss_ids": [
+              "b5a9f572ec2bc4f8"
+            ],
+            "assessment_before_first_loss": 3,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 4,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          }
+        ]
+      },
+      "P4": {
+        "marginal": [
+          {
+            "band": 0,
+            "original_calibration_n": 428,
+            "rank": 2,
+            "finite_calibration_losses": 56,
+            "calibration_threshold": [
+              0.016447518275000975
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "8239aafd67d59dfb"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.0076245837612527265
+            ],
+            "first_assessed_loss_ids": [
+              "bb4a6829d7e28eaa"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 13,
+            "accepted_loss": 3,
+            "accepted_ref_failure_gain": 1
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 421,
+            "rank": 2,
+            "finite_calibration_losses": 51,
+            "calibration_threshold": [
+              0.011357646278368825
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "a666c2953063c8df"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.011018467838971962
+            ],
+            "first_assessed_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "assessment_before_first_loss": 4,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 5,
+            "accepted": 5,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 1
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 429,
+            "rank": 2,
+            "finite_calibration_losses": 53,
+            "calibration_threshold": [
+              0.011018467838971962
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.024207605460932063
+            ],
+            "first_assessed_loss_ids": [
+              "b5a9f572ec2bc4f8"
+            ],
+            "assessment_before_first_loss": 9,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 10,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          }
+        ],
+        "conditional": [
+          {
+            "band": 0,
+            "original_calibration_n": 255,
+            "rank": 1,
+            "finite_calibration_losses": 56,
+            "calibration_threshold": [
+              0.011018467838971962
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.0076245837612527265
+            ],
+            "first_assessed_loss_ids": [
+              "bb4a6829d7e28eaa"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 4,
+            "accepted_loss": 1,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 1,
+            "original_calibration_n": 256,
+            "rank": 1,
+            "finite_calibration_losses": 51,
+            "calibration_threshold": [
+              0.0076245837612527265
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "bb4a6829d7e28eaa"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.011018467838971962
+            ],
+            "first_assessed_loss_ids": [
+              "99ccbead0ccb611a"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          },
+          {
+            "band": 2,
+            "original_calibration_n": 235,
+            "rank": 1,
+            "finite_calibration_losses": 53,
+            "calibration_threshold": [
+              0.0076245837612527265
+            ],
+            "calibration_loss_ties": 1,
+            "calibration_threshold_loss_ids": [
+              "bb4a6829d7e28eaa"
+            ],
+            "calibration_all_ties": 1,
+            "assessment_all_ties": 0,
+            "first_assessed_loss_key": [
+              0.024207605460932063
+            ],
+            "first_assessed_loss_ids": [
+              "b5a9f572ec2bc4f8"
+            ],
+            "assessment_before_first_loss": 0,
+            "assessment_first_loss_ties": 1,
+            "assessment_first_loss_position": 1,
+            "accepted": 0,
+            "accepted_loss": 0,
+            "accepted_ref_failure_gain": 0
+          }
+        ]
+      }
+    }
+  },
+  "oracle": {
+    "0": {
+      "observed_k2_menu": {
+        "reference_wins": 470,
+        "minimum_deploy_expert_at_least_REF_wins": 1868,
+        "minimum_expert_with_R_gate_if_menu_has_R": 1930,
+        "budget_frontier": {
+          "P4": {
+            "budget": 2521,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "R2": {
+            "budget": 2178,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "REF": {
+            "budget": 4585,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          }
+        }
+      },
+      "observed_permanent_menu": {
+        "reference_wins": 470,
+        "minimum_deploy_expert_at_least_REF_wins": 1250,
+        "minimum_expert_with_R_gate_if_menu_has_R": 1250,
+        "budget_frontier": {
+          "P4": {
+            "budget": 2521,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "R2": {
+            "budget": 2178,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "REF": {
+            "budget": 4585,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          }
+        }
+      },
+      "all_observed_timing_arms": {
+        "reference_wins": 470,
+        "minimum_deploy_expert_at_least_REF_wins": 1164,
+        "minimum_expert_with_R_gate_if_menu_has_R": 1226,
+        "budget_frontier": {
+          "P4": {
+            "budget": 2521,
+            "maximum_wins_with_R_gate_charge": 531,
+            "maximum_wins_without_fixed_charge": 531
+          },
+          "R2": {
+            "budget": 2178,
+            "maximum_wins_with_R_gate_charge": 531,
+            "maximum_wins_without_fixed_charge": 531
+          },
+          "REF": {
+            "budget": 4585,
+            "maximum_wins_with_R_gate_charge": 531,
+            "maximum_wins_without_fixed_charge": 531
+          }
+        }
+      }
+    },
+    "1": {
+      "observed_k2_menu": {
+        "reference_wins": 470,
+        "minimum_deploy_expert_at_least_REF_wins": 1862,
+        "minimum_expert_with_R_gate_if_menu_has_R": 1924,
+        "budget_frontier": {
+          "P4": {
+            "budget": 2521,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "R2": {
+            "budget": 2178,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "REF": {
+            "budget": 4585,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          }
+        }
+      },
+      "observed_permanent_menu": {
+        "reference_wins": 470,
+        "minimum_deploy_expert_at_least_REF_wins": 1243,
+        "minimum_expert_with_R_gate_if_menu_has_R": 1243,
+        "budget_frontier": {
+          "P4": {
+            "budget": 2521,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "R2": {
+            "budget": 2178,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "REF": {
+            "budget": 4585,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          }
+        }
+      },
+      "all_observed_timing_arms": {
+        "reference_wins": 470,
+        "minimum_deploy_expert_at_least_REF_wins": 1157,
+        "minimum_expert_with_R_gate_if_menu_has_R": 1219,
+        "budget_frontier": {
+          "P4": {
+            "budget": 2521,
+            "maximum_wins_with_R_gate_charge": 531,
+            "maximum_wins_without_fixed_charge": 531
+          },
+          "R2": {
+            "budget": 2178,
+            "maximum_wins_with_R_gate_charge": 531,
+            "maximum_wins_without_fixed_charge": 531
+          },
+          "REF": {
+            "budget": 4585,
+            "maximum_wins_with_R_gate_charge": 531,
+            "maximum_wins_without_fixed_charge": 531
+          }
+        }
+      }
+    },
+    "3": {
+      "observed_k2_menu": {
+        "reference_wins": 470,
+        "minimum_deploy_expert_at_least_REF_wins": 1850,
+        "minimum_expert_with_R_gate_if_menu_has_R": 1912,
+        "budget_frontier": {
+          "P4": {
+            "budget": 2521,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "R2": {
+            "budget": 2178,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "REF": {
+            "budget": 4585,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          }
+        }
+      },
+      "observed_permanent_menu": {
+        "reference_wins": 470,
+        "minimum_deploy_expert_at_least_REF_wins": 1229,
+        "minimum_expert_with_R_gate_if_menu_has_R": 1229,
+        "budget_frontier": {
+          "P4": {
+            "budget": 2521,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "R2": {
+            "budget": 2178,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          },
+          "REF": {
+            "budget": 4585,
+            "maximum_wins_with_R_gate_charge": 513,
+            "maximum_wins_without_fixed_charge": 513
+          }
+        }
+      },
+      "all_observed_timing_arms": {
+        "reference_wins": 470,
+        "minimum_deploy_expert_at_least_REF_wins": 1143,
+        "minimum_expert_with_R_gate_if_menu_has_R": 1205,
+        "budget_frontier": {
+          "P4": {
+            "budget": 2521,
+            "maximum_wins_with_R_gate_charge": 531,
+            "maximum_wins_without_fixed_charge": 531
+          },
+          "R2": {
+            "budget": 2178,
+            "maximum_wins_with_R_gate_charge": 531,
+            "maximum_wins_without_fixed_charge": 531
+          },
+          "REF": {
+            "budget": 4585,
+            "maximum_wins_with_R_gate_charge": 531,
+            "maximum_wins_without_fixed_charge": 531
+          }
+        }
+      }
+    }
+  },
+  "loss_patterns": {
+    "also_lost_by_P2": {
+      "n": 79,
+      "rooms": 41,
+      "families": {
+        "pick_two_obj_and_place": 47,
+        "pick_and_place_simple": 5,
+        "pick_clean_then_place_in_recep": 15,
+        "pick_cool_then_place_in_recep": 4,
+        "pick_heat_then_place_in_recep": 6,
+        "look_at_obj_in_light": 2
+      },
+      "statuses": {
+        "burst": 37,
+        "completed": 79,
+        "horizon_40": 79,
+        "no_burst": 42
+      },
+      "wins_in_other_retained_arms": {
+        "P1": 13,
+        "R1": 23,
+        "P2": 0,
+        "P4": 32
+      }
+    },
+    "spoiled_P2_win": {
+      "n": 4,
+      "rooms": 4,
+      "families": {
+        "pick_two_obj_and_place": 2,
+        "pick_and_place_simple": 2
+      },
+      "statuses": {
+        "burst": 4,
+        "completed": 4,
+        "horizon_40": 4
+      },
+      "wins_in_other_retained_arms": {
+        "P1": 3,
+        "R1": 1,
+        "P2": 4,
+        "P4": 4
+      }
+    },
+    "all_R2_ref_losses": {
+      "n": 83,
+      "rooms": 42,
+      "families": {
+        "pick_two_obj_and_place": 49,
+        "pick_and_place_simple": 7,
+        "pick_clean_then_place_in_recep": 15,
+        "pick_cool_then_place_in_recep": 4,
+        "pick_heat_then_place_in_recep": 6,
+        "look_at_obj_in_light": 2
+      },
+      "statuses": {
+        "burst": 41,
+        "completed": 83,
+        "horizon_40": 83,
+        "no_burst": 42
+      },
+      "wins_in_other_retained_arms": {
+        "P1": 16,
+        "R1": 24,
+        "P2": 4,
+        "P4": 36
+      }
+    }
+  },
+  "cross_room_update": {
+    "matched_rows": 607,
+    "matched_rooms": 65,
+    "heads": {
+      "ref_loss_R2": {
+        "folds": [
+          {
+            "band": 0,
+            "n": 204,
+            "positive": 26,
+            "scores": {
+              "at_release": {
+                "all_matched": {
+                  "n": 204,
+                  "positives": 26,
+                  "auroc": 0.5911840968020744,
+                  "average_precision": 0.21793394137531014,
+                  "before_first_positive": 10,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 112,
+                  "positives": 26,
+                  "auroc": 0.6149373881932021,
+                  "average_precision": 0.346323852618317,
+                  "before_first_positive": 8,
+                  "tie_at_first_positive": 1
+                }
+              },
+              "after_one": {
+                "all_matched": {
+                  "n": 204,
+                  "positives": 26,
+                  "auroc": 0.6363439930855661,
+                  "average_precision": 0.22163770716250808,
+                  "before_first_positive": 25,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 112,
+                  "positives": 26,
+                  "auroc": 0.6525044722719142,
+                  "average_precision": 0.33709773607293536,
+                  "before_first_positive": 18,
+                  "tie_at_first_positive": 1
+                }
+              }
+            }
+          },
+          {
+            "band": 1,
+            "n": 210,
+            "positive": 25,
+            "scores": {
+              "at_release": {
+                "all_matched": {
+                  "n": 210,
+                  "positives": 25,
+                  "auroc": 0.656,
+                  "average_precision": 0.2365383260031507,
+                  "before_first_positive": 21,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 111,
+                  "positives": 25,
+                  "auroc": 0.6944186046511627,
+                  "average_precision": 0.38525418106077847,
+                  "before_first_positive": 17,
+                  "tie_at_first_positive": 1
+                }
+              },
+              "after_one": {
+                "all_matched": {
+                  "n": 210,
+                  "positives": 25,
+                  "auroc": 0.6471351351351351,
+                  "average_precision": 0.20844339380653987,
+                  "before_first_positive": 17,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 111,
+                  "positives": 25,
+                  "auroc": 0.678139534883721,
+                  "average_precision": 0.34605384921696325,
+                  "before_first_positive": 14,
+                  "tie_at_first_positive": 1
+                }
+              }
+            }
+          },
+          {
+            "band": 2,
+            "n": 193,
+            "positive": 32,
+            "scores": {
+              "at_release": {
+                "all_matched": {
+                  "n": 193,
+                  "positives": 32,
+                  "auroc": 0.6378105590062112,
+                  "average_precision": 0.2691724673740285,
+                  "before_first_positive": 16,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 122,
+                  "positives": 32,
+                  "auroc": 0.6559027777777778,
+                  "average_precision": 0.39169475508278045,
+                  "before_first_positive": 14,
+                  "tie_at_first_positive": 1
+                }
+              },
+              "after_one": {
+                "all_matched": {
+                  "n": 193,
+                  "positives": 32,
+                  "auroc": 0.7521350931677019,
+                  "average_precision": 0.35767009010340073,
+                  "before_first_positive": 37,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 122,
+                  "positives": 32,
+                  "auroc": 0.7704861111111112,
+                  "average_precision": 0.49666846487790056,
+                  "before_first_positive": 28,
+                  "tie_at_first_positive": 1
+                }
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "at_release": {
+            "all_matched": {
+              "n": 607,
+              "positives": 83,
+              "auroc": 0.6300928906465557,
+              "average_precision": 0.23123369562018034,
+              "before_first_positive": 31,
+              "tie_at_first_positive": 1
+            },
+            "REF_win_only": {
+              "n": 345,
+              "positives": 83,
+              "auroc": 0.6546951163432355,
+              "average_precision": 0.3619776878231492,
+              "before_first_positive": 25,
+              "tie_at_first_positive": 1
+            }
+          },
+          "after_one": {
+            "all_matched": {
+              "n": 607,
+              "positives": 83,
+              "auroc": 0.6823323829669825,
+              "average_precision": 0.249927304334093,
+              "before_first_positive": 47,
+              "tie_at_first_positive": 1
+            },
+            "REF_win_only": {
+              "n": 345,
+              "positives": 83,
+              "auroc": 0.7044973788282902,
+              "average_precision": 0.38547215832419357,
+              "before_first_positive": 41,
+              "tie_at_first_positive": 1
+            }
+          }
+        },
+        "pooled_AP_lift": 0.01869360871391265,
+        "band_AP_lifts": [
+          0.0037037657871979435,
+          -0.028094932196610828,
+          0.08849762272937223
+        ],
+        "bands_with_higher_AP": 2,
+        "gate_satisfied": true
+      },
+      "paired_R2_rescue": {
+        "folds": [
+          {
+            "band": 0,
+            "n": 204,
+            "positive": 23,
+            "scores": {
+              "at_release": {
+                "all_matched": {
+                  "n": 204,
+                  "positives": 23,
+                  "auroc": 0.695291856834014,
+                  "average_precision": 0.23533981768555595,
+                  "before_first_positive": 36,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 112,
+                  "positives": 17,
+                  "auroc": 0.7195046439628483,
+                  "average_precision": 0.31445998073894404,
+                  "before_first_positive": 19,
+                  "tie_at_first_positive": 1
+                }
+              },
+              "after_one": {
+                "all_matched": {
+                  "n": 204,
+                  "positives": 23,
+                  "auroc": 0.6844823444631275,
+                  "average_precision": 0.2342158681374145,
+                  "before_first_positive": 26,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 112,
+                  "positives": 17,
+                  "auroc": 0.7294117647058824,
+                  "average_precision": 0.3358646222305536,
+                  "before_first_positive": 19,
+                  "tie_at_first_positive": 1
+                }
+              }
+            }
+          },
+          {
+            "band": 1,
+            "n": 210,
+            "positive": 18,
+            "scores": {
+              "at_release": {
+                "all_matched": {
+                  "n": 210,
+                  "positives": 18,
+                  "auroc": 0.6631944444444444,
+                  "average_precision": 0.36031469636766594,
+                  "before_first_positive": 0,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 111,
+                  "positives": 13,
+                  "auroc": 0.6318681318681318,
+                  "average_precision": 0.4240659110985414,
+                  "before_first_positive": 0,
+                  "tie_at_first_positive": 1
+                }
+              },
+              "after_one": {
+                "all_matched": {
+                  "n": 210,
+                  "positives": 18,
+                  "auroc": 0.6947337962962963,
+                  "average_precision": 0.26277396494665706,
+                  "before_first_positive": 0,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 111,
+                  "positives": 13,
+                  "auroc": 0.6648351648351648,
+                  "average_precision": 0.32440306310632633,
+                  "before_first_positive": 0,
+                  "tie_at_first_positive": 1
+                }
+              }
+            }
+          },
+          {
+            "band": 2,
+            "n": 193,
+            "positive": 17,
+            "scores": {
+              "at_release": {
+                "all_matched": {
+                  "n": 193,
+                  "positives": 17,
+                  "auroc": 0.48495989304812837,
+                  "average_precision": 0.0855831592902259,
+                  "before_first_positive": 32,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 122,
+                  "positives": 13,
+                  "auroc": 0.3937896965419901,
+                  "average_precision": 0.09333560317719083,
+                  "before_first_positive": 13,
+                  "tie_at_first_positive": 1
+                }
+              },
+              "after_one": {
+                "all_matched": {
+                  "n": 193,
+                  "positives": 17,
+                  "auroc": 0.5508021390374331,
+                  "average_precision": 0.1227896873911587,
+                  "before_first_positive": 21,
+                  "tie_at_first_positive": 1
+                },
+                "REF_win_only": {
+                  "n": 122,
+                  "positives": 13,
+                  "auroc": 0.5335215243472125,
+                  "average_precision": 0.1865045574810278,
+                  "before_first_positive": 14,
+                  "tie_at_first_positive": 1
+                }
+              }
+            }
+          }
+        ],
+        "pooled": {
+          "at_release": {
+            "all_matched": {
+              "n": 607,
+              "positives": 58,
+              "auroc": 0.6213962690785755,
+              "average_precision": 0.17520001495970833,
+              "before_first_positive": 0,
+              "tie_at_first_positive": 1
+            },
+            "REF_win_only": {
+              "n": 345,
+              "positives": 43,
+              "auroc": 0.5757739103650085,
+              "average_precision": 0.21332256879641293,
+              "before_first_positive": 0,
+              "tie_at_first_positive": 1
+            }
+          },
+          "after_one": {
+            "all_matched": {
+              "n": 607,
+              "positives": 58,
+              "auroc": 0.6421864204509767,
+              "average_precision": 0.18988251743745882,
+              "before_first_positive": 0,
+              "tie_at_first_positive": 1
+            },
+            "REF_win_only": {
+              "n": 345,
+              "positives": 43,
+              "auroc": 0.6420760819343908,
+              "average_precision": 0.2627727336603367,
+              "before_first_positive": 0,
+              "tie_at_first_positive": 1
+            }
+          }
+        },
+        "pooled_AP_lift": 0.014682502477750492,
+        "band_AP_lifts": [
+          -0.0011239495481414619,
+          -0.09754073142100889,
+          0.03720652810093279
+        ],
+        "bands_with_higher_AP": 1,
+        "gate_satisfied": false
+      }
+    },
+    "gate_two_passed": true
+  },
+  "gate_one": {
+    "menu": [
+      "REF",
+      "P2",
+      "R2"
+    ],
+    "maximum_REF_losses": 3,
+    "minimum_wins": 470,
+    "expert_operating_budget": 4546,
+    "requires_at_least_one_R2_rescued_REF_win": true,
+    "maximum_wins_at_budget": 513,
+    "minimum_operating_expert_for_target": 1850,
+    "passed": true,
+    "interpretation": "Task-wise hindsight allocation of complete observed branches; fitting and calibration omitted."
+  },
+  "reference_sampling_support": {
+    "matched_after_one": {
+      "historical_populations_and_event_counts": [
+        [
+          245,
+          204
+        ],
+        [
+          246,
+          210
+        ],
+        [
+          245,
+          193
+        ]
+      ],
+      "expected_from_60_per_band": 148.44400199104032,
+      "probability_zero_from_split_SRS": 0.0
+    },
+    "R2_REF_win_losses": {
+      "historical_populations_and_event_counts": [
+        [
+          245,
+          26
+        ],
+        [
+          246,
+          25
+        ],
+        [
+          245,
+          32
+        ]
+      ],
+      "expected_from_60_per_band": 20.301642608262817,
+      "probability_zero_from_split_SRS": 1.523489579278569e-11
+    },
+    "R2_REF_win_rescues": {
+      "historical_populations_and_event_counts": [
+        [
+          245,
+          17
+        ],
+        [
+          246,
+          13
+        ],
+        [
+          245,
+          13
+        ]
+      ],
+      "expected_from_60_per_band": 10.517670482827278,
+      "probability_zero_from_split_SRS": 3.856638552937183e-06
+    },
+    "R2_REF_win_spoils": {
+      "historical_populations_and_event_counts": [
+        [
+          245,
+          2
+        ],
+        [
+          246,
+          1
+        ],
+        [
+          245,
+          1
+        ]
+      ],
+      "expected_from_60_per_band": 0.9785963165754106,
+      "probability_zero_from_split_SRS": 0.32510011405683453
+    }
+  },
+  "native_probe_authorization_gates_passed": true,
+  "new_native_runs": 0,
+  "new_inference_calls": 0
+}

@@ -1,0 +1,68 @@
+{
+  "chronology_counts": {
+    "available": 607,
+    "absorbed_after_one": 14,
+    "unavailable_release": 115
+  },
+  "original_eligible": 639,
+  "original_eligible_ref_wins": 373,
+  "oracle": {
+    "min_cost_witness": {
+      "wins": 495,
+      "expert": 1850,
+      "losses": 3,
+      "rescues": 39
+    },
+    "max_wins_witness": {
+      "wins": 513,
+      "expert": 2577,
+      "losses": 0,
+      "rescues": 22
+    }
+  },
+  "matched_predictions": {
+    "ref_loss_R2": {
+      "at_release": {
+        "pooled": 0.2312336956201803,
+        "per_band": [
+          0.21793394137531014,
+          0.23653832600315078,
+          0.26917246737402845
+        ],
+        "max_refit_probability_error": 3.3306690738754696e-16
+      },
+      "after_one": {
+        "pooled": 0.24992730433409308,
+        "per_band": [
+          0.22163770716250814,
+          0.20844339380653978,
+          0.3576700901034006
+        ],
+        "max_refit_probability_error": 8.049116928532385e-16
+      },
+      "passed": true
+    },
+    "paired_R2_rescue": {
+      "at_release": {
+        "pooled": 0.17520001495970838,
+        "per_band": [
+          0.23533981768555595,
+          0.36031469636766605,
+          0.08558315929022592
+        ],
+        "max_refit_probability_error": 4.440892098500626e-16
+      },
+      "after_one": {
+        "pooled": 0.18988251743745888,
+        "per_band": [
+          0.23421586813741455,
+          0.26277396494665706,
+          0.1227896873911587
+        ],
+        "max_refit_probability_error": 4.996003610813204e-16
+      },
+      "passed": false
+    }
+  },
+  "approved": true
+}

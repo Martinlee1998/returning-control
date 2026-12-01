@@ -75,6 +75,7 @@ def table_inputs(work):
         native_interactive=native,
         native_public_state_development=load(work / "native_development.json"),
         native_timing_pilot=load(work / "native_timing_pilot.json"),
+        native_rescue_timing=load(work / "native_rescue_timing.json"),
         native_timing_development=dict(
             raw=timing["raw"],
             calibrated={scorer: {risk: panel["pooled"] for risk, panel in populations.items()}
@@ -141,6 +142,9 @@ def replay_revisions(work, refit):
     run(HERE / "native_development/timing_development/verify.py", work,
         log_name="native_timing_development")
     print("All 736 timing tasks, 90 calibrated cells, 450 accounts and permanent mixtures verified.")
+    run(HERE / "native_development/rescue_timing/verify.py", work,
+        "--output", work / "native_rescue_timing.json", log_name="native_rescue_timing")
+    print("Rescue timing, separate room-band calibration, and learned versus fixed controllers verified.")
     if refit:
         run(HERE / "scone/fair_rankers/verify.py", work, "--refit", log_name="ranker_refit")
         fitted = work / "external_refit.json.gz"

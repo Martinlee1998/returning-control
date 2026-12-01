@@ -1,0 +1,12 @@
+{
+  "new_provider_known_plus_reserved_cap_usd": 5,
+  "prior_scoped_known_plus_reserved_usd": 12.1195368,
+  "user_total_provider_cap_usd": 100,
+  "expert_wall_timeout_seconds": 180,
+  "expert_output_token_cap": 256,
+  "native_worker_slots": 24,
+  "receiver_backend": "Inherited vllm_worker with 16 sequences and 1024 batched tokens",
+  "input_cache": ["formal", "pilot", "development"],
+  "native_paths": 540,
+  "fresh_ids_allocated": 0
+}

@@ -1,0 +1,37 @@
+{
+  "rotation_order": [
+    {"training_band": 0, "calibration_band": 1, "assessment_band": 2},
+    {"training_band": 1, "calibration_band": 2, "assessment_band": 0},
+    {"training_band": 2, "calibration_band": 0, "assessment_band": 1}
+  ],
+  "training_ids": "the 60 ROSTER.json tasks in the training band",
+  "calibration_and_assessment_ids": "all old games in the respective DEVELOPMENT_BANDS.json band",
+  "bands": [
+    {"number": 0, "allocated": 245, "eligible": 211, "eligible_ref_wins": 118},
+    {"number": 1, "allocated": 246, "eligible": 218, "eligible_ref_wins": 117},
+    {"number": 2, "allocated": 245, "eligible": 210, "eligible_ref_wins": 138}
+  ],
+  "features": ["s", "repeat", "choice_uncertainty", "public_progress_count", "steps_since_progress", "target_held", "step"],
+  "utility_expert_price": 0.05,
+  "ridge_penalty_on_mean_squared_loss": 0.25,
+  "logistic_C": 0.1,
+  "logistic_max_iter": 1000,
+  "value_zero_observations": 0,
+  "empty_score_training_policy": "retain REF",
+  "tie_priority_at_return": ["REF", "P2", "P4", "policy_specific_trial"],
+  "tie_priority_within_trial": ["permanent", "wait_if_available", "rescue"],
+  "candidates": {"adaptive": "dynamic D0/D1/D2 or P2", "permanent": null, "fixed_delay": "D1", "fixed_trigger": "original R2"},
+  "marginal_alpha": 0.005,
+  "conditional_alpha": 0.005,
+  "marginal_ranks": [1, 1, 1],
+  "conditional_ranks": [0, 0, 0],
+  "primary_calibration_account": "REF-first, ascending score then task id, strict boundary",
+  "new_branch_request_fields": ["task_id", "arm", "rotation", "controller", "stage", "reason"],
+  "new_branch_key": ["task_id", "arm"],
+  "new_branch_arms": ["D0", "D1", "D2"],
+  "parent_window": 8,
+  "burst_limit": 1,
+  "burst_actions": 3,
+  "native_horizon": 40,
+  "reserved_ids_allocated": 0
+}
