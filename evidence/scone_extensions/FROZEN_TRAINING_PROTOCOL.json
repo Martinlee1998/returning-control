@@ -1,0 +1,65 @@
+{
+  "frozen_before_launch": true,
+  "seeds": [
+    181121,
+    181122,
+    181123
+  ],
+  "domains": [
+    "alchemy",
+    "scene",
+    "tangrams"
+  ],
+  "jobs": 9,
+  "epochs": 25,
+  "source_split": "unchanged original source_holdout train_view; read-only symlinks",
+  "fit_rows": {
+    "alchemy": 966,
+    "scene": 1110,
+    "tangram": 1192
+  },
+  "model": "original Fried et al. implementation; fresh initialization",
+  "optimizer": "original Adam defaults",
+  "checkpoint": "first maximum official DEV terminal-state accuracy",
+  "vocabulary": "unchanged original fit-token vocabulary construction",
+  "official_test": "not loaded; original DEV-as-test placeholder retained",
+  "dimensions": {
+    "alchemy": [
+      50,
+      50,
+      50
+    ],
+    "scene": [
+      100,
+      100,
+      100
+    ],
+    "tangrams": [
+      50,
+      50,
+      100
+    ]
+  },
+  "dimensions_order": [
+    "encoder/decoder state",
+    "action embedding",
+    "attention"
+  ],
+  "dropout": {
+    "alchemy": 0.1,
+    "scene": 0.1,
+    "tangrams": 0.3
+  },
+  "other_flags": [
+    "bidi",
+    "attention",
+    "factored_multihead_contextual",
+    "feed_actions_to_decoder"
+  ],
+  "scene_compatibility": "existing scene_gc_compat boundary mode; no model/statistic change",
+  "runtime": "existing CPython3.6/DyNet2.0.3 CPU environment",
+  "output": "only original best checkpoint, original small training/dev stats, logs and receipts",
+  "native_score_changes": false,
+  "export_or_expert_inference": false,
+  "registered": 1796016336.146704
+}

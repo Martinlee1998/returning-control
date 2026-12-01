@@ -1,0 +1,84 @@
+{
+  "effects": {
+    "pooled": {
+      "entry_main_average": {
+        "target_n": 2941,
+        "target_all5_count_difference": 18.75,
+        "target_all5_rate_difference_pp": 0.6375382522951377,
+        "ci95_target_all5_rate_pp": [
+          0.20401224073444407,
+          1.0965657939476368
+        ]
+      },
+      "return_main_average": {
+        "target_n": 2941,
+        "target_all5_count_difference": 5.25,
+        "target_all5_rate_difference_pp": 0.17851071064263857,
+        "ci95_target_all5_rate_pp": [
+          0.059503570214212854,
+          0.3060183611016661
+        ]
+      }
+    },
+    "alchemy": {
+      "entry_main_average": {
+        "target_n": 773,
+        "target_all5_count_difference": 5.25,
+        "target_all5_rate_difference_pp": 0.6791720569210866,
+        "ci95_target_all5_rate_pp": [
+          -0.129366106080207,
+          1.5523932729624839
+        ]
+      },
+      "return_main_average": {
+        "target_n": 773,
+        "target_all5_count_difference": 1.25,
+        "target_all5_rate_difference_pp": 0.16170763260025872,
+        "ci95_target_all5_rate_pp": [
+          0.0,
+          0.35575679172056923
+        ]
+      }
+    },
+    "scene": {
+      "entry_main_average": {
+        "target_n": 1122,
+        "target_all5_count_difference": 5.5,
+        "target_all5_rate_difference_pp": 0.49019607843137253,
+        "ci95_target_all5_rate_pp": [
+          -0.17825311942959002,
+          1.2032085561497325
+        ]
+      },
+      "return_main_average": {
+        "target_n": 1122,
+        "target_all5_count_difference": -0.5,
+        "target_all5_rate_difference_pp": -0.044563279857397504,
+        "ci95_target_all5_rate_pp": [
+          -0.20053475935828877,
+          0.08912655971479501
+        ]
+      }
+    },
+    "tangram": {
+      "entry_main_average": {
+        "target_n": 1046,
+        "target_all5_count_difference": 8.0,
+        "target_all5_rate_difference_pp": 0.7648183556405354,
+        "ci95_target_all5_rate_pp": [
+          0.0,
+          1.5535372848948374
+        ]
+      },
+      "return_main_average": {
+        "target_n": 1046,
+        "target_all5_count_difference": 4.5,
+        "target_all5_rate_difference_pp": 0.43021032504780116,
+        "ci95_target_all5_rate_pp": [
+          0.19120458891013384,
+          0.7409177820267686
+        ]
+      }
+    }
+  }
+}

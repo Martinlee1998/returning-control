@@ -1,0 +1,149 @@
+{
+  "status": "complete",
+  "groups": [
+    {
+      "seed": 181121,
+      "domain": "alchemy",
+      "entry": "risk",
+      "tasks": 376,
+      "native_transitions": 2450,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181121,
+      "domain": "alchemy",
+      "entry": "uniform",
+      "tasks": 376,
+      "native_transitions": 2422,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181121,
+      "domain": "scene",
+      "entry": "risk",
+      "tasks": 560,
+      "native_transitions": 3762,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181121,
+      "domain": "scene",
+      "entry": "uniform",
+      "tasks": 560,
+      "native_transitions": 3642,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181121,
+      "domain": "tangram",
+      "entry": "risk",
+      "tasks": 532,
+      "native_transitions": 3408,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181121,
+      "domain": "tangram",
+      "entry": "uniform",
+      "tasks": 532,
+      "native_transitions": 3378,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181122,
+      "domain": "alchemy",
+      "entry": "risk",
+      "tasks": 376,
+      "native_transitions": 2426,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181122,
+      "domain": "alchemy",
+      "entry": "uniform",
+      "tasks": 376,
+      "native_transitions": 2410,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181122,
+      "domain": "scene",
+      "entry": "risk",
+      "tasks": 560,
+      "native_transitions": 3702,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181122,
+      "domain": "scene",
+      "entry": "uniform",
+      "tasks": 560,
+      "native_transitions": 3624,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181122,
+      "domain": "tangram",
+      "entry": "risk",
+      "tasks": 532,
+      "native_transitions": 3414,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181122,
+      "domain": "tangram",
+      "entry": "uniform",
+      "tasks": 532,
+      "native_transitions": 3372,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181123,
+      "domain": "alchemy",
+      "entry": "risk",
+      "tasks": 376,
+      "native_transitions": 2504,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181123,
+      "domain": "alchemy",
+      "entry": "uniform",
+      "tasks": 376,
+      "native_transitions": 2440,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181123,
+      "domain": "scene",
+      "entry": "risk",
+      "tasks": 560,
+      "native_transitions": 3756,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181123,
+      "domain": "scene",
+      "entry": "uniform",
+      "tasks": 560,
+      "native_transitions": 3600,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181123,
+      "domain": "tangram",
+      "entry": "risk",
+      "tasks": 532,
+      "native_transitions": 3366,
+      "four_strict_branches_calls_tokens_verified": true
+    },
+    {
+      "seed": 181123,
+      "domain": "tangram",
+      "entry": "uniform",
+      "tasks": 532,
+      "native_transitions": 3384,
+      "four_strict_branches_calls_tokens_verified": true
+    }
+  ]
+}

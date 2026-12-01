@@ -1,0 +1,71 @@
+{
+  "fixed_design": [
+    {
+      "seed": "181119",
+      "policy": "permanent",
+      "calibration_n": 734,
+      "calibration_reference_successes": 208,
+      "target_n": 734,
+      "target_reference_successes": 239,
+      "realized_misses": 1,
+      "miss_fraction_all_consulted": 0.0013623978201634877,
+      "miss_fraction_reference_successes": 0.0041841004184100415,
+      "target_calls": 924,
+      "target_successes": 246,
+      "full_pool_reference_successes": 447,
+      "expected_reference_successes": 223.5
+    },
+    {
+      "seed": "181119",
+      "policy": "reentry",
+      "calibration_n": 734,
+      "calibration_reference_successes": 208,
+      "target_n": 734,
+      "target_reference_successes": 239,
+      "realized_misses": 1,
+      "miss_fraction_all_consulted": 0.0013623978201634877,
+      "miss_fraction_reference_successes": 0.0041841004184100415,
+      "target_calls": 448,
+      "target_successes": 251,
+      "full_pool_reference_successes": 447,
+      "expected_reference_successes": 223.5
+    },
+    {
+      "seed": "181120",
+      "policy": "permanent",
+      "calibration_n": 734,
+      "calibration_reference_successes": 229,
+      "target_n": 734,
+      "target_reference_successes": 229,
+      "realized_misses": 2,
+      "miss_fraction_all_consulted": 0.0027247956403269754,
+      "miss_fraction_reference_successes": 0.008733624454148471,
+      "target_calls": 1081,
+      "target_successes": 232,
+      "full_pool_reference_successes": 458,
+      "expected_reference_successes": 229.0
+    },
+    {
+      "seed": "181120",
+      "policy": "reentry",
+      "calibration_n": 734,
+      "calibration_reference_successes": 229,
+      "target_n": 734,
+      "target_reference_successes": 229,
+      "realized_misses": 4,
+      "miss_fraction_all_consulted": 0.005449591280653951,
+      "miss_fraction_reference_successes": 0.017467248908296942,
+      "target_calls": 473,
+      "target_successes": 236,
+      "full_pool_reference_successes": 458,
+      "expected_reference_successes": 229.0
+    }
+  ],
+  "nominal_alpha": 0.005,
+  "rank": 3,
+  "marginal_envelope_bound": 0.004081632653061225,
+  "primary_expected_misses": 2.9959183673469387,
+  "primary_expected_reference_successes": 226.25,
+  "primary_ratio_of_expected_counts": 0.013241628142969895,
+  "warning": "Ratio of expectations is not expectation of per-split ratio; realized batch fraction is not a guarantee. Rank-zero conditional cases must retain reference."
+}

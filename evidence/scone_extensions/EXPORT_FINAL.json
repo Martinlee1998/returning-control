@@ -1,0 +1,69 @@
+{
+  "status": "complete",
+  "jobs": [
+    {
+      "seed": 181122,
+      "domain": "tangram",
+      "status": "complete",
+      "n_primary": 2130,
+      "end": 1796017040.1709478
+    },
+    {
+      "seed": 181121,
+      "domain": "tangram",
+      "status": "complete",
+      "n_primary": 2130,
+      "end": 1796017040.508182
+    },
+    {
+      "seed": 181121,
+      "domain": "alchemy",
+      "status": "complete",
+      "n_primary": 1505,
+      "end": 1796017041.426249
+    },
+    {
+      "seed": 181122,
+      "domain": "alchemy",
+      "status": "complete",
+      "n_primary": 1505,
+      "end": 1796017041.7033238
+    },
+    {
+      "seed": 181123,
+      "domain": "tangram",
+      "status": "complete",
+      "n_primary": 2130,
+      "end": 1796017060.7793143
+    },
+    {
+      "seed": 181123,
+      "domain": "alchemy",
+      "status": "complete",
+      "n_primary": 1505,
+      "end": 1796017063.777587
+    },
+    {
+      "seed": 181122,
+      "domain": "scene",
+      "status": "complete",
+      "n_primary": 2242,
+      "end": 1796017954.9369254
+    },
+    {
+      "seed": 181121,
+      "domain": "scene",
+      "status": "complete",
+      "n_primary": 2242,
+      "end": 1796017964.6180472
+    },
+    {
+      "seed": 181123,
+      "domain": "scene",
+      "status": "complete",
+      "n_primary": 2242,
+      "end": 1796017968.5206294
+    }
+  ],
+  "end": 1796017968.5219502
+}

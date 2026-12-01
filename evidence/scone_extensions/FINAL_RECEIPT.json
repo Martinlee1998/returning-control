@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "jobs": [
+    {
+      "seed": 181121,
+      "domain": "tangrams",
+      "pid": 18645,
+      "status": "complete",
+      "start": 1796016336.1573768,
+      "end": 1796016693.5020554,
+      "returncode": 0
+    },
+    {
+      "seed": 181123,
+      "domain": "tangrams",
+      "pid": 18650,
+      "status": "complete",
+      "start": 1796016336.165296,
+      "end": 1796016696.4290938,
+      "returncode": 0
+    },
+    {
+      "seed": 181122,
+      "domain": "tangrams",
+      "pid": 18644,
+      "status": "complete",
+      "start": 1796016336.1603723,
+      "end": 1796016700.0025277,
+      "returncode": 0
+    },
+    {
+      "seed": 181123,
+      "domain": "alchemy",
+      "pid": 18648,
+      "status": "complete",
+      "start": 1796016336.1617823,
+      "end": 1796016793.692706,
+      "returncode": 0
+    },
+    {
+      "seed": 181122,
+      "domain": "alchemy",
+      "pid": 18642,
+      "status": "complete",
+      "start": 1796016336.1581726,
+      "end": 1796016802.2128718,
+      "returncode": 0
+    },
+    {
+      "seed": 181121,
+      "domain": "alchemy",
+      "pid": 18634,
+      "status": "complete",
+      "start": 1796016336.1559584,
+      "end": 1796016805.6602628,
+      "returncode": 0
+    },
+    {
+      "seed": 181122,
+      "domain": "scene",
+      "pid": 18640,
+      "status": "complete",
+      "start": 1796016336.1598532,
+      "end": 1796017807.4880545,
+      "returncode": 0
+    },
+    {
+      "seed": 181123,
+      "domain": "scene",
+      "pid": 18647,
+      "status": "complete",
+      "start": 1796016336.1622932,
+      "end": 1796017823.7456656,
+      "returncode": 0
+    },
+    {
+      "seed": 181121,
+      "domain": "scene",
+      "pid": 18636,
+      "status": "complete",
+      "start": 1796016336.1563065,
+      "end": 1796017828.7190514,
+      "returncode": 0
+    }
+  ],
+  "end": 1796017828.7205794,
+  "training_only": true,
+  "full_evaluation_complete": false
+}

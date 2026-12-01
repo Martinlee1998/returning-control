@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "source_files": {
+    "joint_entry_return/181119/alchemy/episodes.jsonl": {
+      "sha256": "319461cabebc6d96634baff58af359f8bb3c966af683ba9fb000b29d2ee3d312",
+      "size": 525661
+    },
+    "joint_entry_return/181119/alchemy/native.jsonl": {
+      "sha256": "061b40847dd97e92b15f63ce2c8bf81c0a48977fbe09197de866a9876d27a70e",
+      "size": 1038895
+    },
+    "joint_entry_return/181119/scene/episodes.jsonl": {
+      "sha256": "5a2799185be49c698fc0c4783dbe95e7fddabe99a071e9ff885d324f5b75eb48",
+      "size": 777953
+    },
+    "joint_entry_return/181119/scene/native.jsonl": {
+      "sha256": "03f552f24d7e2a230d02b73e807501e4e6c6909a945c3846b167266511b83801",
+      "size": 1831922
+    },
+    "joint_entry_return/181119/tangram/episodes.jsonl": {
+      "sha256": "bb5e9075ff59af362866dfe018ffb1a31933f47bf3c59a729df9000f1dd57a76",
+      "size": 741394
+    },
+    "joint_entry_return/181119/tangram/native.jsonl": {
+      "sha256": "aef7e151667caebaf4bf270748f527b8f6378647617f001ebd101340b18ef22e",
+      "size": 1279277
+    },
+    "joint_entry_return/181120/alchemy/episodes.jsonl": {
+      "sha256": "f12150836c928459b19979c27033d75b1d41e4ee5b9e62800e125ed2077daaa5",
+      "size": 525758
+    },
+    "joint_entry_return/181120/alchemy/native.jsonl": {
+      "sha256": "082c6bbe320bb33b99f66cf4c9a144a1b3f8a9cbd40a3a7d51e7060b48584a5c",
+      "size": 1044562
+    },
+    "joint_entry_return/181120/scene/episodes.jsonl": {
+      "sha256": "a27816e89cce25aaf60eac35bb25b77001b18d6c8a47d9da9641645ef0372afa",
+      "size": 777195
+    },
+    "joint_entry_return/181120/scene/native.jsonl": {
+      "sha256": "390fb5bd8d909a132ec6eff7d71144bda7d88852a54357d29a0bba6644523159",
+      "size": 1826840
+    },
+    "joint_entry_return/181120/tangram/episodes.jsonl": {
+      "sha256": "c9968534304644778e3f219e55cb0f66e916f01dbd3b055b3f4976e20078a37b",
+      "size": 740425
+    },
+    "joint_entry_return/181120/tangram/native.jsonl": {
+      "sha256": "50eaee1ecee53d6455dbc2a00a68fd128cf567a92bb813b322233fb340748cfc",
+      "size": 1270193
+    },
+    "reentry_replication/181119/alchemy/episodes.jsonl": {
+      "sha256": "fafbbbdd294252ac55ccbaa7315067b21768198286a86c0b751c560845ffcdd9",
+      "size": 440065
+    },
+    "reentry_replication/181119/alchemy/native.jsonl": {
+      "sha256": "89a37cb617ad3bee0907812662099e466447582cfbe4078c08d0b9c9638329d9",
+      "size": 1048233
+    },
+    "reentry_replication/181119/scene/episodes.jsonl": {
+      "sha256": "bd6f3f2b0068988fee227aecc4ab732e2420c179042966316a58634006ba2a9c",
+      "size": 652901
+    },
+    "reentry_replication/181119/scene/native.jsonl": {
+      "sha256": "f6e726fd79e51507c39d20d857f64c646f2bb5aa46109f15805995cdba1ba305",
+      "size": 1856609
+    },
+    "reentry_replication/181119/tangram/episodes.jsonl": {
+      "sha256": "06ce8b6071be2dd393afb131e668d848558ad779a2861a56f2f5f87e385ed897",
+      "size": 620125
+    },
+    "reentry_replication/181119/tangram/native.jsonl": {
+      "sha256": "1c5169eb55afd57e8bfaf361bbda3853f2209860749568b08f767c9cef111cf6",
+      "size": 1284002
+    },
+    "reentry_replication/181120/alchemy/episodes.jsonl": {
+      "sha256": "c14370f701e68c55da64117d5f6cbd90f888644ae99d63fb1938614f1783f479",
+      "size": 440317
+    },
+    "reentry_replication/181120/alchemy/native.jsonl": {
+      "sha256": "2e23ca74b143c83ffa2ff40f0d8142ac3f1ae3e1f1de02266a61e1f7a6e49281",
+      "size": 1056021
+    },
+    "reentry_replication/181120/scene/episodes.jsonl": {
+      "sha256": "63b1f038448d75b60ee3137b3ef2e681c2e866ed9328e18f0c7c5baaa26eca18",
+      "size": 655146
+    },
+    "reentry_replication/181120/scene/native.jsonl": {
+      "sha256": "7956da7dfe7b3d6acb1f406e54dc4fb003c1172e1e2a6d401e4e736c98d4bf0b",
+      "size": 1901549
+    },
+    "reentry_replication/181120/tangram/episodes.jsonl": {
+      "sha256": "ec33578783682162fb600a48bfe5f45cd72c43a1d4a4aec61a29f6ec019e5d48",
+      "size": 619128
+    },
+    "reentry_replication/181120/tangram/native.jsonl": {
+      "sha256": "ef0da70e5e9949fe11874af999b9e2f47acff3faf7cc86a12cd6230813e67c00",
+      "size": 1276816
+    },
+    "source_replication/181119/alchemy/native/baseline.jsonl": {
+      "sha256": "33a1a9831073229660315845187b370fbb67e77db3988bb051d98e206a803e8c",
+      "size": 859019
+    },
+    "source_replication/181119/alchemy/native/block_outcomes.jsonl": {
+      "sha256": "47ce0c8b70fb8df30b42d54282933dc50a49767ffa9cf7e92edad8734ec61ac2",
+      "size": 1482846
+    },
+    "source_replication/181119/alchemy/native/lattice.jsonl": {
+      "sha256": "5ed3a41e0cd1379a31b0d98fe313297ff20686b54d4861d68adf1ce707f328df",
+      "size": 5645144
+    },
+    "source_replication/181119/scene/native/baseline.jsonl": {
+      "sha256": "02fe91a8a34e820a1f25e2b5d5307d1ff6c410e98966ee1d78fd4c234422f73a",
+      "size": 1636274
+    },
+    "source_replication/181119/scene/native/block_outcomes.jsonl": {
+      "sha256": "1e2f2ae0f861f7e9972dcc69fb0431ec21e409d0a4740217dab1c869e5fa3842",
+      "size": 2191973
+    },
+    "source_replication/181119/scene/native/lattice.jsonl": {
+      "sha256": "ab2ef1da76551f03d487be2cefc52257922987f5290218cebc59d480ca81c19f",
+      "size": 10140521
+    },
+    "source_replication/181119/tangram/native/baseline.jsonl": {
+      "sha256": "3ec6e7d1fc8dff40d32d48625543a6cffbe94eebe3754384188bee6d0fd89121",
+      "size": 858224
+    },
+    "source_replication/181119/tangram/native/block_outcomes.jsonl": {
+      "sha256": "77a120f988732ee1b1545efd0d14287c7a13f0cc0443569d6f5611582913e65d",
+      "size": 2115374
+    },
+    "source_replication/181119/tangram/native/lattice.jsonl": {
+      "sha256": "58e859aeb8b6d427fcbf70e19493c44f9ef702a89bcd024c329367796eb44eb4",
+      "size": 6679958
+    },
+    "source_replication/181120/alchemy/native/baseline.jsonl": {
+      "sha256": "ecb7a7900d4291fe603b1dbc945761a4b5d0ada900107f9062238d50546e082c",
+      "size": 859343
+    },
+    "source_replication/181120/alchemy/native/block_outcomes.jsonl": {
+      "sha256": "55197f154328f011c056eb12458eb224dcc8459f59025dfa5f98a18b43dc2a3f",
+      "size": 1482807
+    },
+    "source_replication/181120/alchemy/native/lattice.jsonl": {
+      "sha256": "0a6b48bf982296bded6ed1936d135ed5557afd8c6c1a76839f4f856f06e23ee4",
+      "size": 5642120
+    },
+    "source_replication/181120/scene/native/baseline.jsonl": {
+      "sha256": "76348ccdeeff54d96c8db8469fe575944e165ccf6f489ed213c994c62db19434",
+      "size": 1636262
+    },
+    "source_replication/181120/scene/native/block_outcomes.jsonl": {
+      "sha256": "7c63bf3606d4010314f073f385707dd5e0c0dd847a3bbfa3451d724a71677598",
+      "size": 2191986
+    },
+    "source_replication/181120/scene/native/lattice.jsonl": {
+      "sha256": "470be3f21cfb220bb304e5dcf674ccd2b522014c7681983611499c7175fc83fa",
+      "size": 10145195
+    },
+    "source_replication/181120/tangram/native/baseline.jsonl": {
+      "sha256": "c4fa705339d5202a6a1ea2352fd52d29cc461fd1c93ea5a1b794584b948c7551",
+      "size": 858470
+    },
+    "source_replication/181120/tangram/native/block_outcomes.jsonl": {
+      "sha256": "b8076603a57b69de4e10a51a72799ed48e519615e349da527f4eae3fdd708459",
+      "size": 2114693
+    },
+    "source_replication/181120/tangram/native/lattice.jsonl": {
+      "sha256": "168b7dac9e78ea6e515bb07a5d2f1edb1a742d92745183344bd62b415caa29ac",
+      "size": 6677258
+    }
+  },
+  "source_root_label": "original SCONE project results/deadline_20261118",
+  "input_summary": {
+    "individual_source_files": 42,
+    "unique_tasks": 5877,
+    "seed_records": 11754,
+    "enrollment_rows_across_seed_and_entry": 5872
+  },
+  "verified_compact_artifacts": {
+    "block_policy_ranks.csv.gz": {
+      "size_bytes": 87041,
+      "sha256": "a3e0c57b71f38584aec5b45b4cf440b2e2b4a6dcab835845ea685b36e58df4c6"
+    },
+    "scone_numeric.json.gz": {
+      "size_bytes": 556892,
+      "sha256": "eeca12a5da91c00c300a92454a57a076ceefdada575ba3b2eccf19d50a2a7e38"
+    }
+  }
+}

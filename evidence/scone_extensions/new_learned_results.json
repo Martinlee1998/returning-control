@@ -1,0 +1,3014 @@
+{
+  "draws": 10000,
+  "cutoff_rank": 2,
+  "bound": 0.004987531172069825,
+  "training_blocks": 334,
+  "formal_blocks": 400,
+  "deployment_blocks": 734,
+  "billing": {
+    "181121": {
+      "training_blocks": 334,
+      "training_tasks": 593,
+      "training_extra_initial": 259,
+      "training_fourth": 585,
+      "training_reference_fifth": 593,
+      "training_distinct_fifth": 55,
+      "training_later_calls": 1233,
+      "training_risk_reference_later": 663,
+      "training_reference_wins": 97,
+      "background_wins": 2237
+    },
+    "181122": {
+      "training_blocks": 334,
+      "training_tasks": 591,
+      "training_extra_initial": 257,
+      "training_fourth": 582,
+      "training_reference_fifth": 591,
+      "training_distinct_fifth": 45,
+      "training_later_calls": 1218,
+      "training_risk_reference_later": 661,
+      "training_reference_wins": 99,
+      "background_wins": 2217
+    },
+    "181123": {
+      "training_blocks": 334,
+      "training_tasks": 586,
+      "training_extra_initial": 252,
+      "training_fourth": 576,
+      "training_reference_fifth": 586,
+      "training_distinct_fifth": 46,
+      "training_later_calls": 1208,
+      "training_risk_reference_later": 661,
+      "training_reference_wins": 92,
+      "background_wins": 2169
+    }
+  },
+  "score_selection": {
+    "181121": {
+      "selected": {
+        "permanent": "failure",
+        "reentry": "failure"
+      },
+      "oof": {
+        "permanent": {
+          "raw": {
+            "calls": 655,
+            "wins": 97,
+            "misses": 0
+          },
+          "failure": {
+            "calls": 583,
+            "wins": 98,
+            "misses": 0
+          },
+          "rescue": {
+            "calls": 663,
+            "wins": 97,
+            "misses": 0
+          }
+        },
+        "reentry": {
+          "raw": {
+            "calls": 504,
+            "wins": 98,
+            "misses": 0
+          },
+          "failure": {
+            "calls": 337,
+            "wins": 101,
+            "misses": 0
+          },
+          "rescue": {
+            "calls": 663,
+            "wins": 97,
+            "misses": 0
+          }
+        }
+      },
+      "support": {
+        "nodes": 1233,
+        "failure_positive": 777,
+        "rescue_positive": 25
+      },
+      "fold_support": [
+        {
+          "nodes": 988,
+          "failure_positive": 623,
+          "rescue_positive": 23
+        },
+        {
+          "nodes": 981,
+          "failure_positive": 611,
+          "rescue_positive": 20
+        },
+        {
+          "nodes": 1000,
+          "failure_positive": 630,
+          "rescue_positive": 24
+        },
+        {
+          "nodes": 981,
+          "failure_positive": 612,
+          "rescue_positive": 18
+        },
+        {
+          "nodes": 982,
+          "failure_positive": 632,
+          "rescue_positive": 15
+        }
+      ]
+    },
+    "181122": {
+      "selected": {
+        "permanent": "rescue",
+        "reentry": "raw"
+      },
+      "oof": {
+        "permanent": {
+          "raw": {
+            "calls": 594,
+            "wins": 100,
+            "misses": 0
+          },
+          "failure": {
+            "calls": 621,
+            "wins": 100,
+            "misses": 0
+          },
+          "rescue": {
+            "calls": 582,
+            "wins": 99,
+            "misses": 0
+          }
+        },
+        "reentry": {
+          "raw": {
+            "calls": 272,
+            "wins": 102,
+            "misses": 0
+          },
+          "failure": {
+            "calls": 628,
+            "wins": 100,
+            "misses": 0
+          },
+          "rescue": {
+            "calls": 560,
+            "wins": 99,
+            "misses": 0
+          }
+        }
+      },
+      "support": {
+        "nodes": 1218,
+        "failure_positive": 736,
+        "rescue_positive": 21
+      },
+      "fold_support": [
+        {
+          "nodes": 961,
+          "failure_positive": 560,
+          "rescue_positive": 19
+        },
+        {
+          "nodes": 970,
+          "failure_positive": 588,
+          "rescue_positive": 13
+        },
+        {
+          "nodes": 988,
+          "failure_positive": 608,
+          "rescue_positive": 17
+        },
+        {
+          "nodes": 976,
+          "failure_positive": 579,
+          "rescue_positive": 16
+        },
+        {
+          "nodes": 977,
+          "failure_positive": 609,
+          "rescue_positive": 19
+        }
+      ]
+    },
+    "181123": {
+      "selected": {
+        "permanent": "rescue",
+        "reentry": "raw"
+      },
+      "oof": {
+        "permanent": {
+          "raw": {
+            "calls": 440,
+            "wins": 94,
+            "misses": 0
+          },
+          "failure": {
+            "calls": 553,
+            "wins": 96,
+            "misses": 0
+          },
+          "rescue": {
+            "calls": 316,
+            "wins": 96,
+            "misses": 0
+          }
+        },
+        "reentry": {
+          "raw": {
+            "calls": 238,
+            "wins": 97,
+            "misses": 0
+          },
+          "failure": {
+            "calls": 395,
+            "wins": 96,
+            "misses": 0
+          },
+          "rescue": {
+            "calls": 362,
+            "wins": 96,
+            "misses": 0
+          }
+        }
+      },
+      "support": {
+        "nodes": 1208,
+        "failure_positive": 766,
+        "rescue_positive": 15
+      },
+      "fold_support": [
+        {
+          "nodes": 966,
+          "failure_positive": 605,
+          "rescue_positive": 13
+        },
+        {
+          "nodes": 954,
+          "failure_positive": 606,
+          "rescue_positive": 10
+        },
+        {
+          "nodes": 966,
+          "failure_positive": 621,
+          "rescue_positive": 13
+        },
+        {
+          "nodes": 964,
+          "failure_positive": 602,
+          "rescue_positive": 10
+        },
+        {
+          "nodes": 982,
+          "failure_positive": 630,
+          "rescue_positive": 14
+        }
+      ]
+    }
+  },
+  "fixed_cutoffs": {
+    "181121": {
+      "raw/permanent": {
+        "score": 0.12443625213739239,
+        "tie": "4f67fbd74218eb10580ac6197b3f0be5d11105f093920d5f6d8cd9ad70032b83",
+        "eligible_node_rank": 1877
+      },
+      "raw/reentry": {
+        "score": 0.12443625213739239,
+        "tie": "4f67fbd74218eb10580ac6197b3f0be5d11105f093920d5f6d8cd9ad70032b83",
+        "eligible_node_rank": 1877
+      },
+      "failure/permanent": {
+        "score": 0.827808845632822,
+        "tie": "04d3c1c95a3e3d38be22323ff3435f6144f4595834ad9ba849f9730fa9f8e140",
+        "eligible_node_rank": 1718
+      },
+      "failure/reentry": {
+        "score": 0.827808845632822,
+        "tie": "04d3c1c95a3e3d38be22323ff3435f6144f4595834ad9ba849f9730fa9f8e140",
+        "eligible_node_rank": 1718
+      },
+      "rescue/permanent": {
+        "score": 0.009492448794984433,
+        "tie": "2ed1cb571e8c07a11a21403f3296a13503733a5df73d03f15ec6abe101e45642",
+        "eligible_node_rank": 904
+      },
+      "rescue/reentry": {
+        "score": 0.009492448794984433,
+        "tie": "2ed1cb571e8c07a11a21403f3296a13503733a5df73d03f15ec6abe101e45642",
+        "eligible_node_rank": 904
+      }
+    },
+    "181122": {
+      "raw/permanent": {
+        "score": 2.5740328208810985e-09,
+        "tie": "988b0a1bf64087e7ca869ff602fa02cf5b95ba672fb71244fffde1d9a091e98d",
+        "eligible_node_rank": 188
+      },
+      "raw/reentry": {
+        "score": 0.010016396913508956,
+        "tie": "a33f1d87a1766eadd8bd9b2dd3d735c7081aa5d7fa71a692960331732e2326f9",
+        "eligible_node_rank": 1412
+      },
+      "failure/permanent": {
+        "score": 0.4577823013243264,
+        "tie": "988b0a1bf64087e7ca869ff602fa02cf5b95ba672fb71244fffde1d9a091e98d",
+        "eligible_node_rank": 386
+      },
+      "failure/reentry": {
+        "score": 0.5931351352307912,
+        "tie": "4ba78a88f38d973915e3632e354af950e3a46f78852da635b8c6a07c9a042750",
+        "eligible_node_rank": 713
+      },
+      "rescue/permanent": {
+        "score": 0.0031507764861572283,
+        "tie": "a33f1d87a1766eadd8bd9b2dd3d735c7081aa5d7fa71a692960331732e2326f9",
+        "eligible_node_rank": 685
+      },
+      "rescue/reentry": {
+        "score": 0.006574591897824265,
+        "tie": "9fa703a5f00bae9bb8b8f13d485cbee6890343259e792ea89d9d75e719a13e4d",
+        "eligible_node_rank": 1218
+      }
+    },
+    "181123": {
+      "raw/permanent": {
+        "score": 1.479240569624618e-08,
+        "tie": "4b532e905909f78a82dd14cc6560b5964fb48975e1094486c6cff4af0823cf6f",
+        "eligible_node_rank": 384
+      },
+      "raw/reentry": {
+        "score": 1.0391145818371788e-06,
+        "tie": "03cb482f2df1a095d049da0806cdd9ef3193865d4e306ef9572c5ff05c4ec783",
+        "eligible_node_rank": 611
+      },
+      "failure/permanent": {
+        "score": 0.41693969313243245,
+        "tie": "69962879b0ad2dc1a76613d94b96e7e8dad8d1af8957086c35914a0e440a01f0",
+        "eligible_node_rank": 203
+      },
+      "failure/reentry": {
+        "score": 0.4979858236867092,
+        "tie": "caec4ec69764e4e83b2beaa3ef42995da5887f958e4266a6397d3ce37b75e07b",
+        "eligible_node_rank": 327
+      },
+      "rescue/permanent": {
+        "score": 4.3103448275862066e-05,
+        "tie": "69962879b0ad2dc1a76613d94b96e7e8dad8d1af8957086c35914a0e440a01f0",
+        "eligible_node_rank": 276
+      },
+      "rescue/reentry": {
+        "score": 0.0012063375653379798,
+        "tie": "820a516c020ff929d94c2f637749784c84a6abf35ce289831d5521e379e1286b",
+        "eligible_node_rank": 948
+      }
+    }
+  },
+  "absolute": {
+    "181121/raw/permanent": {
+      "fixed": {
+        "calls4": 126,
+        "calls5": 49,
+        "target_calls": 175,
+        "target_wins": 235,
+        "misses": 10,
+        "recoveries": 14,
+        "reentries": 0,
+        "formal_calls": 791,
+        "formal_reference": 135,
+        "target_reference": 231,
+        "full_calls": 3926,
+        "full_wins": 2704,
+        "envelope_misses": 10
+      },
+      "draw_mean": {
+        "calls4": 492.2881,
+        "calls5": 411.4137,
+        "target_calls": 903.7018,
+        "target_wins": 241.5953,
+        "misses": 3.661,
+        "recoveries": 8.3104,
+        "reentries": 0.0,
+        "formal_calls": 794.7234,
+        "formal_reference": 129.0541,
+        "target_reference": 236.9459,
+        "full_calls": 4658.4252,
+        "full_wins": 2704.6494,
+        "envelope_misses": 3.661
+      }
+    },
+    "181121/raw/reentry": {
+      "fixed": {
+        "calls4": 126,
+        "calls5": 162,
+        "target_calls": 288,
+        "target_wins": 238,
+        "misses": 7,
+        "recoveries": 14,
+        "reentries": 113,
+        "formal_calls": 803,
+        "formal_reference": 135,
+        "target_reference": 231,
+        "full_calls": 4051,
+        "full_wins": 2707,
+        "envelope_misses": 7
+      },
+      "draw_mean": {
+        "calls4": 258.0843,
+        "calls5": 283.9942,
+        "target_calls": 542.0785,
+        "target_wins": 245.6568,
+        "misses": 3.6474,
+        "recoveries": 12.3583,
+        "reentries": 130.4079,
+        "formal_calls": 808.4942,
+        "formal_reference": 129.0541,
+        "target_reference": 236.9459,
+        "full_calls": 4310.5727,
+        "full_wins": 2708.7109,
+        "envelope_misses": 3.6474
+      }
+    },
+    "181122/raw/permanent": {
+      "fixed": {
+        "calls4": 665,
+        "calls5": 629,
+        "target_calls": 1294,
+        "target_wins": 243,
+        "misses": 0,
+        "recoveries": 0,
+        "reentries": 0,
+        "formal_calls": 794,
+        "formal_reference": 118,
+        "target_reference": 243,
+        "full_calls": 5031,
+        "full_wins": 2677,
+        "envelope_misses": 0
+      },
+      "draw_mean": {
+        "calls4": 598.576,
+        "calls5": 532.9249,
+        "target_calls": 1131.5009,
+        "target_wins": 232.122,
+        "misses": 3.6885,
+        "recoveries": 2.1114,
+        "reentries": 0.0,
+        "formal_calls": 795.4142,
+        "formal_reference": 127.3009,
+        "target_reference": 233.6991,
+        "full_calls": 4869.9151,
+        "full_wins": 2675.4229,
+        "envelope_misses": 3.6885
+      }
+    },
+    "181122/raw/reentry": {
+      "fixed": {
+        "calls4": 266,
+        "calls5": 287,
+        "target_calls": 553,
+        "target_wins": 245,
+        "misses": 4,
+        "recoveries": 6,
+        "reentries": 145,
+        "formal_calls": 804,
+        "formal_reference": 118,
+        "target_reference": 243,
+        "full_calls": 4300,
+        "full_wins": 2679,
+        "envelope_misses": 4
+      },
+      "draw_mean": {
+        "calls4": 355.6645,
+        "calls5": 366.3447,
+        "target_calls": 722.0092,
+        "target_wins": 236.1255,
+        "misses": 3.6504,
+        "recoveries": 6.0768,
+        "reentries": 119.056,
+        "formal_calls": 805.6536,
+        "formal_reference": 127.3009,
+        "target_reference": 233.6991,
+        "full_calls": 4470.6628,
+        "full_wins": 2679.4264,
+        "envelope_misses": 3.6504
+      }
+    },
+    "181123/raw/permanent": {
+      "fixed": {
+        "calls4": 595,
+        "calls5": 512,
+        "target_calls": 1107,
+        "target_wins": 255,
+        "misses": 5,
+        "recoveries": 2,
+        "reentries": 0,
+        "formal_calls": 794,
+        "formal_reference": 139,
+        "target_reference": 258,
+        "full_calls": 4829,
+        "full_wins": 2655,
+        "envelope_misses": 5
+      },
+      "draw_mean": {
+        "calls4": 627.8561,
+        "calls5": 563.7662,
+        "target_calls": 1191.6223,
+        "target_wins": 255.2257,
+        "misses": 3.6543,
+        "recoveries": 1.8223,
+        "reentries": 0.0,
+        "formal_calls": 794.3602,
+        "formal_reference": 139.9423,
+        "target_reference": 257.0577,
+        "full_calls": 4913.9825,
+        "full_wins": 2656.168,
+        "envelope_misses": 3.6543
+      }
+    },
+    "181123/raw/reentry": {
+      "fixed": {
+        "calls4": 533,
+        "calls5": 537,
+        "target_calls": 1070,
+        "target_wins": 258,
+        "misses": 3,
+        "recoveries": 3,
+        "reentries": 106,
+        "formal_calls": 809,
+        "formal_reference": 139,
+        "target_reference": 258,
+        "full_calls": 4807,
+        "full_wins": 2658,
+        "envelope_misses": 3
+      },
+      "draw_mean": {
+        "calls4": 507.3556,
+        "calls5": 514.2786,
+        "target_calls": 1021.6342,
+        "target_wins": 257.6509,
+        "misses": 3.6487,
+        "recoveries": 4.2419,
+        "reentries": 110.4857,
+        "formal_calls": 808.8646,
+        "formal_reference": 139.9423,
+        "target_reference": 257.0577,
+        "full_calls": 4758.4988,
+        "full_wins": 2658.5932,
+        "envelope_misses": 3.6487
+      }
+    },
+    "equal_mean/raw/permanent": {
+      "fixed": {
+        "calls4": 462.0,
+        "calls5": 396.6666666666667,
+        "target_calls": 858.6666666666666,
+        "target_wins": 244.33333333333334,
+        "misses": 5.0,
+        "recoveries": 5.333333333333333,
+        "reentries": 0.0,
+        "formal_calls": 793.0,
+        "formal_reference": 130.66666666666666,
+        "target_reference": 244.0,
+        "full_calls": 4595.333333333333,
+        "full_wins": 2678.6666666666665,
+        "envelope_misses": 5.0
+      },
+      "draw_mean": {
+        "calls4": 572.9067333333305,
+        "calls5": 502.7015999999987,
+        "target_calls": 1075.6083333333288,
+        "target_wins": 242.98100000000008,
+        "misses": 3.667933333333348,
+        "recoveries": 4.081366666666675,
+        "reentries": 0.0,
+        "formal_calls": 794.8325999999976,
+        "formal_reference": 132.09910000000008,
+        "target_reference": 242.5675666666675,
+        "full_calls": 4814.107599999984,
+        "full_wins": 2678.7467666666685,
+        "envelope_misses": 3.667933333333348
+      }
+    },
+    "equal_mean/raw/reentry": {
+      "fixed": {
+        "calls4": 308.3333333333333,
+        "calls5": 328.6666666666667,
+        "target_calls": 637.0,
+        "target_wins": 247.0,
+        "misses": 4.666666666666667,
+        "recoveries": 7.666666666666667,
+        "reentries": 121.33333333333333,
+        "formal_calls": 805.3333333333334,
+        "formal_reference": 130.66666666666666,
+        "target_reference": 244.0,
+        "full_calls": 4386.0,
+        "full_wins": 2681.3333333333335,
+        "envelope_misses": 4.666666666666667
+      },
+      "draw_mean": {
+        "calls4": 373.70146666666574,
+        "calls5": 388.205833333333,
+        "target_calls": 761.9072999999986,
+        "target_wins": 246.47773333333325,
+        "misses": 3.6488333333333367,
+        "recoveries": 7.558999999999987,
+        "reentries": 119.98320000000042,
+        "formal_calls": 807.6708000000006,
+        "formal_reference": 132.09910000000008,
+        "target_reference": 242.5675666666675,
+        "full_calls": 4513.244766666668,
+        "full_wins": 2682.2434999999905,
+        "envelope_misses": 3.6488333333333367
+      }
+    },
+    "181121/failure/permanent": {
+      "fixed": {
+        "calls4": 162,
+        "calls5": 100,
+        "target_calls": 262,
+        "target_wins": 235,
+        "misses": 12,
+        "recoveries": 16,
+        "reentries": 0,
+        "formal_calls": 791,
+        "formal_reference": 135,
+        "target_reference": 231,
+        "full_calls": 4013,
+        "full_wins": 2704,
+        "envelope_misses": 12
+      },
+      "draw_mean": {
+        "calls4": 514.4438,
+        "calls5": 487.2375,
+        "target_calls": 1001.6813,
+        "target_wins": 242.4647,
+        "misses": 3.6391,
+        "recoveries": 9.1579,
+        "reentries": 0.0,
+        "formal_calls": 794.7234,
+        "formal_reference": 129.0541,
+        "target_reference": 236.9459,
+        "full_calls": 4756.4047,
+        "full_wins": 2705.5188,
+        "envelope_misses": 3.6391
+      }
+    },
+    "181121/failure/reentry": {
+      "fixed": {
+        "calls4": 162,
+        "calls5": 216,
+        "target_calls": 378,
+        "target_wins": 237,
+        "misses": 10,
+        "recoveries": 16,
+        "reentries": 116,
+        "formal_calls": 806,
+        "formal_reference": 135,
+        "target_reference": 231,
+        "full_calls": 4144,
+        "full_wins": 2706,
+        "envelope_misses": 10
+      },
+      "draw_mean": {
+        "calls4": 377.3156,
+        "calls5": 432.2791,
+        "target_calls": 809.5947,
+        "target_wins": 244.8658,
+        "misses": 3.6757,
+        "recoveries": 11.5956,
+        "reentries": 100.8919,
+        "formal_calls": 812.7389,
+        "formal_reference": 129.0541,
+        "target_reference": 236.9459,
+        "full_calls": 4582.3336,
+        "full_wins": 2707.9199,
+        "envelope_misses": 3.6757
+      }
+    },
+    "181122/failure/permanent": {
+      "fixed": {
+        "calls4": 578,
+        "calls5": 558,
+        "target_calls": 1136,
+        "target_wins": 245,
+        "misses": 3,
+        "recoveries": 5,
+        "reentries": 0,
+        "formal_calls": 794,
+        "formal_reference": 118,
+        "target_reference": 243,
+        "full_calls": 4873,
+        "full_wins": 2679,
+        "envelope_misses": 3
+      },
+      "draw_mean": {
+        "calls4": 580.6481,
+        "calls5": 556.8223,
+        "target_calls": 1137.4704,
+        "target_wins": 236.44,
+        "misses": 3.6699,
+        "recoveries": 6.4108,
+        "reentries": 0.0,
+        "formal_calls": 795.4142,
+        "formal_reference": 127.3009,
+        "target_reference": 233.6991,
+        "full_calls": 4875.8846,
+        "full_wins": 2679.7409,
+        "envelope_misses": 3.6699
+      }
+    },
+    "181122/failure/reentry": {
+      "fixed": {
+        "calls4": 474,
+        "calls5": 525,
+        "target_calls": 999,
+        "target_wins": 245,
+        "misses": 3,
+        "recoveries": 5,
+        "reentries": 87,
+        "formal_calls": 808,
+        "formal_reference": 118,
+        "target_reference": 243,
+        "full_calls": 4750,
+        "full_wins": 2679,
+        "envelope_misses": 3
+      },
+      "draw_mean": {
+        "calls4": 454.8622,
+        "calls5": 493.5782,
+        "target_calls": 948.4404,
+        "target_wins": 236.8715,
+        "misses": 3.6699,
+        "recoveries": 6.8423,
+        "reentries": 87.2886,
+        "formal_calls": 809.1799,
+        "formal_reference": 127.3009,
+        "target_reference": 233.6991,
+        "full_calls": 4700.6203,
+        "full_wins": 2680.1724,
+        "envelope_misses": 3.6699
+      }
+    },
+    "181123/failure/permanent": {
+      "fixed": {
+        "calls4": 645,
+        "calls5": 633,
+        "target_calls": 1278,
+        "target_wins": 257,
+        "misses": 4,
+        "recoveries": 3,
+        "reentries": 0,
+        "formal_calls": 794,
+        "formal_reference": 139,
+        "target_reference": 258,
+        "full_calls": 5000,
+        "full_wins": 2657,
+        "envelope_misses": 4
+      },
+      "draw_mean": {
+        "calls4": 654.2238,
+        "calls5": 645.1765,
+        "target_calls": 1299.4003,
+        "target_wins": 255.4416,
+        "misses": 3.7348,
+        "recoveries": 2.1187,
+        "reentries": 0.0,
+        "formal_calls": 794.3602,
+        "formal_reference": 139.9423,
+        "target_reference": 257.0577,
+        "full_calls": 5021.7605,
+        "full_wins": 2656.3839,
+        "envelope_misses": 3.7348
+      }
+    },
+    "181123/failure/reentry": {
+      "fixed": {
+        "calls4": 599,
+        "calls5": 648,
+        "target_calls": 1247,
+        "target_wins": 261,
+        "misses": 0,
+        "recoveries": 3,
+        "reentries": 66,
+        "formal_calls": 810,
+        "formal_reference": 139,
+        "target_reference": 258,
+        "full_calls": 4985,
+        "full_wins": 2661,
+        "envelope_misses": 0
+      },
+      "draw_mean": {
+        "calls4": 522.5992,
+        "calls5": 566.9183,
+        "target_calls": 1089.5175,
+        "target_wins": 256.8719,
+        "misses": 3.6623,
+        "recoveries": 3.4765,
+        "reentries": 78.3389,
+        "formal_calls": 810.6144,
+        "formal_reference": 139.9423,
+        "target_reference": 257.0577,
+        "full_calls": 4828.1319,
+        "full_wins": 2657.8142,
+        "envelope_misses": 3.6623
+      }
+    },
+    "equal_mean/failure/permanent": {
+      "fixed": {
+        "calls4": 461.6666666666667,
+        "calls5": 430.3333333333333,
+        "target_calls": 892.0,
+        "target_wins": 245.66666666666666,
+        "misses": 6.333333333333333,
+        "recoveries": 8.0,
+        "reentries": 0.0,
+        "formal_calls": 793.0,
+        "formal_reference": 130.66666666666666,
+        "target_reference": 244.0,
+        "full_calls": 4628.666666666667,
+        "full_wins": 2680.0,
+        "envelope_misses": 6.333333333333333
+      },
+      "draw_mean": {
+        "calls4": 583.1052333333334,
+        "calls5": 563.0787666666682,
+        "target_calls": 1146.1840000000047,
+        "target_wins": 244.7821000000009,
+        "misses": 3.6812666666666765,
+        "recoveries": 5.895800000000003,
+        "reentries": 0.0,
+        "formal_calls": 794.8325999999976,
+        "formal_reference": 132.09910000000008,
+        "target_reference": 242.5675666666675,
+        "full_calls": 4884.683266666668,
+        "full_wins": 2680.5478666666654,
+        "envelope_misses": 3.6812666666666765
+      }
+    },
+    "equal_mean/failure/reentry": {
+      "fixed": {
+        "calls4": 411.6666666666667,
+        "calls5": 463.0,
+        "target_calls": 874.6666666666666,
+        "target_wins": 247.66666666666666,
+        "misses": 4.333333333333333,
+        "recoveries": 8.0,
+        "reentries": 89.66666666666667,
+        "formal_calls": 808.0,
+        "formal_reference": 130.66666666666666,
+        "target_reference": 244.0,
+        "full_calls": 4626.333333333333,
+        "full_wins": 2682.0,
+        "envelope_misses": 4.333333333333333
+      },
+      "draw_mean": {
+        "calls4": 451.59233333333333,
+        "calls5": 497.591866666667,
+        "target_calls": 949.1841999999992,
+        "target_wins": 246.20306666666707,
+        "misses": 3.669299999999994,
+        "recoveries": 7.304800000000007,
+        "reentries": 88.8398000000003,
+        "formal_calls": 810.8443999999982,
+        "formal_reference": 132.09910000000008,
+        "target_reference": 242.5675666666675,
+        "full_calls": 4703.695266666648,
+        "full_wins": 2681.968833333317,
+        "envelope_misses": 3.669299999999994
+      }
+    },
+    "181121/rescue/permanent": {
+      "fixed": {
+        "calls4": 484,
+        "calls5": 306,
+        "target_calls": 790,
+        "target_wins": 231,
+        "misses": 5,
+        "recoveries": 5,
+        "reentries": 0,
+        "formal_calls": 791,
+        "formal_reference": 135,
+        "target_reference": 231,
+        "full_calls": 4541,
+        "full_wins": 2700,
+        "envelope_misses": 5
+      },
+      "draw_mean": {
+        "calls4": 517.5886,
+        "calls5": 358.4579,
+        "target_calls": 876.0465,
+        "target_wins": 239.1271,
+        "misses": 3.6427,
+        "recoveries": 5.8239,
+        "reentries": 0.0,
+        "formal_calls": 794.7234,
+        "formal_reference": 129.0541,
+        "target_reference": 236.9459,
+        "full_calls": 4630.7699,
+        "full_wins": 2702.1812,
+        "envelope_misses": 3.6427
+      }
+    },
+    "181121/rescue/reentry": {
+      "fixed": {
+        "calls4": 484,
+        "calls5": 415,
+        "target_calls": 899,
+        "target_wins": 231,
+        "misses": 4,
+        "recoveries": 4,
+        "reentries": 109,
+        "formal_calls": 801,
+        "formal_reference": 135,
+        "target_reference": 231,
+        "full_calls": 4660,
+        "full_wins": 2700,
+        "envelope_misses": 4
+      },
+      "draw_mean": {
+        "calls4": 490.0574,
+        "calls5": 418.4971,
+        "target_calls": 908.5545,
+        "target_wins": 238.5033,
+        "misses": 3.6433,
+        "recoveries": 5.2007,
+        "reentries": 92.6428,
+        "formal_calls": 807.4084,
+        "formal_reference": 129.0541,
+        "target_reference": 236.9459,
+        "full_calls": 4675.9629,
+        "full_wins": 2701.5574,
+        "envelope_misses": 3.6433
+      }
+    },
+    "181122/rescue/permanent": {
+      "fixed": {
+        "calls4": 571,
+        "calls5": 407,
+        "target_calls": 978,
+        "target_wins": 242,
+        "misses": 4,
+        "recoveries": 3,
+        "reentries": 0,
+        "formal_calls": 794,
+        "formal_reference": 118,
+        "target_reference": 243,
+        "full_calls": 4715,
+        "full_wins": 2676,
+        "envelope_misses": 4
+      },
+      "draw_mean": {
+        "calls4": 563.192,
+        "calls5": 419.5877,
+        "target_calls": 982.7797,
+        "target_wins": 235.5343,
+        "misses": 3.6463,
+        "recoveries": 5.4815,
+        "reentries": 0.0,
+        "formal_calls": 795.4142,
+        "formal_reference": 127.3009,
+        "target_reference": 233.6991,
+        "full_calls": 4721.1939,
+        "full_wins": 2678.8352,
+        "envelope_misses": 3.6463
+      }
+    },
+    "181122/rescue/reentry": {
+      "fixed": {
+        "calls4": 396,
+        "calls5": 313,
+        "target_calls": 709,
+        "target_wins": 242,
+        "misses": 4,
+        "recoveries": 3,
+        "reentries": 94,
+        "formal_calls": 804,
+        "formal_reference": 118,
+        "target_reference": 243,
+        "full_calls": 4456,
+        "full_wins": 2676,
+        "envelope_misses": 4
+      },
+      "draw_mean": {
+        "calls4": 429.5988,
+        "calls5": 350.9088,
+        "target_calls": 780.5076,
+        "target_wins": 236.3177,
+        "misses": 3.6549,
+        "recoveries": 6.2735,
+        "reentries": 79.5072,
+        "formal_calls": 804.5812,
+        "formal_reference": 127.3009,
+        "target_reference": 233.6991,
+        "full_calls": 4528.0888,
+        "full_wins": 2679.6186,
+        "envelope_misses": 3.6549
+      }
+    },
+    "181123/rescue/permanent": {
+      "fixed": {
+        "calls4": 672,
+        "calls5": 594,
+        "target_calls": 1266,
+        "target_wins": 258,
+        "misses": 0,
+        "recoveries": 0,
+        "reentries": 0,
+        "formal_calls": 794,
+        "formal_reference": 139,
+        "target_reference": 258,
+        "full_calls": 4988,
+        "full_wins": 2658,
+        "envelope_misses": 0
+      },
+      "draw_mean": {
+        "calls4": 602.2003,
+        "calls5": 469.8083,
+        "target_calls": 1072.0086,
+        "target_wins": 256.7616,
+        "misses": 3.6742,
+        "recoveries": 3.3781,
+        "reentries": 0.0,
+        "formal_calls": 794.3602,
+        "formal_reference": 139.9423,
+        "target_reference": 257.0577,
+        "full_calls": 4794.3688,
+        "full_wins": 2657.7039,
+        "envelope_misses": 3.6742
+      }
+    },
+    "181123/rescue/reentry": {
+      "fixed": {
+        "calls4": 485,
+        "calls5": 391,
+        "target_calls": 876,
+        "target_wins": 257,
+        "misses": 4,
+        "recoveries": 3,
+        "reentries": 79,
+        "formal_calls": 807,
+        "formal_reference": 139,
+        "target_reference": 258,
+        "full_calls": 4611,
+        "full_wins": 2657,
+        "envelope_misses": 4
+      },
+      "draw_mean": {
+        "calls4": 489.5738,
+        "calls5": 399.563,
+        "target_calls": 889.1368,
+        "target_wins": 258.4834,
+        "misses": 3.632,
+        "recoveries": 5.0577,
+        "reentries": 76.0964,
+        "formal_calls": 804.2583,
+        "formal_reference": 139.9423,
+        "target_reference": 257.0577,
+        "full_calls": 4621.3951,
+        "full_wins": 2659.4257,
+        "envelope_misses": 3.632
+      }
+    },
+    "equal_mean/rescue/permanent": {
+      "fixed": {
+        "calls4": 575.6666666666666,
+        "calls5": 435.6666666666667,
+        "target_calls": 1011.3333333333334,
+        "target_wins": 243.66666666666666,
+        "misses": 3.0,
+        "recoveries": 2.6666666666666665,
+        "reentries": 0.0,
+        "formal_calls": 793.0,
+        "formal_reference": 130.66666666666666,
+        "target_reference": 244.0,
+        "full_calls": 4748.0,
+        "full_wins": 2678.0,
+        "envelope_misses": 3.0
+      },
+      "draw_mean": {
+        "calls4": 560.9936333333329,
+        "calls5": 415.9512999999998,
+        "target_calls": 976.9449333333336,
+        "target_wins": 243.8076666666667,
+        "misses": 3.6543999999999897,
+        "recoveries": 4.894499999999998,
+        "reentries": 0.0,
+        "formal_calls": 794.8325999999976,
+        "formal_reference": 132.09910000000008,
+        "target_reference": 242.5675666666675,
+        "full_calls": 4715.444200000029,
+        "full_wins": 2679.5734333333367,
+        "envelope_misses": 3.6543999999999897
+      }
+    },
+    "equal_mean/rescue/reentry": {
+      "fixed": {
+        "calls4": 455.0,
+        "calls5": 373.0,
+        "target_calls": 828.0,
+        "target_wins": 243.33333333333334,
+        "misses": 4.0,
+        "recoveries": 3.3333333333333335,
+        "reentries": 94.0,
+        "formal_calls": 804.0,
+        "formal_reference": 130.66666666666666,
+        "target_reference": 244.0,
+        "full_calls": 4575.666666666667,
+        "full_wins": 2677.6666666666665,
+        "envelope_misses": 4.0
+      },
+      "draw_mean": {
+        "calls4": 469.74333333333277,
+        "calls5": 389.65629999999976,
+        "target_calls": 859.39963333333,
+        "target_wins": 244.43479999999963,
+        "misses": 3.643400000000004,
+        "recoveries": 5.510633333333339,
+        "reentries": 82.74880000000012,
+        "formal_calls": 805.4159666666634,
+        "formal_reference": 132.09910000000008,
+        "target_reference": 242.5675666666675,
+        "full_calls": 4608.482266666679,
+        "full_wins": 2680.2005666666623,
+        "envelope_misses": 3.643400000000004
+      }
+    },
+    "181121/selected/permanent": {
+      "fixed": {
+        "calls4": 162,
+        "calls5": 100,
+        "target_calls": 262,
+        "target_wins": 235,
+        "misses": 12,
+        "recoveries": 16,
+        "reentries": 0,
+        "formal_calls": 791,
+        "formal_reference": 135,
+        "target_reference": 231,
+        "full_calls": 4013,
+        "full_wins": 2704,
+        "envelope_misses": 12
+      },
+      "draw_mean": {
+        "calls4": 514.4438,
+        "calls5": 487.2375,
+        "target_calls": 1001.6813,
+        "target_wins": 242.4647,
+        "misses": 3.6391,
+        "recoveries": 9.1579,
+        "reentries": 0.0,
+        "formal_calls": 794.7234,
+        "formal_reference": 129.0541,
+        "target_reference": 236.9459,
+        "full_calls": 4756.4047,
+        "full_wins": 2705.5188,
+        "envelope_misses": 3.6391
+      }
+    },
+    "181121/selected/reentry": {
+      "fixed": {
+        "calls4": 162,
+        "calls5": 216,
+        "target_calls": 378,
+        "target_wins": 237,
+        "misses": 10,
+        "recoveries": 16,
+        "reentries": 116,
+        "formal_calls": 806,
+        "formal_reference": 135,
+        "target_reference": 231,
+        "full_calls": 4144,
+        "full_wins": 2706,
+        "envelope_misses": 10
+      },
+      "draw_mean": {
+        "calls4": 377.3156,
+        "calls5": 432.2791,
+        "target_calls": 809.5947,
+        "target_wins": 244.8658,
+        "misses": 3.6757,
+        "recoveries": 11.5956,
+        "reentries": 100.8919,
+        "formal_calls": 812.7389,
+        "formal_reference": 129.0541,
+        "target_reference": 236.9459,
+        "full_calls": 4582.3336,
+        "full_wins": 2707.9199,
+        "envelope_misses": 3.6757
+      }
+    },
+    "181122/selected/permanent": {
+      "fixed": {
+        "calls4": 571,
+        "calls5": 407,
+        "target_calls": 978,
+        "target_wins": 242,
+        "misses": 4,
+        "recoveries": 3,
+        "reentries": 0,
+        "formal_calls": 794,
+        "formal_reference": 118,
+        "target_reference": 243,
+        "full_calls": 4715,
+        "full_wins": 2676,
+        "envelope_misses": 4
+      },
+      "draw_mean": {
+        "calls4": 563.192,
+        "calls5": 419.5877,
+        "target_calls": 982.7797,
+        "target_wins": 235.5343,
+        "misses": 3.6463,
+        "recoveries": 5.4815,
+        "reentries": 0.0,
+        "formal_calls": 795.4142,
+        "formal_reference": 127.3009,
+        "target_reference": 233.6991,
+        "full_calls": 4721.1939,
+        "full_wins": 2678.8352,
+        "envelope_misses": 3.6463
+      }
+    },
+    "181122/selected/reentry": {
+      "fixed": {
+        "calls4": 266,
+        "calls5": 287,
+        "target_calls": 553,
+        "target_wins": 245,
+        "misses": 4,
+        "recoveries": 6,
+        "reentries": 145,
+        "formal_calls": 804,
+        "formal_reference": 118,
+        "target_reference": 243,
+        "full_calls": 4300,
+        "full_wins": 2679,
+        "envelope_misses": 4
+      },
+      "draw_mean": {
+        "calls4": 355.6645,
+        "calls5": 366.3447,
+        "target_calls": 722.0092,
+        "target_wins": 236.1255,
+        "misses": 3.6504,
+        "recoveries": 6.0768,
+        "reentries": 119.056,
+        "formal_calls": 805.6536,
+        "formal_reference": 127.3009,
+        "target_reference": 233.6991,
+        "full_calls": 4470.6628,
+        "full_wins": 2679.4264,
+        "envelope_misses": 3.6504
+      }
+    },
+    "181123/selected/permanent": {
+      "fixed": {
+        "calls4": 672,
+        "calls5": 594,
+        "target_calls": 1266,
+        "target_wins": 258,
+        "misses": 0,
+        "recoveries": 0,
+        "reentries": 0,
+        "formal_calls": 794,
+        "formal_reference": 139,
+        "target_reference": 258,
+        "full_calls": 4988,
+        "full_wins": 2658,
+        "envelope_misses": 0
+      },
+      "draw_mean": {
+        "calls4": 602.2003,
+        "calls5": 469.8083,
+        "target_calls": 1072.0086,
+        "target_wins": 256.7616,
+        "misses": 3.6742,
+        "recoveries": 3.3781,
+        "reentries": 0.0,
+        "formal_calls": 794.3602,
+        "formal_reference": 139.9423,
+        "target_reference": 257.0577,
+        "full_calls": 4794.3688,
+        "full_wins": 2657.7039,
+        "envelope_misses": 3.6742
+      }
+    },
+    "181123/selected/reentry": {
+      "fixed": {
+        "calls4": 533,
+        "calls5": 537,
+        "target_calls": 1070,
+        "target_wins": 258,
+        "misses": 3,
+        "recoveries": 3,
+        "reentries": 106,
+        "formal_calls": 809,
+        "formal_reference": 139,
+        "target_reference": 258,
+        "full_calls": 4807,
+        "full_wins": 2658,
+        "envelope_misses": 3
+      },
+      "draw_mean": {
+        "calls4": 507.3556,
+        "calls5": 514.2786,
+        "target_calls": 1021.6342,
+        "target_wins": 257.6509,
+        "misses": 3.6487,
+        "recoveries": 4.2419,
+        "reentries": 110.4857,
+        "formal_calls": 808.8646,
+        "formal_reference": 139.9423,
+        "target_reference": 257.0577,
+        "full_calls": 4758.4988,
+        "full_wins": 2658.5932,
+        "envelope_misses": 3.6487
+      }
+    },
+    "equal_mean/selected/permanent": {
+      "fixed": {
+        "calls4": 468.3333333333333,
+        "calls5": 367.0,
+        "target_calls": 835.3333333333334,
+        "target_wins": 245.0,
+        "misses": 5.333333333333333,
+        "recoveries": 6.333333333333333,
+        "reentries": 0.0,
+        "formal_calls": 793.0,
+        "formal_reference": 130.66666666666666,
+        "target_reference": 244.0,
+        "full_calls": 4572.0,
+        "full_wins": 2679.3333333333335,
+        "envelope_misses": 5.333333333333333
+      },
+      "draw_mean": {
+        "calls4": 559.945366666666,
+        "calls5": 458.8778333333335,
+        "target_calls": 1018.8231999999957,
+        "target_wins": 244.92019999999997,
+        "misses": 3.6531999999999933,
+        "recoveries": 6.005833333333333,
+        "reentries": 0.0,
+        "formal_calls": 794.8325999999976,
+        "formal_reference": 132.09910000000008,
+        "target_reference": 242.5675666666675,
+        "full_calls": 4757.322466666652,
+        "full_wins": 2680.685966666678,
+        "envelope_misses": 3.6531999999999933
+      }
+    },
+    "equal_mean/selected/reentry": {
+      "fixed": {
+        "calls4": 320.3333333333333,
+        "calls5": 346.6666666666667,
+        "target_calls": 667.0,
+        "target_wins": 246.66666666666666,
+        "misses": 5.666666666666667,
+        "recoveries": 8.333333333333334,
+        "reentries": 122.33333333333333,
+        "formal_calls": 806.3333333333334,
+        "formal_reference": 130.66666666666666,
+        "target_reference": 244.0,
+        "full_calls": 4417.0,
+        "full_wins": 2681.0,
+        "envelope_misses": 5.666666666666667
+      },
+      "draw_mean": {
+        "calls4": 413.44523333333376,
+        "calls5": 437.63413333333347,
+        "target_calls": 851.0793666666681,
+        "target_wins": 246.2140666666674,
+        "misses": 3.6582666666666612,
+        "recoveries": 7.3047666666666675,
+        "reentries": 110.14453333333384,
+        "formal_calls": 809.0856999999993,
+        "formal_reference": 132.09910000000008,
+        "target_reference": 242.5675666666675,
+        "full_calls": 4603.83173333332,
+        "full_wins": 2681.979833333329,
+        "envelope_misses": 3.6582666666666612
+      }
+    }
+  },
+  "paired": {
+    "181121/raw": {
+      "target_calls_saved": {
+        "fixed": -113.0,
+        "mean": 361.6233,
+        "q10_median_q90": [
+          -89.0,
+          396.5,
+          769.1000000000004
+        ],
+        "mcse": 3.0756765529451946,
+        "negative_tie_positive": [
+          1807,
+          32,
+          8161
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": -125.0,
+        "mean": 347.8525,
+        "q10_median_q90": [
+          -103.0,
+          382.0,
+          756.1000000000004
+        ],
+        "mcse": 3.0753600664521925,
+        "negative_tie_positive": [
+          1864,
+          0,
+          8136
+        ]
+      },
+      "wins_gained": {
+        "fixed": 3.0,
+        "mean": 4.0615,
+        "q10_median_q90": [
+          1.0,
+          4.0,
+          7.0
+        ],
+        "mcse": 0.024672913290996395,
+        "negative_tie_positive": [
+          257,
+          252,
+          9491
+        ]
+      },
+      "additional_misses": {
+        "fixed": -3.0,
+        "mean": -0.0136,
+        "q10_median_q90": [
+          -3.0,
+          0.0,
+          4.0
+        ],
+        "mcse": 0.027797459845773462,
+        "negative_tie_positive": [
+          4401,
+          2377,
+          3222
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 12.0,
+        "mean": 13.7708,
+        "q10_median_q90": [
+          10.0,
+          14.0,
+          18.0
+        ],
+        "mcse": 0.029440676135937066,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181122/raw": {
+      "target_calls_saved": {
+        "fixed": 741.0,
+        "mean": 409.4917,
+        "q10_median_q90": [
+          -45.0,
+          464.0,
+          816.0
+        ],
+        "mcse": 3.1425189061672425,
+        "negative_tie_positive": [
+          2082,
+          7,
+          7911
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 731.0,
+        "mean": 399.2523,
+        "q10_median_q90": [
+          -55.0,
+          454.0,
+          805.0
+        ],
+        "mcse": 3.142573286521273,
+        "negative_tie_positive": [
+          2123,
+          1,
+          7876
+        ]
+      },
+      "wins_gained": {
+        "fixed": 2.0,
+        "mean": 4.0035,
+        "q10_median_q90": [
+          1.0,
+          4.0,
+          7.0
+        ],
+        "mcse": 0.026139187070566502,
+        "negative_tie_positive": [
+          376,
+          325,
+          9299
+        ]
+      },
+      "additional_misses": {
+        "fixed": 4.0,
+        "mean": -0.0381,
+        "q10_median_q90": [
+          -4.0,
+          0.0,
+          5.0
+        ],
+        "mcse": 0.03661910614547397,
+        "negative_tie_positive": [
+          4916,
+          1156,
+          3928
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 10.0,
+        "mean": 10.2394,
+        "q10_median_q90": [
+          7.0,
+          10.0,
+          14.0
+        ],
+        "mcse": 0.025451395666134604,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181123/raw": {
+      "target_calls_saved": {
+        "fixed": 37.0,
+        "mean": 169.9881,
+        "q10_median_q90": [
+          -33.0,
+          109.0,
+          503.0
+        ],
+        "mcse": 2.0333831415990087,
+        "negative_tie_positive": [
+          1617,
+          10,
+          8373
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 22.0,
+        "mean": 155.4837,
+        "q10_median_q90": [
+          -47.0,
+          94.5,
+          488.0
+        ],
+        "mcse": 2.0350435606296897,
+        "negative_tie_positive": [
+          1778,
+          19,
+          8203
+        ]
+      },
+      "wins_gained": {
+        "fixed": 3.0,
+        "mean": 2.4252,
+        "q10_median_q90": [
+          0.0,
+          2.0,
+          6.0
+        ],
+        "mcse": 0.026051264131252513,
+        "negative_tie_positive": [
+          983,
+          889,
+          8128
+        ]
+      },
+      "additional_misses": {
+        "fixed": -2.0,
+        "mean": -0.0056,
+        "q10_median_q90": [
+          -5.0,
+          0.0,
+          5.0
+        ],
+        "mcse": 0.038691686040503145,
+        "negative_tie_positive": [
+          4853,
+          1229,
+          3918
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 15.0,
+        "mean": 14.5044,
+        "q10_median_q90": [
+          11.0,
+          14.0,
+          18.0
+        ],
+        "mcse": 0.02988992145758289,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "equal_mean/raw": {
+      "target_calls_saved": {
+        "fixed": 221.66666666666663,
+        "mean": 313.7010333333333,
+        "q10_median_q90": [
+          97.33333333333326,
+          315.83333333333337,
+          528.3333333333333
+        ],
+        "mcse": 1.6393982565095206,
+        "negative_tie_positive": [
+          258,
+          4,
+          9738
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 209.33333333333303,
+        "mean": 300.8628333333333,
+        "q10_median_q90": [
+          84.66666666666606,
+          303.0,
+          515.6666666666662
+        ],
+        "mcse": 1.6390207241187134,
+        "negative_tie_positive": [
+          334,
+          2,
+          9664
+        ]
+      },
+      "wins_gained": {
+        "fixed": 2.666666666666657,
+        "mean": 3.4967333333333337,
+        "q10_median_q90": [
+          1.6666666666666572,
+          3.666666666666657,
+          5.333333333333343
+        ],
+        "mcse": 0.01475249985831728,
+        "negative_tie_positive": [
+          111,
+          53,
+          9836
+        ]
+      },
+      "additional_misses": {
+        "fixed": -0.33333333333333304,
+        "mean": -0.019099999999999995,
+        "q10_median_q90": [
+          -2.333333333333334,
+          -0.0,
+          2.6666666666666665
+        ],
+        "mcse": 0.020112587920044164,
+        "negative_tie_positive": [
+          4843,
+          740,
+          4417
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 12.333333333333371,
+        "mean": 12.8382,
+        "q10_median_q90": [
+          10.333333333333371,
+          12.666666666666742,
+          15.333333333333258
+        ],
+        "mcse": 0.0184634939950567,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181121/failure": {
+      "target_calls_saved": {
+        "fixed": -116.0,
+        "mean": 192.0866,
+        "q10_median_q90": [
+          -51.0,
+          194.0,
+          408.0
+        ],
+        "mcse": 1.9249825624744197,
+        "negative_tie_positive": [
+          2148,
+          38,
+          7814
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": -131.0,
+        "mean": 174.0711,
+        "q10_median_q90": [
+          -70.0,
+          176.0,
+          390.10000000000036
+        ],
+        "mcse": 1.924512577081515,
+        "negative_tie_positive": [
+          2477,
+          4,
+          7519
+        ]
+      },
+      "wins_gained": {
+        "fixed": 2.0,
+        "mean": 2.4011,
+        "q10_median_q90": [
+          -1.0,
+          2.0,
+          5.0
+        ],
+        "mcse": 0.022460906665422553,
+        "negative_tie_positive": [
+          1290,
+          496,
+          8214
+        ]
+      },
+      "additional_misses": {
+        "fixed": -2.0,
+        "mean": 0.0366,
+        "q10_median_q90": [
+          -2.0,
+          0.0,
+          2.0
+        ],
+        "mcse": 0.017008085474184028,
+        "negative_tie_positive": [
+          3675,
+          3939,
+          2386
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 15.0,
+        "mean": 18.0155,
+        "q10_median_q90": [
+          14.0,
+          18.0,
+          22.0
+        ],
+        "mcse": 0.03326705043529508,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181122/failure": {
+      "target_calls_saved": {
+        "fixed": 137.0,
+        "mean": 189.03,
+        "q10_median_q90": [
+          -33.0,
+          209.0,
+          412.0
+        ],
+        "mcse": 1.703784381346951,
+        "negative_tie_positive": [
+          2228,
+          13,
+          7759
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 123.0,
+        "mean": 175.2643,
+        "q10_median_q90": [
+          -47.0,
+          196.0,
+          397.0
+        ],
+        "mcse": 1.7041860841973675,
+        "negative_tie_positive": [
+          2338,
+          1,
+          7661
+        ]
+      },
+      "wins_gained": {
+        "fixed": 0.0,
+        "mean": 0.4315,
+        "q10_median_q90": [
+          -2.0,
+          0.0,
+          3.0
+        ],
+        "mcse": 0.01847822825630069,
+        "negative_tie_positive": [
+          3060,
+          2301,
+          4639
+        ]
+      },
+      "additional_misses": {
+        "fixed": 0.0,
+        "mean": 0.0,
+        "q10_median_q90": [
+          -3.0,
+          0.0,
+          2.0
+        ],
+        "mcse": 0.024845557554078298,
+        "negative_tie_positive": [
+          4164,
+          1546,
+          4290
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 14.0,
+        "mean": 13.7657,
+        "q10_median_q90": [
+          10.0,
+          14.0,
+          18.0
+        ],
+        "mcse": 0.029530112660729482,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181123/failure": {
+      "target_calls_saved": {
+        "fixed": 31.0,
+        "mean": 209.8828,
+        "q10_median_q90": [
+          25.0,
+          207.0,
+          381.0
+        ],
+        "mcse": 1.318660052041194,
+        "negative_tie_positive": [
+          436,
+          13,
+          9551
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 15.0,
+        "mean": 193.6286,
+        "q10_median_q90": [
+          8.0,
+          191.0,
+          364.0
+        ],
+        "mcse": 1.3218416821795547,
+        "negative_tie_positive": [
+          857,
+          18,
+          9125
+        ]
+      },
+      "wins_gained": {
+        "fixed": 4.0,
+        "mean": 1.4303,
+        "q10_median_q90": [
+          -3.0,
+          1.0,
+          6.0
+        ],
+        "mcse": 0.03550042561747538,
+        "negative_tie_positive": [
+          2678,
+          1252,
+          6070
+        ]
+      },
+      "additional_misses": {
+        "fixed": -4.0,
+        "mean": -0.0725,
+        "q10_median_q90": [
+          -5.0,
+          0.0,
+          5.0
+        ],
+        "mcse": 0.04238518639103219,
+        "negative_tie_positive": [
+          4636,
+          1089,
+          4275
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 16.0,
+        "mean": 16.2542,
+        "q10_median_q90": [
+          12.0,
+          16.0,
+          20.0
+        ],
+        "mcse": 0.031633815859465696,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "equal_mean/failure": {
+      "target_calls_saved": {
+        "fixed": 17.33333333333337,
+        "mean": 196.9998,
+        "q10_median_q90": [
+          66.66666666666674,
+          195.33333333333326,
+          323.0
+        ],
+        "mcse": 1.00584448051106,
+        "negative_tie_positive": [
+          182,
+          0,
+          9818
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 2.3333333333339397,
+        "mean": 180.988,
+        "q10_median_q90": [
+          50.299999999999756,
+          179.33333333333303,
+          307.33333333333394
+        ],
+        "mcse": 1.0063209618368625,
+        "negative_tie_positive": [
+          283,
+          1,
+          9716
+        ]
+      },
+      "wins_gained": {
+        "fixed": 2.0,
+        "mean": 1.4209666666666667,
+        "q10_median_q90": [
+          -0.6666666666666572,
+          1.3333333333333428,
+          3.333333333333343
+        ],
+        "mcse": 0.015434711120201429,
+        "negative_tie_positive": [
+          1447,
+          515,
+          8038
+        ]
+      },
+      "additional_misses": {
+        "fixed": -2.0,
+        "mean": -0.011966666666666664,
+        "q10_median_q90": [
+          -2.333333333333333,
+          -0.0,
+          2.333333333333333
+        ],
+        "mcse": 0.017820047754306165,
+        "negative_tie_positive": [
+          4726,
+          740,
+          4534
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 15.0,
+        "mean": 16.0118,
+        "q10_median_q90": [
+          13.333333333333371,
+          16.0,
+          18.66666666666663
+        ],
+        "mcse": 0.020705556237807822,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181121/rescue": {
+      "target_calls_saved": {
+        "fixed": -109.0,
+        "mean": -32.508,
+        "q10_median_q90": [
+          -107.0,
+          -73.0,
+          146.0
+        ],
+        "mcse": 0.9784251045269212,
+        "negative_tie_positive": [
+          7682,
+          40,
+          2278
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": -119.0,
+        "mean": -45.193,
+        "q10_median_q90": [
+          -121.0,
+          -85.0,
+          133.0
+        ],
+        "mcse": 0.9785728054537165,
+        "negative_tie_positive": [
+          7788,
+          5,
+          2207
+        ]
+      },
+      "wins_gained": {
+        "fixed": 0.0,
+        "mean": -0.6238,
+        "q10_median_q90": [
+          -2.0,
+          -1.0,
+          1.0
+        ],
+        "mcse": 0.011809373485931123,
+        "negative_tie_positive": [
+          5177,
+          3241,
+          1582
+        ]
+      },
+      "additional_misses": {
+        "fixed": -1.0,
+        "mean": 0.0006,
+        "q10_median_q90": [
+          -1.0,
+          -1.0,
+          2.0
+        ],
+        "mcse": 0.014170393219822814,
+        "negative_tie_positive": [
+          5152,
+          2499,
+          2349
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 10.0,
+        "mean": 12.685,
+        "q10_median_q90": [
+          9.0,
+          13.0,
+          16.0
+        ],
+        "mcse": 0.02824424319622271,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181122/rescue": {
+      "target_calls_saved": {
+        "fixed": 269.0,
+        "mean": 202.2721,
+        "q10_median_q90": [
+          -57.0,
+          134.0,
+          489.0
+        ],
+        "mcse": 2.2001754983140183,
+        "negative_tie_positive": [
+          2048,
+          7,
+          7945
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 259.0,
+        "mean": 193.1051,
+        "q10_median_q90": [
+          -65.0,
+          125.0,
+          480.0
+        ],
+        "mcse": 2.2007017458566307,
+        "negative_tie_positive": [
+          2177,
+          33,
+          7790
+        ]
+      },
+      "wins_gained": {
+        "fixed": 0.0,
+        "mean": 0.7834,
+        "q10_median_q90": [
+          -2.0,
+          1.0,
+          3.0
+        ],
+        "mcse": 0.021609607620550437,
+        "negative_tie_positive": [
+          2395,
+          1611,
+          5994
+        ]
+      },
+      "additional_misses": {
+        "fixed": 0.0,
+        "mean": 0.0086,
+        "q10_median_q90": [
+          -3.0,
+          0.0,
+          4.0
+        ],
+        "mcse": 0.03081083469744816,
+        "negative_tie_positive": [
+          4928,
+          1201,
+          3871
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 10.0,
+        "mean": 9.167,
+        "q10_median_q90": [
+          6.0,
+          9.0,
+          12.0
+        ],
+        "mcse": 0.02416587467793986,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181123/rescue": {
+      "target_calls_saved": {
+        "fixed": 390.0,
+        "mean": 182.8718,
+        "q10_median_q90": [
+          -10.0,
+          191.0,
+          383.0
+        ],
+        "mcse": 1.5318899389820784,
+        "negative_tie_positive": [
+          1108,
+          14,
+          8878
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 377.0,
+        "mean": 172.9737,
+        "q10_median_q90": [
+          -22.0,
+          181.0,
+          373.0
+        ],
+        "mcse": 1.5346185344363672,
+        "negative_tie_positive": [
+          1225,
+          7,
+          8768
+        ]
+      },
+      "wins_gained": {
+        "fixed": -1.0,
+        "mean": 1.7218,
+        "q10_median_q90": [
+          -2.0,
+          2.0,
+          6.0
+        ],
+        "mcse": 0.028612975137769642,
+        "negative_tie_positive": [
+          2094,
+          1244,
+          6662
+        ]
+      },
+      "additional_misses": {
+        "fixed": 4.0,
+        "mean": -0.0422,
+        "q10_median_q90": [
+          -5.0,
+          0.0,
+          5.0
+        ],
+        "mcse": 0.038575778995018455,
+        "negative_tie_positive": [
+          4673,
+          1046,
+          4281
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 13.0,
+        "mean": 9.8981,
+        "q10_median_q90": [
+          7.0,
+          10.0,
+          13.0
+        ],
+        "mcse": 0.024781304451239657,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "equal_mean/rescue": {
+      "target_calls_saved": {
+        "fixed": 183.33333333333337,
+        "mean": 117.5453,
+        "q10_median_q90": [
+          -2.0,
+          110.0,
+          245.66666666666674
+        ],
+        "mcse": 0.9534166173435064,
+        "negative_tie_positive": [
+          1058,
+          8,
+          8934
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 172.33333333333303,
+        "mean": 106.96193333333335,
+        "q10_median_q90": [
+          -12.66666666666697,
+          100.0,
+          235.0
+        ],
+        "mcse": 0.9541690364180794,
+        "negative_tie_positive": [
+          1357,
+          13,
+          8630
+        ]
+      },
+      "wins_gained": {
+        "fixed": -0.3333333333333144,
+        "mean": 0.6271333333333332,
+        "q10_median_q90": [
+          -1.0,
+          0.6666666666666572,
+          2.3333333333333144
+        ],
+        "mcse": 0.012928194118037086,
+        "negative_tie_positive": [
+          2562,
+          891,
+          6547
+        ]
+      },
+      "additional_misses": {
+        "fixed": 1.0,
+        "mean": -0.011000000000000006,
+        "q10_median_q90": [
+          -2.333333333333333,
+          -0.0,
+          2.333333333333333
+        ],
+        "mcse": 0.017481311089318156,
+        "negative_tie_positive": [
+          4930,
+          692,
+          4378
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 11.0,
+        "mean": 10.583366666666665,
+        "q10_median_q90": [
+          8.666666666666629,
+          10.666666666666629,
+          12.666666666666629
+        ],
+        "mcse": 0.01621083831937109,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181121/selected": {
+      "target_calls_saved": {
+        "fixed": -116.0,
+        "mean": 192.0866,
+        "q10_median_q90": [
+          -51.0,
+          194.0,
+          408.0
+        ],
+        "mcse": 1.9249825624744197,
+        "negative_tie_positive": [
+          2148,
+          38,
+          7814
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": -131.0,
+        "mean": 174.0711,
+        "q10_median_q90": [
+          -70.0,
+          176.0,
+          390.10000000000036
+        ],
+        "mcse": 1.924512577081515,
+        "negative_tie_positive": [
+          2477,
+          4,
+          7519
+        ]
+      },
+      "wins_gained": {
+        "fixed": 2.0,
+        "mean": 2.4011,
+        "q10_median_q90": [
+          -1.0,
+          2.0,
+          5.0
+        ],
+        "mcse": 0.022460906665422553,
+        "negative_tie_positive": [
+          1290,
+          496,
+          8214
+        ]
+      },
+      "additional_misses": {
+        "fixed": -2.0,
+        "mean": 0.0366,
+        "q10_median_q90": [
+          -2.0,
+          0.0,
+          2.0
+        ],
+        "mcse": 0.017008085474184028,
+        "negative_tie_positive": [
+          3675,
+          3939,
+          2386
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 15.0,
+        "mean": 18.0155,
+        "q10_median_q90": [
+          14.0,
+          18.0,
+          22.0
+        ],
+        "mcse": 0.03326705043529508,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181122/selected": {
+      "target_calls_saved": {
+        "fixed": 425.0,
+        "mean": 260.7705,
+        "q10_median_q90": [
+          -217.0999999999999,
+          362.0,
+          630.0
+        ],
+        "mcse": 3.1439648939675595,
+        "negative_tie_positive": [
+          2444,
+          13,
+          7543
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 415.0,
+        "mean": 250.5311,
+        "q10_median_q90": [
+          -228.0,
+          351.5,
+          619.0
+        ],
+        "mcse": 3.144222905114506,
+        "negative_tie_positive": [
+          2535,
+          13,
+          7452
+        ]
+      },
+      "wins_gained": {
+        "fixed": 3.0,
+        "mean": 0.5912,
+        "q10_median_q90": [
+          -3.0,
+          1.0,
+          4.0
+        ],
+        "mcse": 0.028377258198745835,
+        "negative_tie_positive": [
+          3358,
+          1501,
+          5141
+        ]
+      },
+      "additional_misses": {
+        "fixed": 0.0,
+        "mean": 0.0041,
+        "q10_median_q90": [
+          -4.0,
+          0.0,
+          5.0
+        ],
+        "mcse": 0.036729051462325184,
+        "negative_tie_positive": [
+          4434,
+          1848,
+          3718
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 10.0,
+        "mean": 10.2394,
+        "q10_median_q90": [
+          7.0,
+          10.0,
+          14.0
+        ],
+        "mcse": 0.025451395666134604,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "181123/selected": {
+      "target_calls_saved": {
+        "fixed": 196.0,
+        "mean": 50.3744,
+        "q10_median_q90": [
+          -211.0,
+          12.0,
+          425.0
+        ],
+        "mcse": 2.3311713361406627,
+        "negative_tie_positive": [
+          4710,
+          12,
+          5278
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 181.0,
+        "mean": 35.87,
+        "q10_median_q90": [
+          -226.0,
+          -1.0,
+          410.0
+        ],
+        "mcse": 2.333300516249442,
+        "negative_tie_positive": [
+          5021,
+          29,
+          4950
+        ]
+      },
+      "wins_gained": {
+        "fixed": 0.0,
+        "mean": 0.8893,
+        "q10_median_q90": [
+          -3.0,
+          1.0,
+          5.0
+        ],
+        "mcse": 0.03126631269003307,
+        "negative_tie_positive": [
+          3392,
+          1448,
+          5160
+        ]
+      },
+      "additional_misses": {
+        "fixed": 3.0,
+        "mean": -0.0255,
+        "q10_median_q90": [
+          -6.0,
+          0.0,
+          5.0
+        ],
+        "mcse": 0.044288611663861305,
+        "negative_tie_positive": [
+          4517,
+          1079,
+          4404
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 15.0,
+        "mean": 14.5044,
+        "q10_median_q90": [
+          11.0,
+          14.0,
+          18.0
+        ],
+        "mcse": 0.02988992145758289,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    },
+    "equal_mean/selected": {
+      "target_calls_saved": {
+        "fixed": 168.33333333333337,
+        "mean": 167.74383333333333,
+        "q10_median_q90": [
+          -27.66666666666664,
+          174.0,
+          353.0000000000001
+        ],
+        "mcse": 1.4603502095667984,
+        "negative_tie_positive": [
+          1400,
+          5,
+          8595
+        ]
+      },
+      "full_calls_saved": {
+        "fixed": 155.0,
+        "mean": 153.49073333333334,
+        "q10_median_q90": [
+          -42.0,
+          159.66666666666697,
+          339.0
+        ],
+        "mcse": 1.4608631623414812,
+        "negative_tie_positive": [
+          1599,
+          5,
+          8396
+        ]
+      },
+      "wins_gained": {
+        "fixed": 1.6666666666666572,
+        "mean": 1.2938666666666667,
+        "q10_median_q90": [
+          -0.6666666666666572,
+          1.3333333333333428,
+          3.333333333333343
+        ],
+        "mcse": 0.015762267702666876,
+        "negative_tie_positive": [
+          1686,
+          628,
+          7686
+        ]
+      },
+      "additional_misses": {
+        "fixed": 0.3333333333333339,
+        "mean": 0.005066666666666669,
+        "q10_median_q90": [
+          -2.3333333333333335,
+          -0.0,
+          2.666666666666666
+        ],
+        "mcse": 0.019882132305907584,
+        "negative_tie_positive": [
+          4731,
+          745,
+          4524
+        ]
+      },
+      "additional_formal_calls": {
+        "fixed": 13.333333333333371,
+        "mean": 14.2531,
+        "q10_median_q90": [
+          11.666666666666742,
+          14.333333333333258,
+          16.666666666666742
+        ],
+        "mcse": 0.019571524357565765,
+        "negative_tie_positive": [
+          0,
+          0,
+          10000
+        ]
+      }
+    }
+  },
+  "fixed_bootstrap_95": {
+    "181121/raw": {
+      "target_calls_saved": [
+        -132.0,
+        -94.0
+      ],
+      "full_calls_saved": [
+        -144.0,
+        -106.0
+      ],
+      "wins_gained": [
+        0.0,
+        7.0
+      ],
+      "additional_misses": [
+        -7.0,
+        0.0
+      ]
+    },
+    "181122/raw": {
+      "target_calls_saved": [
+        699.0,
+        784.0
+      ],
+      "full_calls_saved": [
+        689.0,
+        774.0
+      ],
+      "wins_gained": [
+        -4.0,
+        8.0
+      ],
+      "additional_misses": [
+        1.0,
+        8.0
+      ]
+    },
+    "181123/raw": {
+      "target_calls_saved": [
+        11.0,
+        64.0
+      ],
+      "full_calls_saved": [
+        -4.0,
+        49.0
+      ],
+      "wins_gained": [
+        -2.0,
+        8.0
+      ],
+      "additional_misses": [
+        -7.0,
+        3.0
+      ]
+    },
+    "equal_mean/raw": {
+      "target_calls_saved": [
+        202.00000000000023,
+        241.33333333333323
+      ],
+      "full_calls_saved": [
+        189.66666666666686,
+        228.99999999999986
+      ],
+      "wins_gained": [
+        -0.33333333333333304,
+        5.666666666666666
+      ],
+      "additional_misses": [
+        -2.6666666666666665,
+        2.0
+      ]
+    },
+    "181121/failure": {
+      "target_calls_saved": [
+        -136.0,
+        -97.0
+      ],
+      "full_calls_saved": [
+        -151.0,
+        -112.0
+      ],
+      "wins_gained": [
+        0.0,
+        5.0
+      ],
+      "additional_misses": [
+        -5.0,
+        0.0
+      ]
+    },
+    "181122/failure": {
+      "target_calls_saved": [
+        107.0,
+        169.0
+      ],
+      "full_calls_saved": [
+        93.0,
+        155.0
+      ],
+      "wins_gained": [
+        -3.0,
+        3.0
+      ],
+      "additional_misses": [
+        0.0,
+        0.0
+      ]
+    },
+    "181123/failure": {
+      "target_calls_saved": [
+        11.0,
+        51.024999999999636
+      ],
+      "full_calls_saved": [
+        -5.0,
+        35.024999999999636
+      ],
+      "wins_gained": [
+        1.0,
+        8.0
+      ],
+      "additional_misses": [
+        -8.0,
+        -1.0
+      ]
+    },
+    "equal_mean/failure": {
+      "target_calls_saved": [
+        2.9999999999999805,
+        32.33333333333329
+      ],
+      "full_calls_saved": [
+        -12.00000000000002,
+        17.333333333333293
+      ],
+      "wins_gained": [
+        0.33333333333333337,
+        4.0
+      ],
+      "additional_misses": [
+        -3.6666666666666665,
+        -0.6666666666666666
+      ]
+    },
+    "181121/rescue": {
+      "target_calls_saved": [
+        -128.0,
+        -91.0
+      ],
+      "full_calls_saved": [
+        -138.0,
+        -101.0
+      ],
+      "wins_gained": [
+        -3.0,
+        3.0
+      ],
+      "additional_misses": [
+        -3.0,
+        0.0
+      ]
+    },
+    "181122/rescue": {
+      "target_calls_saved": [
+        234.0,
+        304.0
+      ],
+      "full_calls_saved": [
+        224.0,
+        294.0
+      ],
+      "wins_gained": [
+        -4.0,
+        4.0
+      ],
+      "additional_misses": [
+        -3.0,
+        3.0
+      ]
+    },
+    "181123/rescue": {
+      "target_calls_saved": [
+        351.0,
+        430.0
+      ],
+      "full_calls_saved": [
+        338.0,
+        417.0
+      ],
+      "wins_gained": [
+        -6.0,
+        4.0
+      ],
+      "additional_misses": [
+        1.0,
+        8.0
+      ]
+    },
+    "equal_mean/rescue": {
+      "target_calls_saved": [
+        164.66666666666652,
+        202.3333333333334
+      ],
+      "full_calls_saved": [
+        153.66666666666652,
+        191.3333333333334
+      ],
+      "wins_gained": [
+        -2.6666666666666674,
+        2.3333333333333335
+      ],
+      "additional_misses": [
+        -0.6666666666666666,
+        2.6666666666666665
+      ]
+    },
+    "181121/selected": {
+      "target_calls_saved": [
+        -136.0,
+        -97.0
+      ],
+      "full_calls_saved": [
+        -151.0,
+        -112.0
+      ],
+      "wins_gained": [
+        0.0,
+        5.0
+      ],
+      "additional_misses": [
+        -5.0,
+        0.0
+      ]
+    },
+    "181122/selected": {
+      "target_calls_saved": [
+        374.0,
+        476.0
+      ],
+      "full_calls_saved": [
+        364.0,
+        466.0
+      ],
+      "wins_gained": [
+        -3.0,
+        9.0
+      ],
+      "additional_misses": [
+        -4.0,
+        4.0
+      ]
+    },
+    "181123/selected": {
+      "target_calls_saved": [
+        147.0,
+        243.0
+      ],
+      "full_calls_saved": [
+        132.0,
+        228.0
+      ],
+      "wins_gained": [
+        -5.0,
+        5.0
+      ],
+      "additional_misses": [
+        0.0,
+        7.0
+      ]
+    },
+    "equal_mean/selected": {
+      "target_calls_saved": [
+        140.33333333333323,
+        196.33333333333337
+      ],
+      "full_calls_saved": [
+        126.99999999999986,
+        183.0
+      ],
+      "wins_gained": [
+        -1.0,
+        4.333333333333334
+      ],
+      "additional_misses": [
+        -1.6666666666666665,
+        2.333333333333333
+      ]
+    }
+  },
+  "joint_events": {
+    "raw": {
+      "each_fit_no_worse": [
+        7909,
+        7503,
+        7239
+      ],
+      "each_fit_reentry_miss_limit": [
+        5768,
+        5800,
+        5783
+      ],
+      "all_fits_no_worse_on_full_calls_and_wins": 4328,
+      "same_plus_all_reentry_miss_counts_at_most_three": 767
+    },
+    "failure": {
+      "each_fit_no_worse": [
+        7386,
+        5347,
+        6465
+      ],
+      "each_fit_reentry_miss_limit": [
+        5727,
+        5744,
+        5715
+      ],
+      "all_fits_no_worse_on_full_calls_and_wins": 2594,
+      "same_plus_all_reentry_miss_counts_at_most_three": 693
+    },
+    "rescue": {
+      "each_fit_no_worse": [
+        1028,
+        5442,
+        6681
+      ],
+      "each_fit_reentry_miss_limit": [
+        5830,
+        5811,
+        5796
+      ],
+      "all_fits_no_worse_on_full_calls_and_wins": 356,
+      "same_plus_all_reentry_miss_counts_at_most_three": 105
+    },
+    "selected": {
+      "each_fit_no_worse": [
+        7386,
+        5245,
+        2095
+      ],
+      "each_fit_reentry_miss_limit": [
+        5727,
+        5800,
+        5783
+      ],
+      "all_fits_no_worse_on_full_calls_and_wins": 843,
+      "same_plus_all_reentry_miss_counts_at_most_three": 68
+    }
+  },
+  "raw_without_training_bank": {
+    "181121/permanent": {
+      "deduction": 829,
+      "fixed": 3097,
+      "draw_mean": 3829.4252
+    },
+    "181121/reentry": {
+      "deduction": 829,
+      "fixed": 3222,
+      "draw_mean": 3481.5727
+    },
+    "181122/permanent": {
+      "deduction": 814,
+      "fixed": 4217,
+      "draw_mean": 4055.9151
+    },
+    "181122/reentry": {
+      "deduction": 814,
+      "fixed": 3486,
+      "draw_mean": 3656.6628
+    },
+    "181123/permanent": {
+      "deduction": 799,
+      "fixed": 4030,
+      "draw_mean": 4114.9825
+    },
+    "181123/reentry": {
+      "deduction": 799,
+      "fixed": 4008,
+      "draw_mean": 3959.4988
+    }
+  },
+  "listener_initializations": [
+    "181121",
+    "181122",
+    "181123"
+  ],
+  "interpretation": "Original frozen 334/400/734 forest protocol repeated for three new listeners; no new parameter grid. The 10,000 conditional splits are not training replicates."
+}

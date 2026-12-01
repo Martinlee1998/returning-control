@@ -1,0 +1,118 @@
+{
+  "data_commit": "f0b5357bce8816c36c5219e34f4116497d1bcc55",
+  "files": {
+    "alchemy-train.tsv": {
+      "sha256": "b1776726eda49d9e315ed99bafef651b5e4d575645687ca16c8c2acc6f5b9723",
+      "git_blob": "9b00d785c6fe722c66617ab03de04b2d6caae4ec"
+    },
+    "alchemy-dev.tsv": {
+      "sha256": "c87e33835eb6a3bbc9243adaf372045a7528bc0762083c1da0b7a5579b9cedbf",
+      "git_blob": "d5ec14816484a1555f50db708649348a5f6709fb"
+    },
+    "alchemy-test.tsv": {
+      "sha256": "671f2fd2452848a484db98842347e941ad1fca345e4ca03689c5ae3fd90337a1",
+      "git_blob": "72dad37361f358b6b9133ccbafd34bd5b8b41669"
+    },
+    "alchemy-train-orig.tsv": {
+      "sha256": "8d5ccb1f7cb4e9cd99e7191da8ae2d16a618be8e2e4f6ee49452e12ffd9e20b4",
+      "git_blob": "7e05b8fe309d4803aa764505b6f1ccbeb7fd39a6"
+    },
+    "scene-train.tsv": {
+      "sha256": "56e57d3a5df58b0380123cec079dc5506afd521e40d569e34aa84a06696ac879",
+      "git_blob": "90e70a696e5f24355061d98330a98cd994a3e304"
+    },
+    "scene-dev.tsv": {
+      "sha256": "22cd56727fa57d0344c637fe6f884e204af2c7b32377b736d64b46fbd34cd9ee",
+      "git_blob": "aa73c7b8441b45605f6ecd098423781d1899c74a"
+    },
+    "scene-test.tsv": {
+      "sha256": "794ced23f5e3b94a5171c8dd331c5b10faf1d07c1510a30686348b443011f5b0",
+      "git_blob": "695d05a607aeda91ca157c7f5c9dc3d6392b1b47"
+    },
+    "scene-train-orig.tsv": {
+      "sha256": "67e9bb3692fdda2632ccfeee95285e3838544eec71650e9e02de13d83c74d3fc",
+      "git_blob": "57d09939446d4f54ced44e82c7da6f142cb8edc1"
+    },
+    "tangrams-train.tsv": {
+      "sha256": "6aeaae20891d15e1685e35ab318727f9968fa171237b898670aaa113891e27c3",
+      "git_blob": "8627027e7c87ac2efc8b739c3f313192495201c5"
+    },
+    "tangrams-dev.tsv": {
+      "sha256": "6fad2b56d534930bc596d8999582e49a54058303a7fed2e38f8ac38ca5d376a9",
+      "git_blob": "3c470d163a8cf95de3769b5ddd0925fd80c75014"
+    },
+    "tangrams-test.tsv": {
+      "sha256": "fcc16d7ee22d1f1323f9a193e1be6d242ae6b462e106b6a215331071d562f469",
+      "git_blob": "3b7bc178763957484c1bb98c7ad51f375200c9f1"
+    },
+    "tangrams-train-orig.tsv": {
+      "sha256": "f8f47980db70bf37211183acd223ddf3180a4e65daf1ccaee4d010ec15c6ed22",
+      "git_blob": "63ca9b16d58d5e515b509b6d85e10cb36eda1eea"
+    }
+  },
+  "domains": {
+    "alchemy": {
+      "public_train_rows": 3657,
+      "excluded_components": 600,
+      "excluded_rows": 600,
+      "excluded_components_by_official_fold": {
+        "test": 600
+      },
+      "fit_components": 703,
+      "fit_rows": 966,
+      "held_components": 1505,
+      "held_rows": 2091,
+      "primary_tasks": 1505,
+      "extra_held_versions": 586,
+      "complete_blocks": 376,
+      "tail_tasks": 1,
+      "primary_with_fit_instruction": 1047,
+      "primary_with_fit_instruction_and_transition": 1,
+      "primary_with_fit_five_instructions": 0,
+      "primary_with_fit_six_states": 0,
+      "assignment_rows_sha256": "e78f05b7552aa43404f01fa0b1a518b32f947875fa310585d633ed0ce509a211"
+    },
+    "scene": {
+      "public_train_rows": 3352,
+      "excluded_components": 0,
+      "excluded_rows": 0,
+      "excluded_components_by_official_fold": {},
+      "fit_components": 1110,
+      "fit_rows": 1110,
+      "held_components": 2242,
+      "held_rows": 2242,
+      "primary_tasks": 2242,
+      "extra_held_versions": 0,
+      "complete_blocks": 560,
+      "tail_tasks": 2,
+      "primary_with_fit_instruction": 1743,
+      "primary_with_fit_instruction_and_transition": 7,
+      "primary_with_fit_five_instructions": 0,
+      "primary_with_fit_six_states": 0,
+      "assignment_rows_sha256": "94cf2d59276380dcad371aa352e6ea94e9d8dc780258f16b2d077e00cd44229e"
+    },
+    "tangram": {
+      "public_train_rows": 4189,
+      "excluded_components": 204,
+      "excluded_rows": 477,
+      "excluded_components_by_official_fold": {
+        "dev": 44,
+        "dev,test": 16,
+        "test": 144
+      },
+      "fit_components": 1004,
+      "fit_rows": 1192,
+      "held_components": 2130,
+      "held_rows": 2520,
+      "primary_tasks": 2130,
+      "extra_held_versions": 390,
+      "complete_blocks": 532,
+      "tail_tasks": 2,
+      "primary_with_fit_instruction": 2061,
+      "primary_with_fit_instruction_and_transition": 198,
+      "primary_with_fit_five_instructions": 0,
+      "primary_with_fit_six_states": 0,
+      "assignment_rows_sha256": "c8b0e459df4304f6087f96e2efaa4746f0562ff36dbee1d6faad2e92bad11348"
+    }
+  }
+}

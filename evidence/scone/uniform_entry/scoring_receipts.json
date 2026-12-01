@@ -1,0 +1,361 @@
+{
+  "initial_cache_check": [
+    {
+      "domain": "alchemy",
+      "missing_unique": 1255,
+      "relevant_unique": 472
+    },
+    {
+      "domain": "scene",
+      "missing_unique": 2178,
+      "relevant_unique": 636
+    },
+    {
+      "domain": "tangram",
+      "missing_unique": 949,
+      "relevant_unique": 523
+    }
+  ],
+  "additional_exact_prompt_hits_in_five_physical_cache_trees": 0,
+  "source_files": [
+    {
+      "path": "scripts/consequence_20261119/speaker_likelihood.py",
+      "sha256": "2a8249a238a817a94162c89f2165bf0f01f4deca8de182f05ee07e930017f7bd"
+    },
+    {
+      "path": "scripts/source_holdout_20261118/exact_uniform.py",
+      "sha256": "18230ddd6011f6c94c017699adfcdf8a733b7bc3f5d79f98c8f3eb97f0370e5e"
+    },
+    {
+      "path": "scripts/source_holdout_20261118/export.py",
+      "sha256": "e60712edf6841aa2600f20e28d524547a36a65999dc421b9be30d4d0d313de6c"
+    },
+    {
+      "path": "scripts/source_replication_20261118/stage.py",
+      "sha256": "7e43a78ee5fdb0da8c297b79497bab1abc287d578984cc0e7cf1af58d5adcf24"
+    }
+  ],
+  "domain_scores": {
+    "alchemy": {
+      "model": "Qwen3.5-9B NF4 eval offline",
+      "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+      "scorer_sha256": "2a8249a238a817a94162c89f2165bf0f01f4deca8de182f05ee07e930017f7bd",
+      "logical_keys": 1255,
+      "cached": 0,
+      "input_tokens": 354919,
+      "gpu_seconds": 105.1365958299939,
+      "wall_seconds": 132.47158534400296,
+      "distinct_forwards": 1255
+    },
+    "scene": {
+      "model": "Qwen3.5-9B NF4 eval offline",
+      "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+      "scorer_sha256": "2a8249a238a817a94162c89f2165bf0f01f4deca8de182f05ee07e930017f7bd",
+      "logical_keys": 2178,
+      "cached": 0,
+      "input_tokens": 704931,
+      "gpu_seconds": 191.91534103597223,
+      "wall_seconds": 223.8866318579967,
+      "distinct_forwards": 2178
+    },
+    "tangram": {
+      "model": "Qwen3.5-9B NF4 eval offline",
+      "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+      "scorer_sha256": "2a8249a238a817a94162c89f2165bf0f01f4deca8de182f05ee07e930017f7bd",
+      "logical_keys": 949,
+      "cached": 0,
+      "input_tokens": 230470,
+      "gpu_seconds": 67.48113092900167,
+      "wall_seconds": 82.7872339209971,
+      "distinct_forwards": 949
+    }
+  },
+  "physical_batches": [
+    {
+      "domain": "alchemy",
+      "batch": "0000",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 113175,
+        "target_tokens": 3555,
+        "gpu_seconds": 36.34855902299387,
+        "wall_seconds": 47.71162501800063,
+        "peak_cuda_bytes": 8734278656,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "cf473bafe767685e20a5fdcc7251a5f5b670ce581ac040d05bad91ea131525fa",
+        "predictions.jsonl": "4385dc28458f18ee12a8ed63b093e378446de0d3b9304a8fe01e6cc0c627de1b",
+        "cost.json": "00ce52820d27649b88e73653d42a2fd7188497145769b93d295747c5d1722e19"
+      }
+    },
+    {
+      "domain": "alchemy",
+      "batch": "0001",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 113111,
+        "target_tokens": 3539,
+        "gpu_seconds": 31.387133259995608,
+        "wall_seconds": 36.6630680039998,
+        "peak_cuda_bytes": 8642211328,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "38f3007fb2f2f39923cbf0b4b33507707c860742fae195adeb80cea31d3e3744",
+        "predictions.jsonl": "3cb20a94398dc2c4817fbeb88ab95295d218db44773edb711f18e350fb875ee0",
+        "cost.json": "98a8409cd8e6a574712a6a401f090e8fbc80e89b8d4f074fe8814ccf69432b15"
+      }
+    },
+    {
+      "domain": "alchemy",
+      "batch": "0002",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 113219,
+        "target_tokens": 3573,
+        "gpu_seconds": 31.529523510005674,
+        "wall_seconds": 36.98933080400093,
+        "peak_cuda_bytes": 8717776384,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "bd1496ad84e46014699ca937ae3246499ca94d9a9dcbe6807b72906cce7c2e34",
+        "predictions.jsonl": "ead7df90c21abc148c4f1204590860c26f186de9dcfc6a64b86cbabb7713ead9",
+        "cost.json": "4be1352136561b667b6991d75b28399bbbb7109a657d05ab6b3e94eb61d83f1b"
+      }
+    },
+    {
+      "domain": "alchemy",
+      "batch": "0003",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 55,
+        "distinct_forwards": 55,
+        "input_tokens": 15414,
+        "target_tokens": 467,
+        "gpu_seconds": 5.871380036998744,
+        "wall_seconds": 11.107561518001603,
+        "peak_cuda_bytes": 8584110592,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "3ec56463c99086107d98003120f19c47541ec4144c9c8892f9ce17da37dde91a",
+        "predictions.jsonl": "4dfba4819dfb93de15eacc9eaa4bd6f3ecee14a23387e5de005babb62f1cdfb9",
+        "cost.json": "ee881ef8e248a9d52528e18e3b9b2c7220fe4f122ff555a41339883517218a22"
+      }
+    },
+    {
+      "domain": "scene",
+      "batch": "0000",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 129608,
+        "target_tokens": 3940,
+        "gpu_seconds": 35.10657441200601,
+        "wall_seconds": 40.27787244099818,
+        "peak_cuda_bytes": 8812862976,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "aaa91c15b8232526b4488a0fd4f5b0c03293e7677ae747d887b0ecdf89adff5f",
+        "predictions.jsonl": "8ad4cdc698e9825368af023f670120b2db56fed05ed02635ae04a79f981e57a3",
+        "cost.json": "76fc7711f90e0f9bd671e5d6d788ee95a04f0559e138237126a046a48a159657"
+      }
+    },
+    {
+      "domain": "scene",
+      "batch": "0001",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 129437,
+        "target_tokens": 4072,
+        "gpu_seconds": 35.064627757979906,
+        "wall_seconds": 40.54473128999962,
+        "peak_cuda_bytes": 8815504384,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "fb902b4cd0b4b8a3982179484cee331aecdf7a38cb8fba03eedbd889b8e47cd2",
+        "predictions.jsonl": "8260cfca1a0556597962711201960f2ec58fac167aad7174fa8f28370530de81",
+        "cost.json": "1058d4c051f4804760576bc1e5ea852097292f7620262f71336a57c19b135d80"
+      }
+    },
+    {
+      "domain": "scene",
+      "batch": "0002",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 129668,
+        "target_tokens": 3960,
+        "gpu_seconds": 35.05950804400345,
+        "wall_seconds": 40.44303953100098,
+        "peak_cuda_bytes": 8788147712,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "9c068465c0df444db453edfedd64f39ca2e0ba6f98f1f7100c09c76261f6cba0",
+        "predictions.jsonl": "655916ef1daf952eb8b54d8f474345af3f2d13d70ad880f1d93f8a1df18be1b3",
+        "cost.json": "e6599fa02da6578a633f2ea9efac7849b6ff23bcb0dfb0db1014e02edf24a660"
+      }
+    },
+    {
+      "domain": "scene",
+      "batch": "0003",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 128860,
+        "target_tokens": 3856,
+        "gpu_seconds": 34.91729223699076,
+        "wall_seconds": 40.461447785997734,
+        "peak_cuda_bytes": 8826649600,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "d15961a9434525bbb73fa5172e0f458a139d66841ec5fc6638e029a1834148fb",
+        "predictions.jsonl": "d10a42a4169f3668751ecbba53168de993a3f3d6ffac5c89e59f28ce600e9b6d",
+        "cost.json": "e4d4b86515e4d4db211a096b95f311a1720b476b653b40790ce7a20184647f1d"
+      }
+    },
+    {
+      "domain": "scene",
+      "batch": "0004",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 129716,
+        "target_tokens": 3889,
+        "gpu_seconds": 35.070265017002384,
+        "wall_seconds": 40.54341281699817,
+        "peak_cuda_bytes": 8809966080,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "4ee07f0534f8bc63d6b2fb34937d7a821101bafd313d4a09eae40325d4f233f0",
+        "predictions.jsonl": "f9e83f47261c16d43e25e1d4894bb2a8baf8a7fd9f0016d648fca5d7ac6e6e6b",
+        "cost.json": "fc8747f141cb50b4a9c18ae5cb8893ff0c29a9cf24692a66a80382c032dddce2"
+      }
+    },
+    {
+      "domain": "scene",
+      "batch": "0005",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 178,
+        "distinct_forwards": 178,
+        "input_tokens": 57642,
+        "target_tokens": 1761,
+        "gpu_seconds": 16.69707356798972,
+        "wall_seconds": 21.61612799300201,
+        "peak_cuda_bytes": 8760802304,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "346088834964519a9ff264d096e98fb5e87007e4b7181f4729861631ee8b2886",
+        "predictions.jsonl": "7f2d2b7c889b38abb10cdff993dac034ab3140a4c9bbb9adfcb5c17c92ed8255",
+        "cost.json": "0a55ee600431ae99d43521579562179448b94490733026efe2bfa3211b702779"
+      }
+    },
+    {
+      "domain": "tangram",
+      "batch": "0000",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 97196,
+        "target_tokens": 2702,
+        "gpu_seconds": 27.98118569100552,
+        "wall_seconds": 33.006375320997904,
+        "peak_cuda_bytes": 8572372480,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "eab5c04c8c2c2a39215afd45f57d38438b12e663b223e1415a7c926e527635c0",
+        "predictions.jsonl": "84830de228476f18c74120534c5b89785c3e8fb4338e12c0edf9693aaf20c145",
+        "cost.json": "39fd9f51d11bd481d2805b4cf1905ba3a6aba28d2467170b4ab5c95078bfde75"
+      }
+    },
+    {
+      "domain": "tangram",
+      "batch": "0001",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 400,
+        "distinct_forwards": 400,
+        "input_tokens": 97112,
+        "target_tokens": 2620,
+        "gpu_seconds": 27.892879300983623,
+        "wall_seconds": 32.97486957599904,
+        "peak_cuda_bytes": 8592554496,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "7b77b24d706a757fc8e6a6c6444f6f8352871a8d9b236e433cf27761e0901c0c",
+        "predictions.jsonl": "f991907c207d71140fcd0e5908db1ca43f80b4767cd4c58d48652638fe82662d",
+        "cost.json": "0c39207e7584e695feacaf881de057e22566ec445bf36dc08c553c87ab063991"
+      }
+    },
+    {
+      "domain": "tangram",
+      "batch": "0002",
+      "receipt": {
+        "system": "You describe an intended operation in a grounded instruction-following task. Write a single natural instruction a user could give for the specified operation in the given context. Use the style of the preceding user instructions when available. Output just the user's instruction.",
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "rows": 149,
+        "distinct_forwards": 149,
+        "input_tokens": 36162,
+        "target_tokens": 1003,
+        "gpu_seconds": 11.607065937012521,
+        "wall_seconds": 16.805989024000155,
+        "peak_cuda_bytes": 8579508224,
+        "batch": 8,
+        "gate_only": false
+      },
+      "hashes": {
+        "public.jsonl": "1f5bf398186a10d1d90964991cbdaedab9c63f567b7492cf1ecb4c6d8b245110",
+        "predictions.jsonl": "3c0fdd0db7dd4a4e7ad29130ccfeb3a66da9998a2b1af57382648504f1419216",
+        "cost.json": "0179cb5fcc20984c04b1571037f88e11b7aaee339498139d1809f132f1942b38"
+      }
+    }
+  ]
+}

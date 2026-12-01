@@ -1,0 +1,247 @@
+{
+  "cell": {
+    "181119/raw/permanent": {
+      "calls4": 398.73224927172333,
+      "calls5": 272.4215855467527,
+      "target_wins": 237.8062751664802,
+      "misses": 3.6605393580011323,
+      "recoveries": 9.74547413647426,
+      "reentries": 0.0,
+      "target_calls": 671.1538348184761,
+      "formal_calls": 797.1781305114638,
+      "full_calls": 4405.3319653299395,
+      "full_wins": 2649.0849347784733
+    },
+    "181119/failure/permanent": {
+      "calls4": 478.0569628561332,
+      "calls5": 426.4658854511759,
+      "target_wins": 238.21755268550805,
+      "misses": 3.660539358001131,
+      "recoveries": 10.156751655502152,
+      "reentries": 0.0,
+      "target_calls": 904.5228483073091,
+      "formal_calls": 797.1781305114638,
+      "full_calls": 4638.7009788187725,
+      "full_wins": 2649.496212297501
+    },
+    "181119/rescue/permanent": {
+      "calls4": 455.6346860496004,
+      "calls5": 250.51538094757163,
+      "target_wins": 234.96477703187594,
+      "misses": 3.6605393580011323,
+      "recoveries": 6.903976001869965,
+      "reentries": 0.0,
+      "target_calls": 706.1500669971721,
+      "formal_calls": 797.1781305114638,
+      "full_calls": 4440.328197508636,
+      "full_wins": 2646.2434366438692
+    },
+    "181119/selected/permanent": {
+      "calls4": 398.73224927172333,
+      "calls5": 272.4215855467527,
+      "target_wins": 237.8062751664802,
+      "misses": 3.6605393580011323,
+      "recoveries": 9.74547413647426,
+      "reentries": 0.0,
+      "target_calls": 671.1538348184761,
+      "formal_calls": 797.1781305114638,
+      "full_calls": 4405.3319653299395,
+      "full_wins": 2649.0849347784733
+    },
+    "181119/raw/reentry": {
+      "calls4": 210.40674361103197,
+      "calls5": 210.29540822802252,
+      "target_wins": 240.46429873701106,
+      "misses": 3.6605393580011323,
+      "recoveries": 12.40349770700511,
+      "reentries": 117.01143526720479,
+      "target_calls": 420.7021518390545,
+      "formal_calls": 807.0546737213404,
+      "full_calls": 4164.756825560395,
+      "full_wins": 2651.7429583490043
+    },
+    "181119/failure/reentry": {
+      "calls4": 376.10231789553364,
+      "calls5": 413.42875128396435,
+      "target_wins": 239.24781084702366,
+      "misses": 3.660539358001131,
+      "recoveries": 11.18700981701774,
+      "reentries": 102.31012222432334,
+      "target_calls": 789.531069179498,
+      "formal_calls": 810.2292768959436,
+      "full_calls": 4536.760346075442,
+      "full_wins": 2650.5264704590168
+    },
+    "181119/rescue/reentry": {
+      "calls4": 350.4127478765091,
+      "calls5": 251.22851508533964,
+      "target_wins": 236.0979827680726,
+      "misses": 3.660539358001131,
+      "recoveries": 8.037181738066632,
+      "reentries": 81.62109176356387,
+      "target_calls": 601.6412629618487,
+      "formal_calls": 802.8218694885362,
+      "full_calls": 4341.463132450385,
+      "full_wins": 2647.3766423800657
+    },
+    "181119/selected/reentry": {
+      "calls4": 210.40674361103197,
+      "calls5": 210.29540822802252,
+      "target_wins": 240.46429873701106,
+      "misses": 3.6605393580011323,
+      "recoveries": 12.40349770700511,
+      "reentries": 117.01143526720479,
+      "target_calls": 420.7021518390545,
+      "formal_calls": 807.0546737213404,
+      "full_calls": 4164.756825560395,
+      "full_wins": 2651.7429583490043
+    },
+    "181120/raw/permanent": {
+      "calls4": 524.9865276791227,
+      "calls5": 427.80551963453956,
+      "target_wins": 233.91808318871918,
+      "misses": 3.660539358001132,
+      "recoveries": 5.210015844780281,
+      "reentries": 0.0,
+      "target_calls": 952.7920473136622,
+      "formal_calls": 795.7671957671957,
+      "full_calls": 4690.559243080857,
+      "full_wins": 2674.5494764867794
+    },
+    "181120/failure/permanent": {
+      "calls4": 537.211170343181,
+      "calls5": 503.2055400589722,
+      "target_wins": 236.44916203298575,
+      "misses": 3.6605393580011323,
+      "recoveries": 7.741094689046852,
+      "reentries": 0.0,
+      "target_calls": 1040.4167104021533,
+      "formal_calls": 795.7671957671957,
+      "full_calls": 4778.183906169349,
+      "full_wins": 2677.080555331046
+    },
+    "181120/rescue/permanent": {
+      "calls4": 631.2854340165552,
+      "calls5": 451.5795556213621,
+      "target_wins": 234.4461447281704,
+      "misses": 3.6605393580011323,
+      "recoveries": 5.73807738423156,
+      "reentries": 0.0,
+      "target_calls": 1082.8649896379172,
+      "formal_calls": 795.7671957671957,
+      "full_calls": 4820.632185405113,
+      "full_wins": 2675.0775380262307
+    },
+    "181120/selected/permanent": {
+      "calls4": 631.2854340165552,
+      "calls5": 451.5795556213621,
+      "target_wins": 234.4461447281704,
+      "misses": 3.6605393580011323,
+      "recoveries": 5.73807738423156,
+      "reentries": 0.0,
+      "target_calls": 1082.8649896379172,
+      "formal_calls": 795.7671957671957,
+      "full_calls": 4820.632185405113,
+      "full_wins": 2675.0775380262307
+    },
+    "181120/raw/reentry": {
+      "calls4": 297.51693938832426,
+      "calls5": 310.0477991743672,
+      "target_wins": 239.40356126465562,
+      "misses": 3.660539358001131,
+      "recoveries": 10.695493920716713,
+      "reentries": 138.79233362804607,
+      "target_calls": 607.5647385626914,
+      "formal_calls": 810.5820105820105,
+      "full_calls": 4360.146749144702,
+      "full_wins": 2680.034954562716
+    },
+    "181120/failure/reentry": {
+      "calls4": 407.19579847631127,
+      "calls5": 453.29188273984715,
+      "target_wins": 238.11808005186452,
+      "misses": 3.660539358001132,
+      "recoveries": 9.410012707925645,
+      "reentries": 95.65948673310729,
+      "target_calls": 860.4876812161584,
+      "formal_calls": 814.1093474426808,
+      "full_calls": 4616.597028658839,
+      "full_wins": 2678.7494733499248
+    },
+    "181120/rescue/reentry": {
+      "calls4": 517.0235861387581,
+      "calls5": 407.3144398487494,
+      "target_wins": 235.68364527303137,
+      "misses": 3.6605393580011323,
+      "recoveries": 6.97557792909247,
+      "reentries": 56.278984000514136,
+      "target_calls": 924.3380259875075,
+      "formal_calls": 808.8183421516754,
+      "full_calls": 4675.1563681391835,
+      "full_wins": 2676.3150385710915
+    },
+    "181120/selected/reentry": {
+      "calls4": 297.51693938832426,
+      "calls5": 310.0477991743672,
+      "target_wins": 239.40356126465562,
+      "misses": 3.660539358001131,
+      "recoveries": 10.695493920716713,
+      "reentries": 138.79233362804607,
+      "target_calls": 607.5647385626914,
+      "formal_calls": 810.5820105820105,
+      "full_calls": 4360.146749144702,
+      "full_wins": 2680.034954562716
+    }
+  },
+  "pair": {
+    "181119/raw": {
+      "full_calls_saved": 240.57513976954488,
+      "wins_gained": 2.6580235705308723
+    },
+    "181120/raw": {
+      "full_calls_saved": 330.41249393615544,
+      "wins_gained": 5.485478075936442
+    },
+    "equal_mean/raw": {
+      "full_calls_saved": 285.49381685285016,
+      "wins_gained": 4.071750823233657
+    },
+    "181119/failure": {
+      "full_calls_saved": 101.94063274333075,
+      "wins_gained": 1.0302581615156043
+    },
+    "181120/failure": {
+      "full_calls_saved": 161.58687751051002,
+      "wins_gained": 1.6689180188787702
+    },
+    "equal_mean/failure": {
+      "full_calls_saved": 131.7637551269204,
+      "wins_gained": 1.3495880901971873
+    },
+    "181119/rescue": {
+      "full_calls_saved": 98.86506505825037,
+      "wins_gained": 1.1332057361966577
+    },
+    "181120/rescue": {
+      "full_calls_saved": 145.47581726592944,
+      "wins_gained": 1.2375005448609784
+    },
+    "equal_mean/rescue": {
+      "full_calls_saved": 122.1704411620899,
+      "wins_gained": 1.185353140528818
+    },
+    "181119/selected": {
+      "full_calls_saved": 240.57513976954488,
+      "wins_gained": 2.6580235705308723
+    },
+    "181120/selected": {
+      "full_calls_saved": 460.485436260411,
+      "wins_gained": 4.957416536485226
+    },
+    "equal_mean/selected": {
+      "full_calls_saved": 350.53028801497794,
+      "wins_gained": 3.8077200535080493
+    }
+  },
+  "fixed_verified": 16
+}

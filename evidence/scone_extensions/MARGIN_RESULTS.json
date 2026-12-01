@@ -1,0 +1,629 @@
+{
+  "margins": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "scope": "risk entry only; original two fits",
+  "retrospective": true,
+  "margin_selection": false,
+  "primary_margin_unchanged": 0.25,
+  "endpoint": "unchanged native strict all-five",
+  "calibration_blocks": 734,
+  "target_blocks": 734,
+  "alpha": 0.005,
+  "rank": 3,
+  "per_margin": {
+    "0.1": {
+      "per_fit": {
+        "181119": {
+          "permanent": {
+            "fixed": {
+              "cutoff_node_rank": 649,
+              "target_calls": 1027,
+              "target_wins": 246,
+              "target_misses": 2,
+              "target_gains": 11,
+              "calibration_calls": 1459,
+              "full_calls": 3954,
+              "full_wins": 2645
+            },
+            "exact": {
+              "target_success": 225.82762703300492,
+              "target_followup_calls": 1056.9980210363133,
+              "target_misses": 2.995918367346409,
+              "target_gains": 8.823545400351463,
+              "reentries": 0.0,
+              "calibration_calls": 1462.0,
+              "full_calls": 3986.9980210363133,
+              "full_wins": 2641.827627033005
+            }
+          },
+          "reentry": {
+            "fixed": {
+              "cutoff_node_rank": 994,
+              "target_calls": 968,
+              "target_wins": 249,
+              "target_misses": 1,
+              "target_gains": 13,
+              "calibration_calls": 1489,
+              "full_calls": 3925,
+              "full_wins": 2648
+            },
+            "exact": {
+              "target_success": 231.48219861999632,
+              "target_followup_calls": 847.0632735532135,
+              "target_misses": 2.995918367346409,
+              "target_gains": 14.478116987342686,
+              "reentries": 121.15961487890335,
+              "calibration_calls": 1497.5,
+              "full_calls": 3812.5632735532135,
+              "full_wins": 2647.4821986199963
+            }
+          },
+          "difference": {
+            "fixed": {
+              "full_calls_saved": 29,
+              "wins_gained": 3,
+              "deployment_calls_saved": 59,
+              "additional_calibration_calls": 30
+            },
+            "exact": {
+              "full_calls_saved": 174.43474748309973,
+              "wins_gained": 5.654571586991409,
+              "deployment_calls_saved": 209.93474748309973,
+              "additional_calibration_calls": 35.5
+            }
+          }
+        },
+        "181120": {
+          "permanent": {
+            "fixed": {
+              "cutoff_node_rank": 529,
+              "target_calls": 1128,
+              "target_wins": 223,
+              "target_misses": 3,
+              "target_gains": 8,
+              "calibration_calls": 1455,
+              "full_calls": 4051,
+              "full_wins": 2668
+            },
+            "exact": {
+              "target_success": 225.8760591178343,
+              "target_followup_calls": 1169.1687412918843,
+              "target_misses": 2.995918367346409,
+              "target_gains": 4.871977485180788,
+              "reentries": 0.0,
+              "calibration_calls": 1459.0,
+              "full_calls": 4096.1687412918845,
+              "full_wins": 2664.8760591178343
+            }
+          },
+          "reentry": {
+            "fixed": {
+              "cutoff_node_rank": 1978,
+              "target_calls": 508,
+              "target_wins": 234,
+              "target_misses": 4,
+              "target_gains": 20,
+              "calibration_calls": 1498,
+              "full_calls": 3474,
+              "full_wins": 2679
+            },
+            "exact": {
+              "target_success": 236.9691606595467,
+              "target_followup_calls": 660.8070230356341,
+              "target_misses": 2.995918367346409,
+              "target_gains": 15.965079026893237,
+              "reentries": 140.03002828541256,
+              "calibration_calls": 1500.5,
+              "full_calls": 3629.3070230356343,
+              "full_wins": 2675.9691606595466
+            }
+          },
+          "difference": {
+            "fixed": {
+              "full_calls_saved": 577,
+              "wins_gained": 11,
+              "deployment_calls_saved": 620,
+              "additional_calibration_calls": 43
+            },
+            "exact": {
+              "full_calls_saved": 466.86171825625024,
+              "wins_gained": 11.0931015417124,
+              "deployment_calls_saved": 508.36171825625024,
+              "additional_calibration_calls": 41.5
+            }
+          }
+        }
+      },
+      "equal_fit_mean": {
+        "fixed": {
+          "full_calls_saved": 303.0,
+          "wins_gained": 7.0,
+          "deployment_calls_saved": 339.5,
+          "additional_calibration_calls": 36.5,
+          "permanent_calls": 4002.5,
+          "permanent_wins": 234.5,
+          "permanent_misses": 2.5,
+          "reentry_calls": 3699.5,
+          "reentry_wins": 241.5,
+          "reentry_misses": 2.5
+        },
+        "exact": {
+          "full_calls_saved": 320.648232869675,
+          "wins_gained": 8.373836564351905,
+          "deployment_calls_saved": 359.148232869675,
+          "additional_calibration_calls": 38.5,
+          "permanent_calls": 4041.5833811640987,
+          "permanent_wins": 225.8518430754196,
+          "permanent_misses": 2.995918367346409,
+          "reentry_calls": 3720.935148294424,
+          "reentry_wins": 234.2256796397715,
+          "reentry_misses": 2.995918367346409
+        }
+      }
+    },
+    "0.25": {
+      "per_fit": {
+        "181119": {
+          "permanent": {
+            "fixed": {
+              "cutoff_node_rank": 827,
+              "target_calls": 924,
+              "target_wins": 246,
+              "target_misses": 1,
+              "target_gains": 8,
+              "calibration_calls": 1460,
+              "full_calls": 3852,
+              "full_wins": 2650
+            },
+            "exact": {
+              "target_success": 228.8718582630925,
+              "target_followup_calls": 787.6015642665908,
+              "target_misses": 2.9959183414335677,
+              "target_gains": 8.367776604526115,
+              "reentries": 0.0,
+              "calibration_calls": 1462.5,
+              "full_calls": 3718.1015642665907,
+              "full_wins": 2648.3718582630927
+            }
+          },
+          "reentry": {
+            "fixed": {
+              "cutoff_node_rank": 2056,
+              "target_calls": 448,
+              "target_wins": 251,
+              "target_misses": 1,
+              "target_gains": 13,
+              "calibration_calls": 1480,
+              "full_calls": 3396,
+              "full_wins": 2655
+            },
+            "exact": {
+              "target_success": 232.51799013012348,
+              "target_followup_calls": 464.57005211860894,
+              "target_misses": 2.9959183414335677,
+              "target_gains": 12.013908471557215,
+              "reentries": 128.26849387212516,
+              "calibration_calls": 1482.0000000000002,
+              "full_calls": 3414.570052118609,
+              "full_wins": 2652.0179901301235
+            }
+          },
+          "difference": {
+            "fixed": {
+              "full_calls_saved": 456,
+              "wins_gained": 5,
+              "deployment_calls_saved": 476,
+              "additional_calibration_calls": 20
+            },
+            "exact": {
+              "full_calls_saved": 303.53151214798163,
+              "wins_gained": 3.646131867030988,
+              "deployment_calls_saved": 323.03151214798186,
+              "additional_calibration_calls": 19.500000000000227
+            }
+          }
+        },
+        "181120": {
+          "permanent": {
+            "fixed": {
+              "cutoff_node_rank": 585,
+              "target_calls": 1081,
+              "target_wins": 232,
+              "target_misses": 2,
+              "target_gains": 5,
+              "calibration_calls": 1454,
+              "full_calls": 4003,
+              "full_wins": 2676
+            },
+            "exact": {
+              "target_success": 229.08198538662347,
+              "target_followup_calls": 1068.2985270779884,
+              "target_misses": 2.9959183414335677,
+              "target_gains": 3.0779037280571084,
+              "reentries": 0.0,
+              "calibration_calls": 1459.0,
+              "full_calls": 3995.298527077988,
+              "full_wins": 2673.0819853866233
+            }
+          },
+          "reentry": {
+            "fixed": {
+              "cutoff_node_rank": 1985,
+              "target_calls": 473,
+              "target_wins": 236,
+              "target_misses": 4,
+              "target_gains": 11,
+              "calibration_calls": 1476,
+              "full_calls": 3417,
+              "full_wins": 2680
+            },
+            "exact": {
+              "target_success": 236.59686435262813,
+              "target_followup_calls": 571.4849582729266,
+              "target_misses": 2.9959183414335677,
+              "target_gains": 10.592782694061746,
+              "reentries": 141.49826214503813,
+              "calibration_calls": 1484.5,
+              "full_calls": 3523.9849582729266,
+              "full_wins": 2680.596864352628
+            }
+          },
+          "difference": {
+            "fixed": {
+              "full_calls_saved": 586,
+              "wins_gained": 4,
+              "deployment_calls_saved": 608,
+              "additional_calibration_calls": 22
+            },
+            "exact": {
+              "full_calls_saved": 471.31356880506155,
+              "wins_gained": 7.514878966004659,
+              "deployment_calls_saved": 496.8135688050618,
+              "additional_calibration_calls": 25.5
+            }
+          }
+        }
+      },
+      "equal_fit_mean": {
+        "fixed": {
+          "full_calls_saved": 521.0,
+          "wins_gained": 4.5,
+          "deployment_calls_saved": 542.0,
+          "additional_calibration_calls": 21.0,
+          "permanent_calls": 3927.5,
+          "permanent_wins": 239.0,
+          "permanent_misses": 1.5,
+          "reentry_calls": 3406.5,
+          "reentry_wins": 243.5,
+          "reentry_misses": 2.5
+        },
+        "exact": {
+          "full_calls_saved": 387.4225404765216,
+          "wins_gained": 5.580505416517823,
+          "deployment_calls_saved": 409.9225404765218,
+          "additional_calibration_calls": 22.500000000000114,
+          "permanent_calls": 3856.7000456722894,
+          "permanent_wins": 228.97692182485798,
+          "permanent_misses": 2.9959183414335677,
+          "reentry_calls": 3469.277505195768,
+          "reentry_wins": 234.55742724137582,
+          "reentry_misses": 2.9959183414335677
+        }
+      }
+    },
+    "0.5": {
+      "per_fit": {
+        "181119": {
+          "permanent": {
+            "fixed": {
+              "cutoff_node_rank": 1007,
+              "target_calls": 832,
+              "target_wins": 239,
+              "target_misses": 2,
+              "target_gains": 1,
+              "calibration_calls": 1460,
+              "full_calls": 3760,
+              "full_wins": 2640
+            },
+            "exact": {
+              "target_success": 221.01750027449916,
+              "target_followup_calls": 792.566082682013,
+              "target_misses": 2.995860506483815,
+              "target_gains": 1.5133607809829923,
+              "reentries": 0.0,
+              "calibration_calls": 1462.5,
+              "full_calls": 3723.066082682013,
+              "full_wins": 2639.517500274499
+            }
+          },
+          "reentry": {
+            "fixed": {
+              "cutoff_node_rank": 2023,
+              "target_calls": 441,
+              "target_wins": 241,
+              "target_misses": 1,
+              "target_gains": 2,
+              "calibration_calls": 1465,
+              "full_calls": 3374,
+              "full_wins": 2642
+            },
+            "exact": {
+              "target_success": 222.1351336878875,
+              "target_followup_calls": 449.01254209564047,
+              "target_misses": 2.995860506483815,
+              "target_gains": 2.6309941943713615,
+              "reentries": 127.64247325313524,
+              "calibration_calls": 1471.5,
+              "full_calls": 3388.5125420956406,
+              "full_wins": 2640.6351336878874
+            }
+          },
+          "difference": {
+            "fixed": {
+              "full_calls_saved": 386,
+              "wins_gained": 2,
+              "deployment_calls_saved": 391,
+              "additional_calibration_calls": 5
+            },
+            "exact": {
+              "full_calls_saved": 334.5535405863725,
+              "wins_gained": 1.1176334133883472,
+              "deployment_calls_saved": 343.5535405863725,
+              "additional_calibration_calls": 9.0
+            }
+          }
+        },
+        "181120": {
+          "permanent": {
+            "fixed": {
+              "cutoff_node_rank": 556,
+              "target_calls": 1093,
+              "target_wins": 223,
+              "target_misses": 1,
+              "target_gains": 0,
+              "calibration_calls": 1454,
+              "full_calls": 4015,
+              "full_wins": 2661
+            },
+            "exact": {
+              "target_success": 221.6333904546959,
+              "target_followup_calls": 900.8746270945306,
+              "target_misses": 2.993706605210999,
+              "target_gains": 1.127097059906982,
+              "reentries": 0.0,
+              "calibration_calls": 1459.0,
+              "full_calls": 3827.8746270945308,
+              "full_wins": 2660.133390454696
+            }
+          },
+          "reentry": {
+            "fixed": {
+              "cutoff_node_rank": 2375,
+              "target_calls": 264,
+              "target_wins": 224,
+              "target_misses": 3,
+              "target_gains": 3,
+              "calibration_calls": 1464,
+              "full_calls": 3196,
+              "full_wins": 2662
+            },
+            "exact": {
+              "target_success": 224.98674748761576,
+              "target_followup_calls": 389.84893043782205,
+              "target_misses": 2.993706605210999,
+              "target_gains": 4.480454092826791,
+              "reentries": 119.71345651708533,
+              "calibration_calls": 1471.0,
+              "full_calls": 3328.848930437822,
+              "full_wins": 2663.486747487616
+            }
+          },
+          "difference": {
+            "fixed": {
+              "full_calls_saved": 819,
+              "wins_gained": 1,
+              "deployment_calls_saved": 829,
+              "additional_calibration_calls": 10
+            },
+            "exact": {
+              "full_calls_saved": 499.02569665670853,
+              "wins_gained": 3.3533570329198596,
+              "deployment_calls_saved": 511.0256966567086,
+              "additional_calibration_calls": 12.0
+            }
+          }
+        }
+      },
+      "equal_fit_mean": {
+        "fixed": {
+          "full_calls_saved": 602.5,
+          "wins_gained": 1.5,
+          "deployment_calls_saved": 610.0,
+          "additional_calibration_calls": 7.5,
+          "permanent_calls": 3887.5,
+          "permanent_wins": 231.0,
+          "permanent_misses": 1.5,
+          "reentry_calls": 3285.0,
+          "reentry_wins": 232.5,
+          "reentry_misses": 2.0
+        },
+        "exact": {
+          "full_calls_saved": 416.7896186215405,
+          "wins_gained": 2.2354952231541034,
+          "deployment_calls_saved": 427.2896186215405,
+          "additional_calibration_calls": 10.5,
+          "permanent_calls": 3775.4703548882717,
+          "permanent_wins": 221.32544536459753,
+          "permanent_misses": 2.994783555847407,
+          "reentry_calls": 3358.6807362667314,
+          "reentry_wins": 223.56094058775165,
+          "reentry_misses": 2.994783555847407
+        }
+      }
+    },
+    "1.0": {
+      "per_fit": {
+        "181119": {
+          "permanent": {
+            "fixed": {
+              "cutoff_node_rank": 2840,
+              "target_calls": 22,
+              "target_wins": 222,
+              "target_misses": 3,
+              "target_gains": 1,
+              "calibration_calls": 1460,
+              "full_calls": 2950,
+              "full_wins": 2616
+            },
+            "exact": {
+              "target_success": 208.64142493775387,
+              "target_followup_calls": 122.93657549373162,
+              "target_misses": 2.7021972067633895,
+              "target_gains": 0.3436221445172638,
+              "reentries": 0.0,
+              "calibration_calls": 1462.5,
+              "full_calls": 3053.4365754937317,
+              "full_wins": 2615.641424937754
+            }
+          },
+          "reentry": {
+            "fixed": {
+              "cutoff_node_rank": 2840,
+              "target_calls": 37,
+              "target_wins": 222,
+              "target_misses": 3,
+              "target_gains": 1,
+              "calibration_calls": 1461,
+              "full_calls": 2966,
+              "full_wins": 2616
+            },
+            "exact": {
+              "target_success": 208.73530288048016,
+              "target_followup_calls": 91.79414834549594,
+              "target_misses": 2.7021972067633895,
+              "target_gains": 0.4375000872435911,
+              "reentries": 34.197261357246695,
+              "calibration_calls": 1464.5,
+              "full_calls": 3024.294148345496,
+              "full_wins": 2615.73530288048
+            }
+          },
+          "difference": {
+            "fixed": {
+              "full_calls_saved": -16,
+              "wins_gained": 0,
+              "deployment_calls_saved": -15,
+              "additional_calibration_calls": 1
+            },
+            "exact": {
+              "full_calls_saved": 29.142427148235583,
+              "wins_gained": 0.09387794272629435,
+              "deployment_calls_saved": 31.142427148235683,
+              "additional_calibration_calls": 2.0
+            }
+          }
+        },
+        "181120": {
+          "permanent": {
+            "fixed": {
+              "cutoff_node_rank": 100000000,
+              "target_calls": 0,
+              "target_wins": 218,
+              "target_misses": 0,
+              "target_gains": 1,
+              "calibration_calls": 1454,
+              "full_calls": 2922,
+              "full_wins": 2646
+            },
+            "exact": {
+              "target_success": 214.5,
+              "target_followup_calls": 0.0,
+              "target_misses": 1.0,
+              "target_gains": 0.5,
+              "reentries": 0.0,
+              "calibration_calls": 1459.0,
+              "full_calls": 2927.0,
+              "full_wins": 2644.5
+            }
+          },
+          "reentry": {
+            "fixed": {
+              "cutoff_node_rank": 100000000,
+              "target_calls": 0,
+              "target_wins": 218,
+              "target_misses": 0,
+              "target_gains": 1,
+              "calibration_calls": 1458,
+              "full_calls": 2926,
+              "full_wins": 2646
+            },
+            "exact": {
+              "target_success": 214.5,
+              "target_followup_calls": 0.0,
+              "target_misses": 1.0,
+              "target_gains": 0.5,
+              "reentries": 0.0,
+              "calibration_calls": 1461.0,
+              "full_calls": 2929.0,
+              "full_wins": 2644.5
+            }
+          },
+          "difference": {
+            "fixed": {
+              "full_calls_saved": -4,
+              "wins_gained": 0,
+              "deployment_calls_saved": 0,
+              "additional_calibration_calls": 4
+            },
+            "exact": {
+              "full_calls_saved": -2.0,
+              "wins_gained": 0.0,
+              "deployment_calls_saved": 0.0,
+              "additional_calibration_calls": 2.0
+            }
+          }
+        }
+      },
+      "equal_fit_mean": {
+        "fixed": {
+          "full_calls_saved": -10.0,
+          "wins_gained": 0.0,
+          "deployment_calls_saved": -7.5,
+          "additional_calibration_calls": 2.5,
+          "permanent_calls": 2936.0,
+          "permanent_wins": 220.0,
+          "permanent_misses": 1.5,
+          "reentry_calls": 2946.0,
+          "reentry_wins": 220.0,
+          "reentry_misses": 1.5
+        },
+        "exact": {
+          "full_calls_saved": 13.571213574117792,
+          "wins_gained": 0.046938971363147175,
+          "deployment_calls_saved": 15.571213574117841,
+          "additional_calibration_calls": 2.0,
+          "permanent_calls": 2990.218287746866,
+          "permanent_wins": 211.57071246887693,
+          "permanent_misses": 1.8510986033816947,
+          "reentry_calls": 2976.647074172748,
+          "reentry_wins": 211.61765144024008,
+          "reentry_misses": 1.8510986033816947
+        }
+      }
+    }
+  },
+  "original_margin_checks": {
+    "181119": {
+      "all_tasks_equal": 5877,
+      "all_four_arm_rows_equal": 1468
+    },
+    "181120": {
+      "all_tasks_equal": 5877,
+      "all_four_arm_rows_equal": 1468
+    }
+  }
+}

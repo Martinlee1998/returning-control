@@ -1,0 +1,605 @@
+{
+  "official134": {
+    "outcomes": {
+      "base": {
+        "event_wins": 10,
+        "lower": {
+          "fraction": "1192/77",
+          "decimal": 15.480519480519481
+        },
+        "upper": {
+          "fraction": "1192/77",
+          "decimal": 15.480519480519481
+        },
+        "unknown_mass": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "positive_weight_cells": 532,
+        "missing_cells": 0,
+        "fully_observed_invariant_tasks": 121,
+        "tasks_with_observed_variation": 13,
+        "event_only_observed_weight": {
+          "fraction": "95/77",
+          "decimal": 1.2337662337662338
+        },
+        "control_only_observed_weight": {
+          "fraction": "47/7",
+          "decimal": 6.714285714285714
+        },
+        "difference_event_minus_expectation_bounds": [
+          {
+            "fraction": "-422/77",
+            "decimal": -5.48051948051948
+          },
+          {
+            "fraction": "-422/77",
+            "decimal": -5.48051948051948
+          }
+        ]
+      },
+      "program": {
+        "event_wins": 128,
+        "lower": {
+          "fraction": "128",
+          "decimal": 128.0
+        },
+        "upper": {
+          "fraction": "128",
+          "decimal": 128.0
+        },
+        "unknown_mass": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "positive_weight_cells": 532,
+        "missing_cells": 0,
+        "fully_observed_invariant_tasks": 134,
+        "tasks_with_observed_variation": 0,
+        "event_only_observed_weight": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "control_only_observed_weight": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "difference_event_minus_expectation_bounds": [
+          {
+            "fraction": "0",
+            "decimal": 0.0
+          },
+          {
+            "fraction": "0",
+            "decimal": 0.0
+          }
+        ]
+      }
+    },
+    "missing": {
+      "base": [],
+      "program": []
+    },
+    "expert_calls_per_assignment": 484
+  },
+  "newroom96": {
+    "outcomes": {
+      "base": {
+        "event_wins": 14,
+        "lower": {
+          "fraction": "86525/5324",
+          "decimal": 16.251878287002253
+        },
+        "upper": {
+          "fraction": "27806/1331",
+          "decimal": 20.89105935386927
+        },
+        "unknown_mass": {
+          "fraction": "24699/5324",
+          "decimal": 4.6391810668670175
+        },
+        "positive_weight_cells": 366,
+        "missing_cells": 109,
+        "fully_observed_invariant_tasks": 42,
+        "tasks_with_observed_variation": 9,
+        "event_only_observed_weight": {
+          "fraction": "45/242",
+          "decimal": 0.1859504132231405
+        },
+        "control_only_observed_weight": {
+          "fraction": "16803/5324",
+          "decimal": 3.1560856498873027
+        },
+        "difference_event_minus_expectation_bounds": [
+          {
+            "fraction": "-9172/1331",
+            "decimal": -6.891059353869271
+          },
+          {
+            "fraction": "-11989/5324",
+            "decimal": -2.251878287002254
+          }
+        ]
+      },
+      "program": {
+        "event_wins": 86,
+        "lower": {
+          "fraction": "86",
+          "decimal": 86.0
+        },
+        "upper": {
+          "fraction": "86",
+          "decimal": 86.0
+        },
+        "unknown_mass": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "positive_weight_cells": 366,
+        "missing_cells": 0,
+        "fully_observed_invariant_tasks": 96,
+        "tasks_with_observed_variation": 0,
+        "event_only_observed_weight": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "control_only_observed_weight": {
+          "fraction": "0",
+          "decimal": 0.0
+        },
+        "difference_event_minus_expectation_bounds": [
+          {
+            "fraction": "0",
+            "decimal": 0.0
+          },
+          {
+            "fraction": "0",
+            "decimal": 0.0
+          }
+        ]
+      }
+    },
+    "missing": {
+      "base": [
+        [
+          "e2f3fc1f3c51729b",
+          3
+        ],
+        [
+          "e2f3fc1f3c51729b",
+          2
+        ],
+        [
+          "e2f3fc1f3c51729b",
+          1
+        ],
+        [
+          "c2f6b81b0a2fe164",
+          3
+        ],
+        [
+          "cf1cc7f315ebff9c",
+          3
+        ],
+        [
+          "cf1cc7f315ebff9c",
+          2
+        ],
+        [
+          "cf1cc7f315ebff9c",
+          1
+        ],
+        [
+          "24c0c7b2468c68b8",
+          3
+        ],
+        [
+          "24c0c7b2468c68b8",
+          2
+        ],
+        [
+          "24c0c7b2468c68b8",
+          1
+        ],
+        [
+          "9b9bd6198a165295",
+          1
+        ],
+        [
+          "0395900de6968827",
+          2
+        ],
+        [
+          "0395900de6968827",
+          1
+        ],
+        [
+          "beec61582ba93f7f",
+          3
+        ],
+        [
+          "beec61582ba93f7f",
+          2
+        ],
+        [
+          "beec61582ba93f7f",
+          1
+        ],
+        [
+          "259181da0ea970c2",
+          3
+        ],
+        [
+          "259181da0ea970c2",
+          2
+        ],
+        [
+          "259181da0ea970c2",
+          1
+        ],
+        [
+          "1f9b942ea653832e",
+          3
+        ],
+        [
+          "1f9b942ea653832e",
+          2
+        ],
+        [
+          "1f9b942ea653832e",
+          1
+        ],
+        [
+          "4b8bb3ad0152e279",
+          2
+        ],
+        [
+          "7c7e154b006eccb1",
+          3
+        ],
+        [
+          "7c7e154b006eccb1",
+          2
+        ],
+        [
+          "7c7e154b006eccb1",
+          1
+        ],
+        [
+          "e7319c2936e6d051",
+          2
+        ],
+        [
+          "e7319c2936e6d051",
+          1
+        ],
+        [
+          "db6c8a8eba646565",
+          1
+        ],
+        [
+          "1311d9a3853e0d20",
+          3
+        ],
+        [
+          "1311d9a3853e0d20",
+          2
+        ],
+        [
+          "1311d9a3853e0d20",
+          1
+        ],
+        [
+          "9cc23bfb6304abfd",
+          1
+        ],
+        [
+          "11dadf675759fc50",
+          3
+        ],
+        [
+          "11dadf675759fc50",
+          2
+        ],
+        [
+          "11dadf675759fc50",
+          1
+        ],
+        [
+          "584b1de8446b86e3",
+          3
+        ],
+        [
+          "584b1de8446b86e3",
+          2
+        ],
+        [
+          "218a469001d92bce",
+          3
+        ],
+        [
+          "218a469001d92bce",
+          2
+        ],
+        [
+          "a639429b9ff591b1",
+          1
+        ],
+        [
+          "7bf234a104b0524b",
+          3
+        ],
+        [
+          "7bf234a104b0524b",
+          2
+        ],
+        [
+          "7bf234a104b0524b",
+          1
+        ],
+        [
+          "50a86114b3453d4a",
+          3
+        ],
+        [
+          "50a86114b3453d4a",
+          2
+        ],
+        [
+          "50a86114b3453d4a",
+          1
+        ],
+        [
+          "ff8cc48398d78acf",
+          2
+        ],
+        [
+          "ff8cc48398d78acf",
+          1
+        ],
+        [
+          "a66693684b722d99",
+          3
+        ],
+        [
+          "a66693684b722d99",
+          2
+        ],
+        [
+          "e0ba5a3ee0614f3d",
+          2
+        ],
+        [
+          "e0ba5a3ee0614f3d",
+          1
+        ],
+        [
+          "d0af21b26067cbf0",
+          2
+        ],
+        [
+          "d0af21b26067cbf0",
+          1
+        ],
+        [
+          "b4da5547aa75ab47",
+          3
+        ],
+        [
+          "b4da5547aa75ab47",
+          2
+        ],
+        [
+          "b4da5547aa75ab47",
+          1
+        ],
+        [
+          "7c148302f937a8f5",
+          3
+        ],
+        [
+          "7c148302f937a8f5",
+          2
+        ],
+        [
+          "7c148302f937a8f5",
+          1
+        ],
+        [
+          "8562c31f78b34c9d",
+          3
+        ],
+        [
+          "8562c31f78b34c9d",
+          2
+        ],
+        [
+          "fac1bed9f48f33d0",
+          3
+        ],
+        [
+          "fac1bed9f48f33d0",
+          2
+        ],
+        [
+          "fac1bed9f48f33d0",
+          1
+        ],
+        [
+          "5f1e53714bb2ce78",
+          3
+        ],
+        [
+          "5f1e53714bb2ce78",
+          2
+        ],
+        [
+          "5f1e53714bb2ce78",
+          1
+        ],
+        [
+          "283799f2832bd6e7",
+          3
+        ],
+        [
+          "283799f2832bd6e7",
+          2
+        ],
+        [
+          "741408a48f6ac90c",
+          3
+        ],
+        [
+          "741408a48f6ac90c",
+          2
+        ],
+        [
+          "741408a48f6ac90c",
+          1
+        ],
+        [
+          "21d880d49558e05a",
+          3
+        ],
+        [
+          "21d880d49558e05a",
+          2
+        ],
+        [
+          "21d880d49558e05a",
+          1
+        ],
+        [
+          "84384915144c9552",
+          3
+        ],
+        [
+          "84384915144c9552",
+          2
+        ],
+        [
+          "d904f1e54058a8c2",
+          3
+        ],
+        [
+          "d904f1e54058a8c2",
+          2
+        ],
+        [
+          "d904f1e54058a8c2",
+          1
+        ],
+        [
+          "d74f61a5746d252b",
+          3
+        ],
+        [
+          "d74f61a5746d252b",
+          1
+        ],
+        [
+          "ab13844d03445afd",
+          1
+        ],
+        [
+          "c7d1a4b72be48d9a",
+          3
+        ],
+        [
+          "c7d1a4b72be48d9a",
+          2
+        ],
+        [
+          "6e868e8de110e476",
+          3
+        ],
+        [
+          "6e868e8de110e476",
+          2
+        ],
+        [
+          "1d45c34aa0bc63ec",
+          3
+        ],
+        [
+          "1d45c34aa0bc63ec",
+          2
+        ],
+        [
+          "1d45c34aa0bc63ec",
+          1
+        ],
+        [
+          "9c80f9fd265f7551",
+          3
+        ],
+        [
+          "9c80f9fd265f7551",
+          1
+        ],
+        [
+          "4d0a07813251e2bb",
+          2
+        ],
+        [
+          "16d2bc63ec4f248a",
+          3
+        ],
+        [
+          "831b7101dc5fcc1d",
+          3
+        ],
+        [
+          "91b9982bb7d3b575",
+          2
+        ],
+        [
+          "91b9982bb7d3b575",
+          1
+        ],
+        [
+          "36a00f3354d7a8c6",
+          3
+        ],
+        [
+          "36a00f3354d7a8c6",
+          1
+        ],
+        [
+          "f30c1c952095d827",
+          2
+        ],
+        [
+          "f30c1c952095d827",
+          1
+        ],
+        [
+          "c465e0cd16a27d32",
+          3
+        ],
+        [
+          "c465e0cd16a27d32",
+          2
+        ],
+        [
+          "c465e0cd16a27d32",
+          1
+        ],
+        [
+          "e1581f8ad5309ba6",
+          1
+        ],
+        [
+          "e1afa12d26b9ed3c",
+          2
+        ],
+        [
+          "e1afa12d26b9ed3c",
+          1
+        ]
+      ],
+      "program": []
+    },
+    "expert_calls_per_assignment": 344
+  }
+}

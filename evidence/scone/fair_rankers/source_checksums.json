@@ -1,0 +1,170 @@
+{
+  "source_replication/181119/alchemy/native/lattice.jsonl": {
+    "bytes": 5645144,
+    "sha256": "5ed3a41e0cd1379a31b0d98fe313297ff20686b54d4861d68adf1ce707f328df"
+  },
+  "source_replication/181119/alchemy/native/decisions.jsonl": {
+    "bytes": 694668,
+    "sha256": "0a745d6b0eab6f1e06bfc293bf2441656acde3551c7797eea85f408a0d577ebc"
+  },
+  "reentry_replication/181119/alchemy/native.jsonl": {
+    "bytes": 1048233,
+    "sha256": "89a37cb617ad3bee0907812662099e466447582cfbe4078c08d0b9c9638329d9"
+  },
+  "reentry_replication/181119/alchemy/episodes.jsonl": {
+    "bytes": 440065,
+    "sha256": "fafbbbdd294252ac55ccbaa7315067b21768198286a86c0b751c560845ffcdd9"
+  },
+  "joint_entry_return/181119/alchemy/native.jsonl": {
+    "bytes": 1038895,
+    "sha256": "061b40847dd97e92b15f63ce2c8bf81c0a48977fbe09197de866a9876d27a70e"
+  },
+  "joint_entry_return/181119/alchemy/episodes.jsonl": {
+    "bytes": 525661,
+    "sha256": "319461cabebc6d96634baff58af359f8bb3c966af683ba9fb000b29d2ee3d312"
+  },
+  "joint_entry_return/181119/alchemy/random_decisions.jsonl": {
+    "bytes": 182519,
+    "sha256": "e9da88e96636b58e06d98c9486c962158a0fb06c4bbc52b26f377231afa3379d"
+  },
+  "source_replication/181119/scene/native/lattice.jsonl": {
+    "bytes": 10140521,
+    "sha256": "ab2ef1da76551f03d487be2cefc52257922987f5290218cebc59d480ca81c19f"
+  },
+  "source_replication/181119/scene/native/decisions.jsonl": {
+    "bytes": 1017132,
+    "sha256": "1cac3a43ba450c6fe679c71a907e7aafcfb6638524f25034dea3efc78c027b8b"
+  },
+  "reentry_replication/181119/scene/native.jsonl": {
+    "bytes": 1856609,
+    "sha256": "f6e726fd79e51507c39d20d857f64c646f2bb5aa46109f15805995cdba1ba305"
+  },
+  "reentry_replication/181119/scene/episodes.jsonl": {
+    "bytes": 652901,
+    "sha256": "bd6f3f2b0068988fee227aecc4ab732e2420c179042966316a58634006ba2a9c"
+  },
+  "joint_entry_return/181119/scene/native.jsonl": {
+    "bytes": 1831922,
+    "sha256": "03f552f24d7e2a230d02b73e807501e4e6c6909a945c3846b167266511b83801"
+  },
+  "joint_entry_return/181119/scene/episodes.jsonl": {
+    "bytes": 777953,
+    "sha256": "5a2799185be49c698fc0c4783dbe95e7fddabe99a071e9ff885d324f5b75eb48"
+  },
+  "joint_entry_return/181119/scene/random_decisions.jsonl": {
+    "bytes": 267474,
+    "sha256": "dc4f34c9c545a074da8175836fb1f9e570cbed615c2781d69372d0f1be4ea7ed"
+  },
+  "source_replication/181119/tangram/native/lattice.jsonl": {
+    "bytes": 6679958,
+    "sha256": "58e859aeb8b6d427fcbf70e19493c44f9ef702a89bcd024c329367796eb44eb4"
+  },
+  "source_replication/181119/tangram/native/decisions.jsonl": {
+    "bytes": 978698,
+    "sha256": "adf3794e7a2d8d4625a0f5eb2535c07e8b792821e78d8118776fd47d8fbf3da9"
+  },
+  "reentry_replication/181119/tangram/native.jsonl": {
+    "bytes": 1284002,
+    "sha256": "1c5169eb55afd57e8bfaf361bbda3853f2209860749568b08f767c9cef111cf6"
+  },
+  "reentry_replication/181119/tangram/episodes.jsonl": {
+    "bytes": 620125,
+    "sha256": "06ce8b6071be2dd393afb131e668d848558ad779a2861a56f2f5f87e385ed897"
+  },
+  "joint_entry_return/181119/tangram/native.jsonl": {
+    "bytes": 1279277,
+    "sha256": "aef7e151667caebaf4bf270748f527b8f6378647617f001ebd101340b18ef22e"
+  },
+  "joint_entry_return/181119/tangram/episodes.jsonl": {
+    "bytes": 741394,
+    "sha256": "bb5e9075ff59af362866dfe018ffb1a31933f47bf3c59a729df9000f1dd57a76"
+  },
+  "joint_entry_return/181119/tangram/random_decisions.jsonl": {
+    "bytes": 256610,
+    "sha256": "a83183ad9e86d290559f62a42cc160c092d4fd57945eb3f4320350cf72cded19"
+  },
+  "source_replication/181120/alchemy/native/lattice.jsonl": {
+    "bytes": 5642120,
+    "sha256": "0a6b48bf982296bded6ed1936d135ed5557afd8c6c1a76839f4f856f06e23ee4"
+  },
+  "source_replication/181120/alchemy/native/decisions.jsonl": {
+    "bytes": 694946,
+    "sha256": "0d2fee2586fe89ce74e83c02d2de11ca8f947e3d7260ecc30c3a3e2be223bc22"
+  },
+  "reentry_replication/181120/alchemy/native.jsonl": {
+    "bytes": 1056021,
+    "sha256": "2e23ca74b143c83ffa2ff40f0d8142ac3f1ae3e1f1de02266a61e1f7a6e49281"
+  },
+  "reentry_replication/181120/alchemy/episodes.jsonl": {
+    "bytes": 440317,
+    "sha256": "c14370f701e68c55da64117d5f6cbd90f888644ae99d63fb1938614f1783f479"
+  },
+  "joint_entry_return/181120/alchemy/native.jsonl": {
+    "bytes": 1044562,
+    "sha256": "082c6bbe320bb33b99f66cf4c9a144a1b3f8a9cbd40a3a7d51e7060b48584a5c"
+  },
+  "joint_entry_return/181120/alchemy/episodes.jsonl": {
+    "bytes": 525758,
+    "sha256": "f12150836c928459b19979c27033d75b1d41e4ee5b9e62800e125ed2077daaa5"
+  },
+  "joint_entry_return/181120/alchemy/random_decisions.jsonl": {
+    "bytes": 182517,
+    "sha256": "4c1741dfcf7b9f544c23fb413581e223d6840f85ef9679fed91e26b612af69d4"
+  },
+  "source_replication/181120/scene/native/lattice.jsonl": {
+    "bytes": 10145195,
+    "sha256": "470be3f21cfb220bb304e5dcf674ccd2b522014c7681983611499c7175fc83fa"
+  },
+  "source_replication/181120/scene/native/decisions.jsonl": {
+    "bytes": 1018014,
+    "sha256": "9ae7489712dbb36d498d99b15bd75aa778729285c93417d82d2f2b788ca113b1"
+  },
+  "reentry_replication/181120/scene/native.jsonl": {
+    "bytes": 1901549,
+    "sha256": "7956da7dfe7b3d6acb1f406e54dc4fb003c1172e1e2a6d401e4e736c98d4bf0b"
+  },
+  "reentry_replication/181120/scene/episodes.jsonl": {
+    "bytes": 655146,
+    "sha256": "63b1f038448d75b60ee3137b3ef2e681c2e866ed9328e18f0c7c5baaa26eca18"
+  },
+  "joint_entry_return/181120/scene/native.jsonl": {
+    "bytes": 1826840,
+    "sha256": "390fb5bd8d909a132ec6eff7d71144bda7d88852a54357d29a0bba6644523159"
+  },
+  "joint_entry_return/181120/scene/episodes.jsonl": {
+    "bytes": 777195,
+    "sha256": "a27816e89cce25aaf60eac35bb25b77001b18d6c8a47d9da9641645ef0372afa"
+  },
+  "joint_entry_return/181120/scene/random_decisions.jsonl": {
+    "bytes": 267373,
+    "sha256": "792c4df9a8ae54047da365acc6d43f9e49053951b2a3e39500a6e5fcd4f4923b"
+  },
+  "source_replication/181120/tangram/native/lattice.jsonl": {
+    "bytes": 6677258,
+    "sha256": "168b7dac9e78ea6e515bb07a5d2f1edb1a742d92745183344bd62b415caa29ac"
+  },
+  "source_replication/181120/tangram/native/decisions.jsonl": {
+    "bytes": 978430,
+    "sha256": "81ba873f20438eef1a1d65b8b16bf64f6fa711ca355676c567fc50bc7423ad1f"
+  },
+  "reentry_replication/181120/tangram/native.jsonl": {
+    "bytes": 1276816,
+    "sha256": "ef0da70e5e9949fe11874af999b9e2f47acff3faf7cc86a12cd6230813e67c00"
+  },
+  "reentry_replication/181120/tangram/episodes.jsonl": {
+    "bytes": 619128,
+    "sha256": "ec33578783682162fb600a48bfe5f45cd72c43a1d4a4aec61a29f6ec019e5d48"
+  },
+  "joint_entry_return/181120/tangram/native.jsonl": {
+    "bytes": 1270193,
+    "sha256": "50eaee1ecee53d6455dbc2a00a68fd128cf567a92bb813b322233fb340748cfc"
+  },
+  "joint_entry_return/181120/tangram/episodes.jsonl": {
+    "bytes": 740425,
+    "sha256": "c9968534304644778e3f219e55cb0f66e916f01dbd3b055b3f4976e20078a37b"
+  },
+  "joint_entry_return/181120/tangram/random_decisions.jsonl": {
+    "bytes": 256567,
+    "sha256": "8b6b568823100ed688fb5c9cda9fd78c33fa1a1e0c084f048184ec0e4239aea5"
+  }
+}

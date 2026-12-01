@@ -1,0 +1,503 @@
+{
+ "locations": {
+  "cabinet": 181,
+  "countertop": 35,
+  "garbagecan": 25,
+  "handtowelholder": 12,
+  "sinkbasin": 21,
+  "toilet": 5,
+  "toiletpaperhanger": 5,
+  "towelholder": 5,
+  "armchair": 7,
+  "coffeetable": 3,
+  "shelf": 21,
+  "sofa": 4,
+  "tvstand": 2,
+  "diningtable": 10,
+  "drawer": 124,
+  "sidetable": 14,
+  "dresser": 4,
+  "bathtubbasin": 3,
+  "bed": 4,
+  "desk": 4,
+  "ottoman": 1,
+  "safe": 2,
+  "coffeemachine": 12,
+  "fridge": 12,
+  "microwave": 12,
+  "stoveburner": 42,
+  "toaster": 12
+ },
+ "object_presence": {
+  "cabinet": {
+   "soapbottle": 8,
+   "toiletpaper": 4,
+   "cloth": 2,
+   "peppershaker": 4,
+   "saltshaker": 10,
+   "dishsponge": 7,
+   "mug": 3,
+   "plate": 7,
+   "pot": 2,
+   "bowl": 10,
+   "candle": 1,
+   "spraybottle": 1,
+   "cup": 3,
+   "glassbottle": 2,
+   "winebottle": 1,
+   "kettle": 3,
+   "ladle": 1,
+   "pan": 1
+  },
+  "countertop": {
+   "candle": 3,
+   "cloth": 3,
+   "soapbottle": 9,
+   "spraybottle": 6,
+   "toiletpaper": 3,
+   "soapbar": 4,
+   "apple": 5,
+   "cup": 7,
+   "fork": 11,
+   "pen": 2,
+   "potato": 9,
+   "bread": 12,
+   "lettuce": 11,
+   "ladle": 4,
+   "saltshaker": 6,
+   "spatula": 9,
+   "egg": 5,
+   "mug": 7,
+   "peppershaker": 10,
+   "bowl": 4,
+   "butterknife": 6,
+   "knife": 10,
+   "plate": 7,
+   "spoon": 6,
+   "tomato": 7,
+   "dishsponge": 1,
+   "handtowel": 1,
+   "pan": 7,
+   "winebottle": 2,
+   "papertowelroll": 3,
+   "kettle": 3,
+   "vase": 1,
+   "creditcard": 1,
+   "glassbottle": 1,
+   "book": 1,
+   "statue": 1,
+   "pot": 3,
+   "cellphone": 1
+  },
+  "garbagecan": {
+   "soapbottle": 2,
+   "cd": 1,
+   "pencil": 1,
+   "apple": 3,
+   "spraybottle": 1,
+   "dishsponge": 1,
+   "tomato": 4,
+   "egg": 3,
+   "winebottle": 1,
+   "glassbottle": 1
+  },
+  "handtowelholder": {
+   "handtowel": 6
+  },
+  "sinkbasin": {
+   "soapbar": 1,
+   "butterknife": 4,
+   "cup": 4,
+   "spatula": 4,
+   "apple": 3,
+   "egg": 2,
+   "knife": 2,
+   "lettuce": 2,
+   "fork": 1,
+   "mug": 2,
+   "dishsponge": 2,
+   "pot": 1,
+   "potato": 1,
+   "tomato": 1,
+   "plate": 1
+  },
+  "toilet": {
+   "soapbottle": 2,
+   "candle": 3,
+   "soapbar": 2,
+   "spraybottle": 1,
+   "toiletpaper": 1
+  },
+  "toiletpaperhanger": {
+   "toiletpaper": 1
+  },
+  "towelholder": {
+   "towel": 5
+  },
+  "armchair": {
+   "creditcard": 2,
+   "remotecontrol": 2,
+   "keychain": 1,
+   "laptop": 2,
+   "cellphone": 1
+  },
+  "coffeetable": {
+   "keychain": 2,
+   "remotecontrol": 2,
+   "laptop": 1,
+   "vase": 1,
+   "book": 1,
+   "statue": 1,
+   "watch": 1
+  },
+  "shelf": {
+   "watch": 1,
+   "bowl": 3,
+   "keychain": 4,
+   "pen": 1,
+   "alarmclock": 2,
+   "creditcard": 3,
+   "pencil": 1,
+   "cellphone": 1,
+   "cd": 1,
+   "vase": 1
+  },
+  "sofa": {
+   "box": 2,
+   "creditcard": 3,
+   "pillow": 4,
+   "laptop": 3,
+   "remotecontrol": 3,
+   "keychain": 1
+  },
+  "tvstand": {
+   "keychain": 1,
+   "remotecontrol": 1,
+   "statue": 1,
+   "vase": 1,
+   "laptop": 1,
+   "plate": 1
+  },
+  "diningtable": {
+   "bowl": 3,
+   "creditcard": 1,
+   "keychain": 1,
+   "newspaper": 1,
+   "plate": 3,
+   "statue": 2,
+   "tissuebox": 1,
+   "vase": 1,
+   "box": 1,
+   "laptop": 1,
+   "butterknife": 2,
+   "cup": 3,
+   "dishsponge": 2,
+   "glassbottle": 2,
+   "knife": 2,
+   "mug": 2,
+   "peppershaker": 3,
+   "soapbottle": 3,
+   "tomato": 3,
+   "bread": 3,
+   "fork": 2,
+   "lettuce": 1,
+   "pan": 1,
+   "pen": 1,
+   "potato": 2,
+   "saltshaker": 2,
+   "spoon": 2,
+   "apple": 2,
+   "egg": 2,
+   "kettle": 1,
+   "papertowelroll": 1,
+   "spatula": 2
+  },
+  "drawer": {
+   "remotecontrol": 1,
+   "cellphone": 4,
+   "creditcard": 8,
+   "pen": 2,
+   "cd": 3,
+   "keychain": 1,
+   "watch": 1,
+   "pencil": 2,
+   "cloth": 4,
+   "spraybottle": 1,
+   "toiletpaper": 1,
+   "candle": 1,
+   "knife": 7,
+   "spoon": 8,
+   "soapbottle": 2,
+   "fork": 7,
+   "butterknife": 2,
+   "peppershaker": 5,
+   "saltshaker": 3,
+   "spatula": 6,
+   "dishsponge": 3,
+   "ladle": 1
+  },
+  "sidetable": {
+   "pen": 2,
+   "pencil": 2,
+   "plate": 1,
+   "statue": 3,
+   "watch": 2,
+   "creditcard": 3,
+   "book": 2,
+   "newspaper": 1,
+   "bowl": 1,
+   "alarmclock": 1,
+   "knife": 1,
+   "soapbottle": 1,
+   "spoon": 1,
+   "tomato": 1
+  },
+  "dresser": {
+   "book": 1,
+   "cellphone": 2,
+   "remotecontrol": 1,
+   "statue": 1,
+   "pen": 1,
+   "pencil": 2,
+   "cd": 1,
+   "keychain": 1
+  },
+  "bathtubbasin": {
+   "cloth": 1,
+   "soapbar": 2
+  },
+  "bed": {
+   "laptop": 3,
+   "pillow": 4,
+   "book": 3,
+   "cellphone": 1,
+   "teddybear": 1
+  },
+  "desk": {
+   "alarmclock": 3,
+   "book": 3,
+   "keychain": 2,
+   "pencil": 2,
+   "laptop": 1,
+   "creditcard": 1,
+   "bowl": 1,
+   "cd": 1,
+   "cellphone": 1,
+   "pen": 1
+  },
+  "ottoman": {},
+  "safe": {},
+  "coffeemachine": {
+   "mug": 7
+  },
+  "fridge": {
+   "apple": 3,
+   "cup": 4,
+   "glassbottle": 1,
+   "lettuce": 4,
+   "mug": 5,
+   "tomato": 7,
+   "potato": 5,
+   "bowl": 4,
+   "bread": 1,
+   "winebottle": 1,
+   "pan": 1,
+   "egg": 1,
+   "plate": 1
+  },
+  "microwave": {
+   "egg": 5,
+   "mug": 2,
+   "apple": 3,
+   "potato": 2,
+   "cup": 1
+  },
+  "stoveburner": {
+   "pot": 14,
+   "kettle": 2,
+   "pan": 11
+  },
+  "toaster": {}
+ },
+ "overall_presence": {
+  "soapbottle": 27,
+  "toiletpaper": 10,
+  "candle": 8,
+  "cloth": 10,
+  "spraybottle": 10,
+  "handtowel": 7,
+  "soapbar": 9,
+  "towel": 5,
+  "creditcard": 22,
+  "keychain": 14,
+  "remotecontrol": 10,
+  "laptop": 12,
+  "vase": 5,
+  "watch": 5,
+  "box": 3,
+  "pillow": 8,
+  "statue": 9,
+  "book": 11,
+  "bowl": 26,
+  "newspaper": 2,
+  "plate": 21,
+  "tissuebox": 1,
+  "pen": 10,
+  "pencil": 10,
+  "cellphone": 11,
+  "alarmclock": 6,
+  "cd": 7,
+  "teddybear": 1,
+  "peppershaker": 22,
+  "saltshaker": 21,
+  "dishsponge": 16,
+  "mug": 28,
+  "pot": 20,
+  "apple": 19,
+  "cup": 22,
+  "fork": 21,
+  "potato": 19,
+  "bread": 16,
+  "lettuce": 18,
+  "ladle": 6,
+  "spatula": 21,
+  "egg": 18,
+  "knife": 22,
+  "spoon": 17,
+  "glassbottle": 7,
+  "tomato": 23,
+  "kettle": 9,
+  "pan": 21,
+  "butterknife": 14,
+  "winebottle": 5,
+  "papertowelroll": 4
+ },
+ "n_inspections": 582,
+ "coverage": [
+  {
+   "id": "json_2.1.1/valid_seen/pick_and_place_simple-SprayBottle-None-Toilet-418/trial_T20190906_190942_706186/game.tw-pddl",
+   "locations": 11,
+   "inspected": 10
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_and_place_simple-RemoteControl-None-Sofa-207/trial_T20190909_153609_373481/game.tw-pddl",
+   "locations": 15,
+   "inspected": 14
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_and_place_simple-Bowl-None-CoffeeTable-201/trial_T20190907_171639_045329/game.tw-pddl",
+   "locations": 12,
+   "inspected": 12
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_and_place_simple-Newspaper-None-Sofa-224/trial_T20190909_111324_949106/game.tw-pddl",
+   "locations": 31,
+   "inspected": 30
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_and_place_simple-SprayBottle-None-Cabinet-413/trial_T20190907_114931_692464/game.tw-pddl",
+   "locations": 18,
+   "inspected": 14
+  },
+  {
+   "id": "json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-314/trial_T20190907_114323_767231/game.tw-pddl",
+   "locations": 9,
+   "inspected": 9
+  },
+  {
+   "id": "json_2.1.1/valid_seen/look_at_obj_in_light-KeyChain-None-DeskLamp-327/trial_T20190906_202601_548273/game.tw-pddl",
+   "locations": 17,
+   "inspected": 17
+  },
+  {
+   "id": "json_2.1.1/valid_seen/look_at_obj_in_light-Box-None-DeskLamp-205/trial_T20190907_074425_330493/game.tw-pddl",
+   "locations": 14,
+   "inspected": 14
+  },
+  {
+   "id": "json_2.1.1/valid_seen/look_at_obj_in_light-CD-None-DeskLamp-302/trial_T20190907_154618_526741/game.tw-pddl",
+   "locations": 14,
+   "inspected": 14
+  },
+  {
+   "id": "json_2.1.1/valid_seen/look_at_obj_in_light-Bowl-None-DeskLamp-316/trial_T20190908_230702_962704/game.tw-pddl",
+   "locations": 7,
+   "inspected": 7
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Cloth-None-Drawer-423/trial_T20190908_140701_251653/game.tw-pddl",
+   "locations": 21,
+   "inspected": 21
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-CounterTop-8/trial_T20190909_121908_219603/game.tw-pddl",
+   "locations": 39,
+   "inspected": 38
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-Ladle-None-CounterTop-14/trial_T20190909_113844_191747/game.tw-pddl",
+   "locations": 20,
+   "inspected": 20
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-SoapBar-None-Drawer-423/trial_T20190906_202340_749336/game.tw-pddl",
+   "locations": 21,
+   "inspected": 21
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_clean_then_place_in_recep-SoapBar-None-Toilet-428/trial_T20190907_041436_588106/game.tw-pddl",
+   "locations": 12,
+   "inspected": 12
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Cup-None-Cabinet-22/trial_T20190907_173251_960848/game.tw-pddl",
+   "locations": 36,
+   "inspected": 32
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Tomato-None-DiningTable-16/trial_T20190907_201243_698086/game.tw-pddl",
+   "locations": 52,
+   "inspected": 49
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-SideTable-21/trial_T20190909_090729_088825/game.tw-pddl",
+   "locations": 20,
+   "inspected": 20
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Tomato-None-Fridge-23/trial_T20190909_082320_103350/game.tw-pddl",
+   "locations": 24,
+   "inspected": 23
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_heat_then_place_in_recep-Mug-None-CoffeeMachine-1/trial_T20190907_222640_487432/game.tw-pddl",
+   "locations": 34,
+   "inspected": 31
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-Microwave-18/trial_T20190909_012524_159092/game.tw-pddl",
+   "locations": 35,
+   "inspected": 35
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-GarbageCan-2/trial_T20190906_195943_081289/game.tw-pddl",
+   "locations": 36,
+   "inspected": 32
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Apple-None-Microwave-19/trial_T20190906_210937_878489/game.tw-pddl",
+   "locations": 39,
+   "inspected": 39
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-GarbageCan-6/trial_T20190909_082934_483899/game.tw-pddl",
+   "locations": 33,
+   "inspected": 33
+  },
+  {
+   "id": "json_2.1.1/valid_seen/pick_cool_then_place_in_recep-Tomato-None-CounterTop-12/trial_T20190909_063754_216554/game.tw-pddl",
+   "locations": 36,
+   "inspected": 35
+  }
+ ]
+}

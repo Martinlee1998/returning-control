@@ -1,0 +1,92 @@
+{
+  "status": "complete",
+  "start": 1796021215.7260296,
+  "end": 1796021218.8726087,
+  "groups": [
+    {
+      "status": "complete",
+      "seed": 181119,
+      "domain": "tangram",
+      "requested": 5,
+      "exported": 5,
+      "native_transition_checks": 30,
+      "original_stage_checks": 10,
+      "original_cpu_continuation_checks": 5,
+      "original_primary_n": 2130,
+      "unchanged_original_models_and_labels": true,
+      "start": 1796021216.507353,
+      "end": 1796021216.5252624
+    },
+    {
+      "status": "complete",
+      "seed": 181119,
+      "domain": "alchemy",
+      "requested": 5,
+      "exported": 5,
+      "native_transition_checks": 30,
+      "original_stage_checks": 10,
+      "original_cpu_continuation_checks": 5,
+      "original_primary_n": 1505,
+      "unchanged_original_models_and_labels": true,
+      "start": 1796021216.6079624,
+      "end": 1796021216.6326272
+    },
+    {
+      "status": "complete",
+      "seed": 181120,
+      "domain": "alchemy",
+      "requested": 5,
+      "exported": 5,
+      "native_transition_checks": 30,
+      "original_stage_checks": 10,
+      "original_cpu_continuation_checks": 5,
+      "original_primary_n": 1505,
+      "unchanged_original_models_and_labels": true,
+      "start": 1796021217.4097114,
+      "end": 1796021217.4349854
+    },
+    {
+      "status": "complete",
+      "seed": 181119,
+      "domain": "scene",
+      "requested": 5,
+      "exported": 5,
+      "native_transition_checks": 30,
+      "original_stage_checks": 10,
+      "original_cpu_continuation_checks": 5,
+      "original_primary_n": 2242,
+      "unchanged_original_models_and_labels": true,
+      "start": 1796021217.76723,
+      "end": 1796021217.9596443
+    },
+    {
+      "status": "complete",
+      "seed": 181120,
+      "domain": "tangram",
+      "requested": 5,
+      "exported": 5,
+      "native_transition_checks": 30,
+      "original_stage_checks": 10,
+      "original_cpu_continuation_checks": 5,
+      "original_primary_n": 2130,
+      "unchanged_original_models_and_labels": true,
+      "start": 1796021218.1563303,
+      "end": 1796021218.1749911
+    },
+    {
+      "status": "complete",
+      "seed": 181120,
+      "domain": "scene",
+      "requested": 5,
+      "exported": 5,
+      "native_transition_checks": 30,
+      "original_stage_checks": 10,
+      "original_cpu_continuation_checks": 5,
+      "original_primary_n": 2242,
+      "unchanged_original_models_and_labels": true,
+      "start": 1796021218.6519363,
+      "end": 1796021218.8388119
+    }
+  ],
+  "cpu_only": true
+}

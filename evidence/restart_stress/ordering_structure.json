@@ -1,0 +1,1251 @@
+{
+  "order": "none,four-only,five-only,both",
+  "read_only_original_native": true,
+  "note": "Action equality verified from complete actually executed prefix actions, not world equality.",
+  "counts": {
+    "181119/risk/alchemy/all_five": {
+      "n": 376,
+      "reference_and_none": 107,
+      "same_action": 107,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 107,
+      "fifth_only_equals_reference": 107,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/risk/alchemy/final_world": {
+      "n": 376,
+      "reference_and_none": 124,
+      "same_action": 124,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 124,
+      "fifth_only_equals_reference": 124,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/risk/scene/all_five": {
+      "n": 560,
+      "reference_and_none": 113,
+      "same_action": 113,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 113,
+      "fifth_only_equals_reference": 113,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/risk/scene/final_world": {
+      "n": 560,
+      "reference_and_none": 170,
+      "same_action": 166,
+      "different_action": 4,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 166,
+      "fifth_only_equals_reference": 170,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/risk/tangram/all_five": {
+      "n": 532,
+      "reference_and_none": 193,
+      "same_action": 193,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 193,
+      "fifth_only_equals_reference": 193,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/risk/tangram/final_world": {
+      "n": 532,
+      "reference_and_none": 210,
+      "same_action": 209,
+      "different_action": 1,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 209,
+      "fifth_only_equals_reference": 210,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/risk/pooled/all_five": {
+      "n": 1468,
+      "reference_and_none": 413,
+      "same_action": 413,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 413,
+      "fifth_only_equals_reference": 413,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/risk/pooled/final_world": {
+      "n": 1468,
+      "reference_and_none": 504,
+      "same_action": 499,
+      "different_action": 5,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 499,
+      "fifth_only_equals_reference": 504,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/uniform/alchemy/all_five": {
+      "n": 376,
+      "reference_and_none": 160,
+      "same_action": 160,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 160,
+      "fifth_only_equals_reference": 160,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/uniform/alchemy/final_world": {
+      "n": 376,
+      "reference_and_none": 170,
+      "same_action": 170,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 170,
+      "fifth_only_equals_reference": 170,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/uniform/scene/all_five": {
+      "n": 560,
+      "reference_and_none": 206,
+      "same_action": 206,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 206,
+      "fifth_only_equals_reference": 206,
+      "forbidden": 0,
+      "all_action_different_world_same": 1
+    },
+    "181119/uniform/scene/final_world": {
+      "n": 560,
+      "reference_and_none": 271,
+      "same_action": 269,
+      "different_action": 2,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 269,
+      "fifth_only_equals_reference": 271,
+      "forbidden": 0,
+      "all_action_different_world_same": 1
+    },
+    "181119/uniform/tangram/all_five": {
+      "n": 532,
+      "reference_and_none": 266,
+      "same_action": 266,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 266,
+      "fifth_only_equals_reference": 266,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/uniform/tangram/final_world": {
+      "n": 532,
+      "reference_and_none": 275,
+      "same_action": 274,
+      "different_action": 1,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 274,
+      "fifth_only_equals_reference": 275,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181119/uniform/pooled/all_five": {
+      "n": 1468,
+      "reference_and_none": 632,
+      "same_action": 632,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 632,
+      "fifth_only_equals_reference": 632,
+      "forbidden": 0,
+      "all_action_different_world_same": 1
+    },
+    "181119/uniform/pooled/final_world": {
+      "n": 1468,
+      "reference_and_none": 716,
+      "same_action": 713,
+      "different_action": 3,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 713,
+      "fifth_only_equals_reference": 716,
+      "forbidden": 0,
+      "all_action_different_world_same": 1
+    },
+    "181120/risk/alchemy/all_five": {
+      "n": 376,
+      "reference_and_none": 110,
+      "same_action": 110,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 110,
+      "fifth_only_equals_reference": 110,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181120/risk/alchemy/final_world": {
+      "n": 376,
+      "reference_and_none": 128,
+      "same_action": 127,
+      "different_action": 1,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 127,
+      "fifth_only_equals_reference": 128,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181120/risk/scene/all_five": {
+      "n": 560,
+      "reference_and_none": 113,
+      "same_action": 113,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 113,
+      "fifth_only_equals_reference": 113,
+      "forbidden": 0,
+      "all_action_different_world_same": 2
+    },
+    "181120/risk/scene/final_world": {
+      "n": 560,
+      "reference_and_none": 164,
+      "same_action": 161,
+      "different_action": 3,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 161,
+      "fifth_only_equals_reference": 164,
+      "forbidden": 0,
+      "all_action_different_world_same": 2
+    },
+    "181120/risk/tangram/all_five": {
+      "n": 532,
+      "reference_and_none": 201,
+      "same_action": 201,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 201,
+      "fifth_only_equals_reference": 201,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181120/risk/tangram/final_world": {
+      "n": 532,
+      "reference_and_none": 210,
+      "same_action": 210,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 210,
+      "fifth_only_equals_reference": 210,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181120/risk/pooled/all_five": {
+      "n": 1468,
+      "reference_and_none": 424,
+      "same_action": 424,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 424,
+      "fifth_only_equals_reference": 424,
+      "forbidden": 0,
+      "all_action_different_world_same": 2
+    },
+    "181120/risk/pooled/final_world": {
+      "n": 1468,
+      "reference_and_none": 502,
+      "same_action": 498,
+      "different_action": 4,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 498,
+      "fifth_only_equals_reference": 502,
+      "forbidden": 0,
+      "all_action_different_world_same": 2
+    },
+    "181120/uniform/alchemy/all_five": {
+      "n": 376,
+      "reference_and_none": 164,
+      "same_action": 164,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 164,
+      "fifth_only_equals_reference": 164,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181120/uniform/alchemy/final_world": {
+      "n": 376,
+      "reference_and_none": 179,
+      "same_action": 178,
+      "different_action": 1,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 178,
+      "fifth_only_equals_reference": 179,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181120/uniform/scene/all_five": {
+      "n": 560,
+      "reference_and_none": 195,
+      "same_action": 195,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 195,
+      "fifth_only_equals_reference": 195,
+      "forbidden": 0,
+      "all_action_different_world_same": 2
+    },
+    "181120/uniform/scene/final_world": {
+      "n": 560,
+      "reference_and_none": 273,
+      "same_action": 271,
+      "different_action": 2,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 271,
+      "fifth_only_equals_reference": 273,
+      "forbidden": 0,
+      "all_action_different_world_same": 2
+    },
+    "181120/uniform/tangram/all_five": {
+      "n": 532,
+      "reference_and_none": 274,
+      "same_action": 274,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 274,
+      "fifth_only_equals_reference": 274,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181120/uniform/tangram/final_world": {
+      "n": 532,
+      "reference_and_none": 284,
+      "same_action": 283,
+      "different_action": 1,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 283,
+      "fifth_only_equals_reference": 284,
+      "forbidden": 0,
+      "all_action_different_world_same": 0
+    },
+    "181120/uniform/pooled/all_five": {
+      "n": 1468,
+      "reference_and_none": 633,
+      "same_action": 633,
+      "different_action": 0,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 633,
+      "fifth_only_equals_reference": 633,
+      "forbidden": 0,
+      "all_action_different_world_same": 2
+    },
+    "181120/uniform/pooled/final_world": {
+      "n": 1468,
+      "reference_and_none": 736,
+      "same_action": 732,
+      "different_action": 4,
+      "different_action_same_fourth_world": 0,
+      "same_action_same_history": 732,
+      "fifth_only_equals_reference": 736,
+      "forbidden": 0,
+      "all_action_different_world_same": 2
+    }
+  },
+  "exceptions": [
+    {
+      "seed": 181119,
+      "entry": "risk",
+      "domain": "scene",
+      "id": "train-1677",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          1,
+          2,
+          "scene_m"
+        ],
+        [
+          9,
+          "y",
+          "scene_en"
+        ],
+        [
+          0,
+          1,
+          "scene_m"
+        ],
+        [
+          2,
+          "scene_ex"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          1,
+          2,
+          "scene_m"
+        ],
+        [
+          9,
+          "y",
+          "scene_en"
+        ],
+        [
+          0,
+          1,
+          "scene_m"
+        ],
+        [
+          1,
+          "scene_ex"
+        ]
+      ]
+    },
+    {
+      "seed": 181119,
+      "entry": "risk",
+      "domain": "scene",
+      "id": "train-1820",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          9,
+          "b",
+          "scene_en"
+        ],
+        [
+          4,
+          "scene_ex"
+        ],
+        [
+          9,
+          6,
+          "scene_m"
+        ],
+        [
+          5,
+          "scene_ex"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          9,
+          "b",
+          "scene_en"
+        ],
+        [
+          4,
+          "scene_ex"
+        ],
+        [
+          9,
+          6,
+          "scene_m"
+        ],
+        [
+          6,
+          "scene_ex"
+        ]
+      ]
+    },
+    {
+      "seed": 181119,
+      "entry": "risk",
+      "domain": "scene",
+      "id": "train-2679",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          8,
+          6,
+          "scene_m"
+        ],
+        [
+          6,
+          4,
+          "scene_m"
+        ],
+        [
+          5,
+          9,
+          "scene_m"
+        ],
+        [
+          9,
+          "scene_ex"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          8,
+          6,
+          "scene_m"
+        ],
+        [
+          6,
+          4,
+          "scene_m"
+        ],
+        [
+          5,
+          9,
+          "scene_m"
+        ],
+        [
+          4,
+          "scene_ex"
+        ]
+      ]
+    },
+    {
+      "seed": 181119,
+      "entry": "risk",
+      "domain": "scene",
+      "id": "train-9667",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          6,
+          8,
+          "scene_m"
+        ],
+        [
+          9,
+          7,
+          "scene_m"
+        ],
+        [
+          0,
+          "y",
+          "scene_en"
+        ],
+        [
+          0,
+          1,
+          "scene_m"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          6,
+          8,
+          "scene_m"
+        ],
+        [
+          9,
+          7,
+          "scene_m"
+        ],
+        [
+          0,
+          "y",
+          "scene_en"
+        ],
+        [
+          0,
+          9,
+          "scene_m"
+        ]
+      ]
+    },
+    {
+      "seed": 181119,
+      "entry": "risk",
+      "domain": "tangram",
+      "id": "train-2535",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          2,
+          "tan_r"
+        ],
+        [
+          0,
+          2,
+          "tan_s"
+        ],
+        [
+          1,
+          3,
+          "tan_s"
+        ],
+        [
+          1,
+          "tan_r"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          2,
+          "tan_r"
+        ],
+        [
+          0,
+          2,
+          "tan_s"
+        ],
+        [
+          1,
+          3,
+          "tan_s"
+        ],
+        [
+          2,
+          "tan_r"
+        ]
+      ]
+    },
+    {
+      "seed": 181119,
+      "entry": "uniform",
+      "domain": "scene",
+      "id": "train-1585",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          8,
+          0,
+          "scene_m"
+        ],
+        [
+          0,
+          "scene_ex"
+        ],
+        [
+          9,
+          0,
+          "scene_m"
+        ],
+        [
+          0,
+          9,
+          "scene_m"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          8,
+          0,
+          "scene_m"
+        ],
+        [
+          0,
+          "scene_ex"
+        ],
+        [
+          9,
+          0,
+          "scene_m"
+        ],
+        [
+          0,
+          1,
+          "scene_m"
+        ]
+      ]
+    },
+    {
+      "seed": 181119,
+      "entry": "uniform",
+      "domain": "scene",
+      "id": "train-1820",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          9,
+          "b",
+          "scene_en"
+        ],
+        [
+          4,
+          "scene_ex"
+        ],
+        [
+          9,
+          6,
+          "scene_m"
+        ],
+        [
+          5,
+          "scene_ex"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          9,
+          "b",
+          "scene_en"
+        ],
+        [
+          4,
+          "scene_ex"
+        ],
+        [
+          9,
+          6,
+          "scene_m"
+        ],
+        [
+          6,
+          "scene_ex"
+        ]
+      ]
+    },
+    {
+      "seed": 181119,
+      "entry": "uniform",
+      "domain": "tangram",
+      "id": "train-4017",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          2,
+          "tan_r"
+        ],
+        [
+          3,
+          "tan_r"
+        ],
+        [
+          0,
+          "tan_r"
+        ],
+        [
+          0,
+          "tan_r"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          2,
+          "tan_r"
+        ],
+        [
+          3,
+          "tan_r"
+        ],
+        [
+          0,
+          "tan_r"
+        ],
+        [
+          1,
+          "tan_r"
+        ]
+      ]
+    },
+    {
+      "seed": 181120,
+      "entry": "risk",
+      "domain": "alchemy",
+      "id": "train-B21254",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          1,
+          6,
+          "alc_d"
+        ],
+        [
+          2,
+          3,
+          "alc_d"
+        ],
+        [
+          1,
+          0,
+          "alc_d"
+        ],
+        [
+          4,
+          1,
+          "alc_d"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          1,
+          6,
+          "alc_d"
+        ],
+        [
+          2,
+          3,
+          "alc_d"
+        ],
+        [
+          1,
+          0,
+          "alc_d"
+        ],
+        [
+          1,
+          0,
+          "alc_d"
+        ]
+      ]
+    },
+    {
+      "seed": 181120,
+      "entry": "risk",
+      "domain": "scene",
+      "id": "train-2679",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          8,
+          6,
+          "scene_m"
+        ],
+        [
+          6,
+          4,
+          "scene_m"
+        ],
+        [
+          5,
+          9,
+          "scene_m"
+        ],
+        [
+          9,
+          "scene_ex"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          8,
+          6,
+          "scene_m"
+        ],
+        [
+          6,
+          4,
+          "scene_m"
+        ],
+        [
+          5,
+          9,
+          "scene_m"
+        ],
+        [
+          4,
+          "scene_ex"
+        ]
+      ]
+    },
+    {
+      "seed": 181120,
+      "entry": "risk",
+      "domain": "scene",
+      "id": "train-9667",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          6,
+          8,
+          "scene_m"
+        ],
+        [
+          9,
+          7,
+          "scene_m"
+        ],
+        [
+          0,
+          "y",
+          "scene_en"
+        ],
+        [
+          0,
+          1,
+          "scene_m"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          6,
+          8,
+          "scene_m"
+        ],
+        [
+          9,
+          7,
+          "scene_m"
+        ],
+        [
+          0,
+          "y",
+          "scene_en"
+        ],
+        [
+          0,
+          9,
+          "scene_m"
+        ]
+      ]
+    },
+    {
+      "seed": 181120,
+      "entry": "risk",
+      "domain": "scene",
+      "id": "train-9994",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          6,
+          7,
+          "scene_m"
+        ],
+        [
+          7,
+          0,
+          "scene_m"
+        ],
+        [
+          0,
+          1,
+          "scene_m"
+        ],
+        [
+          3,
+          0,
+          "scene_m"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          6,
+          7,
+          "scene_m"
+        ],
+        [
+          7,
+          0,
+          "scene_m"
+        ],
+        [
+          0,
+          1,
+          "scene_m"
+        ],
+        [
+          3,
+          2,
+          "scene_m"
+        ]
+      ]
+    },
+    {
+      "seed": 181120,
+      "entry": "uniform",
+      "domain": "alchemy",
+      "id": "train-B21254",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          1,
+          6,
+          "alc_d"
+        ],
+        [
+          2,
+          3,
+          "alc_d"
+        ],
+        [
+          1,
+          0,
+          "alc_d"
+        ],
+        [
+          4,
+          1,
+          "alc_d"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          1,
+          6,
+          "alc_d"
+        ],
+        [
+          2,
+          3,
+          "alc_d"
+        ],
+        [
+          1,
+          0,
+          "alc_d"
+        ],
+        [
+          1,
+          0,
+          "alc_d"
+        ]
+      ]
+    },
+    {
+      "seed": 181120,
+      "entry": "uniform",
+      "domain": "scene",
+      "id": "train-3748",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          8,
+          "scene_ex"
+        ],
+        [
+          3,
+          2,
+          "scene_m"
+        ],
+        [
+          9,
+          "r",
+          "scene_en"
+        ],
+        [
+          9,
+          1,
+          "scene_m"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          8,
+          "scene_ex"
+        ],
+        [
+          3,
+          2,
+          "scene_m"
+        ],
+        [
+          9,
+          "r",
+          "scene_en"
+        ],
+        [
+          9,
+          8,
+          "scene_m"
+        ]
+      ]
+    },
+    {
+      "seed": 181120,
+      "entry": "uniform",
+      "domain": "scene",
+      "id": "train-3829",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          5,
+          "o",
+          "scene_en"
+        ],
+        [
+          5,
+          2,
+          "scene_m"
+        ],
+        [
+          3,
+          2,
+          "scene_take_hat"
+        ],
+        [
+          4,
+          3,
+          "scene_take_hat"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          5,
+          "o",
+          "scene_en"
+        ],
+        [
+          5,
+          2,
+          "scene_m"
+        ],
+        [
+          3,
+          2,
+          "scene_take_hat"
+        ],
+        [
+          2,
+          3,
+          "scene_take_hat"
+        ]
+      ]
+    },
+    {
+      "seed": 181120,
+      "entry": "uniform",
+      "domain": "tangram",
+      "id": "train-2683",
+      "endpoint": "final_world",
+      "outcomes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_fourth_world": false,
+      "cpu_prefix_actions": [
+        [
+          4,
+          "tan_r"
+        ],
+        [
+          0,
+          "tan_r"
+        ],
+        [
+          0,
+          "tan_r"
+        ],
+        [
+          0,
+          "tan_r"
+        ]
+      ],
+      "paid_prefix_actions": [
+        [
+          4,
+          "tan_r"
+        ],
+        [
+          0,
+          "tan_r"
+        ],
+        [
+          0,
+          "tan_r"
+        ],
+        [
+          1,
+          "tan_r"
+        ]
+      ]
+    }
+  ]
+}

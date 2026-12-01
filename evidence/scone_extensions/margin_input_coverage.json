@@ -1,0 +1,19 @@
+{
+  "original_tasks_reused_at_all_margins": true,
+  "primary_risk_branch_rows_reused_at_025": true,
+  "primary_identity": {
+    "181119": {
+      "task_rows_equal": 5877,
+      "original_risk_rows_equal": 1468
+    },
+    "181120": {
+      "task_rows_equal": 5877,
+      "original_risk_rows_equal": 1468
+    }
+  },
+  "retained_margin_path_ledgers": [
+    "margin_0.10_paths.json.gz",
+    "margin_0.50_paths.json.gz",
+    "margin_1.00_paths.json.gz"
+  ]
+}

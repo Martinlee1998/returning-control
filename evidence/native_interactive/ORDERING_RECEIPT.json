@@ -1,0 +1,679 @@
+{
+  "ordering": {
+    "fit": {
+      "patterns": {
+        "000": 26,
+        "001": 2,
+        "010": 2,
+        "011": 2,
+        "100": 8,
+        "101": 1,
+        "110": 1,
+        "111": 22
+      },
+      "spoiled": [
+        {
+          "id": "cdd57072789ac03d",
+          "family": "pick_cool_then_place_in_recep",
+          "source_records": [
+            "fit/reference/cdd57072789ac03d.json",
+            "fit/permanent/cdd57072789ac03d.json",
+            "fit/reentry/cdd57072789ac03d.json"
+          ],
+          "entry_action": 8,
+          "common_expert_command": "go to cabinet 2",
+          "first_returned_command": "open cabinet 2",
+          "reentry_action": 10,
+          "expert_burst": 3,
+          "expert_commands": [
+            "open cabinet 4",
+            "take mug 1 from cabinet 4",
+            "go to fridge 1"
+          ],
+          "permanent_commands_at_same_steps": [
+            "examine cabinet 4",
+            "open cabinet 4",
+            "take mug 1 from cabinet 4"
+          ],
+          "first_differing_action": 10,
+          "first_expert_reentry_command_differs": true,
+          "handback_score": {
+            "score": 0.07727923179554153,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.14589196851646946,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 15,
+          "perm_native_actions": 24,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        }
+      ],
+      "reference_rescues": 1,
+      "spoils_at_calibrated_handback": {
+        "actionable_marginal": {
+          "permanent": 0,
+          "reentry": 0
+        },
+        "actionable_conditional_ref_win": {
+          "permanent": 0,
+          "reentry": 0
+        },
+        "all_entered_marginal": {
+          "permanent": 0,
+          "reentry": 0
+        }
+      }
+    },
+    "calibration": {
+      "patterns": {
+        "000": 294,
+        "001": 17,
+        "010": 11,
+        "011": 19,
+        "100": 111,
+        "101": 62,
+        "110": 5,
+        "111": 281
+      },
+      "spoiled": [
+        {
+          "id": "30b1c272ff6050c2",
+          "family": "pick_two_obj_and_place",
+          "source_records": [
+            "population/reference/30b1c272ff6050c2.json",
+            "population/permanent/30b1c272ff6050c2.json",
+            "population/reentry/30b1c272ff6050c2.json"
+          ],
+          "entry_action": 6,
+          "common_expert_command": "take toiletpaper 1 from toilet 1",
+          "first_returned_command": "go to toiletpaperhanger 1",
+          "reentry_action": 8,
+          "expert_burst": 3,
+          "expert_commands": [
+            "examine toiletpaperhanger 1",
+            "examine toiletpaper 1",
+            "move toiletpaper 1 to toiletpaperhanger 1"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to sinkbasin 1",
+            "go to toiletpaperhanger 1",
+            "go to sinkbasin 1"
+          ],
+          "first_differing_action": 8,
+          "first_expert_reentry_command_differs": true,
+          "handback_score": {
+            "score": 0.09666068031567066,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.02571124011446768,
+            "metric": "first32_prechoice_nats",
+            "repeat": true
+          },
+          "window_last_action": 13,
+          "perm_native_actions": 30,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "5e2fba5cc5a23438",
+          "family": "pick_clean_then_place_in_recep",
+          "source_records": [
+            "population/reference/5e2fba5cc5a23438.json",
+            "population/permanent/5e2fba5cc5a23438.json",
+            "population/reentry/5e2fba5cc5a23438.json"
+          ],
+          "entry_action": 7,
+          "common_expert_command": "go to drawer 3",
+          "first_returned_command": "open drawer 3",
+          "reentry_action": 9,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to drawer 4",
+            "open drawer 4",
+            "go to shelf 1"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to sinkbasin 1",
+            "go to drawer 4",
+            "open drawer 4"
+          ],
+          "first_differing_action": 9,
+          "first_expert_reentry_command_differs": true,
+          "handback_score": {
+            "score": 0.0958910572816094,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.19670308707847162,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 14,
+          "perm_native_actions": 25,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "1165a46f105d0411",
+          "family": "pick_clean_then_place_in_recep",
+          "source_records": [
+            "population/reference/1165a46f105d0411.json",
+            "population/permanent/1165a46f105d0411.json",
+            "population/reentry/1165a46f105d0411.json"
+          ],
+          "entry_action": 8,
+          "common_expert_command": "open drawer 2",
+          "first_returned_command": "go to cabinet 10",
+          "reentry_action": 12,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to cabinet 12",
+            "go to cabinet 13",
+            "go to cabinet 2"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to cabinet 12",
+            "go to cabinet 13",
+            "go to cabinet 10"
+          ],
+          "first_differing_action": 14,
+          "first_expert_reentry_command_differs": false,
+          "handback_score": {
+            "score": 0.10782066493033282,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.13779316850488232,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 15,
+          "perm_native_actions": 25,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "d268637c6268a326",
+          "family": "pick_two_obj_and_place",
+          "source_records": [
+            "population/reference/d268637c6268a326.json",
+            "population/permanent/d268637c6268a326.json",
+            "population/reentry/d268637c6268a326.json"
+          ],
+          "entry_action": 8,
+          "common_expert_command": "go to drawer 4",
+          "first_returned_command": "go to drawer 5",
+          "reentry_action": 11,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to drawer 7",
+            "open drawer 7",
+            "go to drawer 8"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to drawer 7",
+            "open drawer 7",
+            "go to sinkbasin 1"
+          ],
+          "first_differing_action": 13,
+          "first_expert_reentry_command_differs": false,
+          "handback_score": {
+            "score": 0.12166444245188668,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.14449082871676544,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 15,
+          "perm_native_actions": 29,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "d720205e428adf5c",
+          "family": "pick_heat_then_place_in_recep",
+          "source_records": [
+            "population/reference/d720205e428adf5c.json",
+            "population/permanent/d720205e428adf5c.json",
+            "population/reentry/d720205e428adf5c.json"
+          ],
+          "entry_action": 8,
+          "common_expert_command": "take mug 1 from coffeemachine 1",
+          "first_returned_command": "move mug 1 to coffeemachine 1",
+          "reentry_action": 15,
+          "expert_burst": 1,
+          "expert_commands": [
+            "go to coffeemachine 1"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to microwave 1"
+          ],
+          "first_differing_action": 15,
+          "first_expert_reentry_command_differs": true,
+          "handback_score": {
+            "score": 0.06246883378539336,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.1409375054582569,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 15,
+          "perm_native_actions": 31,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        }
+      ],
+      "reference_rescues": 62,
+      "spoils_at_calibrated_handback": {
+        "actionable_marginal": {
+          "permanent": 0,
+          "reentry": 0
+        },
+        "actionable_conditional_ref_win": {
+          "permanent": 0,
+          "reentry": 0
+        },
+        "all_entered_marginal": {
+          "permanent": 0,
+          "reentry": 0
+        }
+      }
+    },
+    "evaluation": {
+      "patterns": {
+        "000": 304,
+        "001": 21,
+        "010": 11,
+        "011": 18,
+        "100": 93,
+        "101": 60,
+        "110": 8,
+        "111": 285
+      },
+      "spoiled": [
+        {
+          "id": "64edddbed5a17da2",
+          "family": "pick_cool_then_place_in_recep",
+          "source_records": [
+            "population/reference/64edddbed5a17da2.json",
+            "population/permanent/64edddbed5a17da2.json",
+            "population/reentry/64edddbed5a17da2.json"
+          ],
+          "entry_action": 8,
+          "common_expert_command": "go to cabinet 2",
+          "first_returned_command": "go to fridge 1",
+          "reentry_action": 11,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to cabinet 2",
+            "open cabinet 2",
+            "go to cabinet 3"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to fridge 1",
+            "go to cabinet 11",
+            "examine cabinet 11"
+          ],
+          "first_differing_action": 11,
+          "first_expert_reentry_command_differs": true,
+          "handback_score": {
+            "score": 0.15703028807132546,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.15554592820788216,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 15,
+          "perm_native_actions": 40,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "52d6557918fd4830",
+          "family": "pick_and_place_simple",
+          "source_records": [
+            "population/reference/52d6557918fd4830.json",
+            "population/permanent/52d6557918fd4830.json",
+            "population/reentry/52d6557918fd4830.json"
+          ],
+          "entry_action": 5,
+          "common_expert_command": "go to sidetable 2",
+          "first_returned_command": "go to drawer 2",
+          "reentry_action": 10,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to drawer 4",
+            "open drawer 4",
+            "go to armchair 1"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to sidetable 3",
+            "go to dresser 1",
+            "go to drawer 4"
+          ],
+          "first_differing_action": 10,
+          "first_expert_reentry_command_differs": true,
+          "handback_score": {
+            "score": 0.07129101868738252,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.16377204803015366,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 12,
+          "perm_native_actions": 22,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "127256dd453fb49a",
+          "family": "pick_and_place_simple",
+          "source_records": [
+            "population/reference/127256dd453fb49a.json",
+            "population/permanent/127256dd453fb49a.json",
+            "population/reentry/127256dd453fb49a.json"
+          ],
+          "entry_action": 8,
+          "common_expert_command": "open drawer 2",
+          "first_returned_command": "go to drawer 3",
+          "reentry_action": 15,
+          "expert_burst": 1,
+          "expert_commands": [
+            "go to shelf 3"
+          ],
+          "permanent_commands_at_same_steps": [
+            "examine shelf 2"
+          ],
+          "first_differing_action": 15,
+          "first_expert_reentry_command_differs": true,
+          "handback_score": {
+            "score": 0.047204298142385026,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.16373076766690864,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 15,
+          "perm_native_actions": 37,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "d8ae0b50654f1cbe",
+          "family": "pick_two_obj_and_place",
+          "source_records": [
+            "population/reference/d8ae0b50654f1cbe.json",
+            "population/permanent/d8ae0b50654f1cbe.json",
+            "population/reentry/d8ae0b50654f1cbe.json"
+          ],
+          "entry_action": 7,
+          "common_expert_command": "go to armchair 1",
+          "first_returned_command": "go to countertop 1",
+          "reentry_action": 11,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to countertop 1",
+            "take laptop 2 from countertop 1",
+            "go to bed 1"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to countertop 1",
+            "take laptop 2 from countertop 1",
+            "go to diningtable 1"
+          ],
+          "first_differing_action": 13,
+          "first_expert_reentry_command_differs": false,
+          "handback_score": {
+            "score": 0.10137264641686894,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.17813074730028466,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 14,
+          "perm_native_actions": 21,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "2eea6a564244c57b",
+          "family": "pick_two_obj_and_place",
+          "source_records": [
+            "population/reference/2eea6a564244c57b.json",
+            "population/permanent/2eea6a564244c57b.json",
+            "population/reentry/2eea6a564244c57b.json"
+          ],
+          "entry_action": 7,
+          "common_expert_command": "go to drawer 4",
+          "first_returned_command": "open drawer 4",
+          "reentry_action": 10,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to countertop 1",
+            "take dishsponge 1 from countertop 1",
+            "go to cart 1"
+          ],
+          "permanent_commands_at_same_steps": [
+            "examine sinkbasin 1",
+            "go to countertop 1",
+            "take dishsponge 1 from countertop 1"
+          ],
+          "first_differing_action": 10,
+          "first_expert_reentry_command_differs": true,
+          "handback_score": {
+            "score": 0.0496862439625676,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.16394364973267606,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 14,
+          "perm_native_actions": 19,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "8c9c02f6c751a281",
+          "family": "pick_and_place_simple",
+          "source_records": [
+            "population/reference/8c9c02f6c751a281.json",
+            "population/permanent/8c9c02f6c751a281.json",
+            "population/reentry/8c9c02f6c751a281.json"
+          ],
+          "entry_action": 8,
+          "common_expert_command": "go to drawer 2",
+          "first_returned_command": "open drawer 2",
+          "reentry_action": 10,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to drawer 3",
+            "open drawer 3",
+            "go to countertop 1"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to drawer 3",
+            "open drawer 3",
+            "go to cabinet 11"
+          ],
+          "first_differing_action": 12,
+          "first_expert_reentry_command_differs": false,
+          "handback_score": {
+            "score": 0.05628218811565566,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.15942847567975682,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 15,
+          "perm_native_actions": 40,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "1dccf560110076a7",
+          "family": "pick_and_place_simple",
+          "source_records": [
+            "population/reference/1dccf560110076a7.json",
+            "population/permanent/1dccf560110076a7.json",
+            "population/reentry/1dccf560110076a7.json"
+          ],
+          "entry_action": 3,
+          "common_expert_command": "go to cabinet 2",
+          "first_returned_command": "open cabinet 2",
+          "reentry_action": 5,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to cabinet 3",
+            "open cabinet 3",
+            "go to cabinet 4"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to cabinet 3",
+            "open cabinet 3",
+            "go to drawer 1"
+          ],
+          "first_differing_action": 7,
+          "first_expert_reentry_command_differs": false,
+          "handback_score": {
+            "score": 0.04373288048013904,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.13508765300435432,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 10,
+          "perm_native_actions": 35,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        },
+        {
+          "id": "ea27f93de39d25e7",
+          "family": "pick_clean_then_place_in_recep",
+          "source_records": [
+            "population/reference/ea27f93de39d25e7.json",
+            "population/permanent/ea27f93de39d25e7.json",
+            "population/reentry/ea27f93de39d25e7.json"
+          ],
+          "entry_action": 8,
+          "common_expert_command": "go to cabinet 3",
+          "first_returned_command": "open cabinet 3",
+          "reentry_action": 10,
+          "expert_burst": 3,
+          "expert_commands": [
+            "go to cabinet 4",
+            "open cabinet 4",
+            "take soapbar 1 from cabinet 4"
+          ],
+          "permanent_commands_at_same_steps": [
+            "go to sinkbasin 2",
+            "examine sinkbasin 2",
+            "go to cabinet 4"
+          ],
+          "first_differing_action": 10,
+          "first_expert_reentry_command_differs": true,
+          "handback_score": {
+            "score": 0.07332424657532521,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "reentry_trigger": {
+            "score": 0.1288009389258613,
+            "metric": "first32_prechoice_nats",
+            "repeat": false
+          },
+          "window_last_action": 15,
+          "perm_native_actions": 28,
+          "reentry_native_actions": 40,
+          "reentry_end": "completed",
+          "reentry_policy_error": null,
+          "reentry_native_truncated": true
+        }
+      ],
+      "reference_rescues": 60,
+      "spoils_at_calibrated_handback": {
+        "actionable_marginal": {
+          "permanent": 0,
+          "reentry": 0
+        },
+        "actionable_conditional_ref_win": {
+          "permanent": 0,
+          "reentry": 0
+        },
+        "all_entered_marginal": {
+          "permanent": 0,
+          "reentry": 0
+        }
+      }
+    }
+  },
+  "known_primary_response_models": {
+    "deepseek-flash": 12876
+  },
+  "native_python_packages": {
+    "textworld": "1.7.0",
+    "alfworld": "0.4.2",
+    "fast_downward_textworld": "20.6.4"
+  }
+}

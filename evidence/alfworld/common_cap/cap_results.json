@@ -1,0 +1,685 @@
+{
+  "official134": {
+    "n": 134,
+    "counts": {
+      "immediate": {
+        "expert_calls": 0,
+        "base_win": 3,
+        "program_win": 128
+      },
+      "event4": {
+        "expert_calls": 484,
+        "base_win": 10,
+        "program_win": 128
+      },
+      "fixed4": {
+        "expert_calls": 531,
+        "base_win": 17,
+        "program_win": 128
+      },
+      "matched4": {
+        "expert_calls": 484,
+        "base_win": 17,
+        "program_win": 128
+      },
+      "event": {
+        "expert_calls": 484,
+        "base_win": 10,
+        "program_win": 128
+      }
+    },
+    "contrasts": {
+      "event4-fixed4": {
+        "base": {
+          "paired": {
+            "both": 9,
+            "left_only": 1,
+            "right_only": 8,
+            "neither": 116
+          },
+          "diff": -7,
+          "pp": -5.223880597014926,
+          "ci_pp": [
+            -9.701492537313433,
+            -1.492537313432836
+          ],
+          "ci_tasks": [
+            -13,
+            -2
+          ],
+          "eventual_trigger": {
+            "by_four": {
+              "both": 6,
+              "left_only": 1,
+              "right_only": 8,
+              "neither": 18
+            },
+            "no_event": {
+              "both": 3,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 98
+            }
+          }
+        },
+        "program": {
+          "paired": {
+            "both": 128,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 6
+          },
+          "diff": 0,
+          "pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ],
+          "ci_tasks": [
+            0,
+            0
+          ],
+          "eventual_trigger": {
+            "by_four": {
+              "both": 31,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 2
+            },
+            "no_event": {
+              "both": 97,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 4
+            }
+          }
+        }
+      },
+      "event4-matched4": {
+        "base": {
+          "paired": {
+            "both": 9,
+            "left_only": 1,
+            "right_only": 8,
+            "neither": 116
+          },
+          "diff": -7,
+          "pp": -5.223880597014926,
+          "ci_pp": [
+            -9.701492537313433,
+            -1.492537313432836
+          ],
+          "ci_tasks": [
+            -13,
+            -2
+          ],
+          "eventual_trigger": {
+            "by_four": {
+              "both": 6,
+              "left_only": 1,
+              "right_only": 8,
+              "neither": 18
+            },
+            "no_event": {
+              "both": 3,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 98
+            }
+          }
+        },
+        "program": {
+          "paired": {
+            "both": 128,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 6
+          },
+          "diff": 0,
+          "pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ],
+          "ci_tasks": [
+            0,
+            0
+          ],
+          "eventual_trigger": {
+            "by_four": {
+              "both": 31,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 2
+            },
+            "no_event": {
+              "both": 97,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 4
+            }
+          }
+        }
+      },
+      "event4-immediate": {
+        "base": {
+          "paired": {
+            "both": 3,
+            "left_only": 7,
+            "right_only": 0,
+            "neither": 124
+          },
+          "diff": 7,
+          "pp": 5.223880597014926,
+          "ci_pp": [
+            1.492537313432836,
+            8.955223880597014
+          ],
+          "ci_tasks": [
+            2,
+            12
+          ],
+          "eventual_trigger": {
+            "by_four": {
+              "both": 2,
+              "left_only": 5,
+              "right_only": 0,
+              "neither": 26
+            },
+            "no_event": {
+              "both": 1,
+              "left_only": 2,
+              "right_only": 0,
+              "neither": 98
+            }
+          }
+        },
+        "program": {
+          "paired": {
+            "both": 128,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 6
+          },
+          "diff": 0,
+          "pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ],
+          "ci_tasks": [
+            0,
+            0
+          ],
+          "eventual_trigger": {
+            "by_four": {
+              "both": 31,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 2
+            },
+            "no_event": {
+              "both": 97,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 4
+            }
+          }
+        }
+      },
+      "event-event4": {
+        "base": {
+          "paired": {
+            "both": 10,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 124
+          },
+          "diff": 0,
+          "pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ],
+          "ci_tasks": [
+            0,
+            0
+          ],
+          "eventual_trigger": {
+            "by_four": {
+              "both": 7,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 26
+            },
+            "no_event": {
+              "both": 3,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 98
+            }
+          }
+        },
+        "program": {
+          "paired": {
+            "both": 128,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 6
+          },
+          "diff": 0,
+          "pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ],
+          "ci_tasks": [
+            0,
+            0
+          ],
+          "eventual_trigger": {
+            "by_four": {
+              "both": 31,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 2
+            },
+            "no_event": {
+              "both": 97,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 4
+            }
+          }
+        }
+      }
+    },
+    "continuation_methods": null,
+    "reassigned_duration_count": 48
+  },
+  "newroom96": {
+    "n": 96,
+    "counts": {
+      "immediate": {
+        "expert_calls": 0,
+        "base_win": 6,
+        "program_win": 86
+      },
+      "event4": {
+        "expert_calls": 344,
+        "base_win": 14,
+        "program_win": 86
+      },
+      "fixed4": {
+        "expert_calls": 364,
+        "base_win": 18,
+        "program_win": 86
+      },
+      "matched4": {
+        "expert_calls": 344,
+        "base_win": 17,
+        "program_win": 86
+      },
+      "event": {
+        "expert_calls": 2251,
+        "base_win": 14,
+        "program_win": 38
+      },
+      "matched": {
+        "expert_calls": 2251,
+        "base_win": 15,
+        "program_win": 41
+      }
+    },
+    "contrasts": {
+      "event4-fixed4": {
+        "base": {
+          "paired": {
+            "both": 14,
+            "left_only": 0,
+            "right_only": 4,
+            "neither": 78
+          },
+          "diff": -4,
+          "pp": -4.166666666666667,
+          "ci_pp": [
+            -9.375,
+            0.0
+          ],
+          "ci_tasks": [
+            -9,
+            0
+          ],
+          "eventual_trigger": {
+            "no_event": {
+              "both": 3,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 52
+            },
+            "later": {
+              "both": 3,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 22
+            },
+            "by_four": {
+              "both": 8,
+              "left_only": 0,
+              "right_only": 4,
+              "neither": 4
+            }
+          }
+        },
+        "program": {
+          "paired": {
+            "both": 86,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 10
+          },
+          "diff": 0,
+          "pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ],
+          "ci_tasks": [
+            0,
+            0
+          ],
+          "eventual_trigger": {
+            "no_event": {
+              "both": 50,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 5
+            },
+            "later": {
+              "both": 21,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 4
+            },
+            "by_four": {
+              "both": 15,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 1
+            }
+          }
+        }
+      },
+      "event4-matched4": {
+        "base": {
+          "paired": {
+            "both": 14,
+            "left_only": 0,
+            "right_only": 3,
+            "neither": 79
+          },
+          "diff": -3,
+          "pp": -3.125,
+          "ci_pp": [
+            -8.333333333333334,
+            0.0
+          ],
+          "ci_tasks": [
+            -8,
+            0
+          ],
+          "eventual_trigger": {
+            "no_event": {
+              "both": 3,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 52
+            },
+            "later": {
+              "both": 3,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 22
+            },
+            "by_four": {
+              "both": 8,
+              "left_only": 0,
+              "right_only": 3,
+              "neither": 5
+            }
+          }
+        },
+        "program": {
+          "paired": {
+            "both": 86,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 10
+          },
+          "diff": 0,
+          "pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ],
+          "ci_tasks": [
+            0,
+            0
+          ],
+          "eventual_trigger": {
+            "no_event": {
+              "both": 50,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 5
+            },
+            "later": {
+              "both": 21,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 4
+            },
+            "by_four": {
+              "both": 15,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 1
+            }
+          }
+        }
+      },
+      "event4-immediate": {
+        "base": {
+          "paired": {
+            "both": 4,
+            "left_only": 10,
+            "right_only": 2,
+            "neither": 80
+          },
+          "diff": 8,
+          "pp": 8.333333333333334,
+          "ci_pp": [
+            2.0833333333333335,
+            14.583333333333334
+          ],
+          "ci_tasks": [
+            2,
+            14
+          ],
+          "eventual_trigger": {
+            "no_event": {
+              "both": 3,
+              "left_only": 0,
+              "right_only": 2,
+              "neither": 50
+            },
+            "later": {
+              "both": 0,
+              "left_only": 3,
+              "right_only": 0,
+              "neither": 22
+            },
+            "by_four": {
+              "both": 1,
+              "left_only": 7,
+              "right_only": 0,
+              "neither": 8
+            }
+          }
+        },
+        "program": {
+          "paired": {
+            "both": 86,
+            "left_only": 0,
+            "right_only": 0,
+            "neither": 10
+          },
+          "diff": 0,
+          "pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ],
+          "ci_tasks": [
+            0,
+            0
+          ],
+          "eventual_trigger": {
+            "no_event": {
+              "both": 50,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 5
+            },
+            "later": {
+              "both": 21,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 4
+            },
+            "by_four": {
+              "both": 15,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 1
+            }
+          }
+        }
+      },
+      "event-event4": {
+        "base": {
+          "paired": {
+            "both": 12,
+            "left_only": 2,
+            "right_only": 2,
+            "neither": 80
+          },
+          "diff": 0,
+          "pp": 0.0,
+          "ci_pp": [
+            -4.166666666666667,
+            4.166666666666667
+          ],
+          "ci_tasks": [
+            -4,
+            4
+          ],
+          "eventual_trigger": {
+            "no_event": {
+              "both": 2,
+              "left_only": 0,
+              "right_only": 1,
+              "neither": 52
+            },
+            "later": {
+              "both": 2,
+              "left_only": 2,
+              "right_only": 1,
+              "neither": 20
+            },
+            "by_four": {
+              "both": 8,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 8
+            }
+          }
+        },
+        "program": {
+          "paired": {
+            "both": 38,
+            "left_only": 0,
+            "right_only": 48,
+            "neither": 10
+          },
+          "diff": -48,
+          "pp": -50.0,
+          "ci_pp": [
+            -61.458333333333336,
+            -38.541666666666664
+          ],
+          "ci_tasks": [
+            -59,
+            -37
+          ],
+          "eventual_trigger": {
+            "no_event": {
+              "both": 2,
+              "left_only": 0,
+              "right_only": 48,
+              "neither": 5
+            },
+            "later": {
+              "both": 21,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 4
+            },
+            "by_four": {
+              "both": 15,
+              "left_only": 0,
+              "right_only": 0,
+              "neither": 1
+            }
+          }
+        }
+      },
+      "event-matched": {
+        "base": {
+          "diff": -1,
+          "pp": -1.0416666666666667,
+          "ci_pp": [
+            -8.333333333333334,
+            6.25
+          ],
+          "resamples": 5000,
+          "seed": 181118
+        },
+        "program": {
+          "diff": -3,
+          "pp": -3.125,
+          "ci_pp": [
+            -10.416666666666666,
+            4.166666666666667
+          ],
+          "resamples": 5000,
+          "seed": 181118
+        }
+      }
+    },
+    "continuation_methods": {
+      "base": {
+        "native_replay": 76,
+        "original_snapshot": 27,
+        "terminal": 10,
+        "original_receiver_suffix": 4
+      },
+      "program": {
+        "native_replay": 80,
+        "original_snapshot": 27,
+        "terminal": 10
+      }
+    },
+    "reassigned_duration_count": 19
+  }
+}

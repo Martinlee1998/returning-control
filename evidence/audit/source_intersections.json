@@ -1,0 +1,65 @@
+{
+  "alchemy": {
+    "margin_test_n": 699,
+    "primary_train_n": 1505,
+    "margin_vs_main": {
+      "exact_id": 0,
+      "raw_numeric": 0,
+      "five_instructions": 0,
+      "six_states": 0,
+      "full_paired": 0
+    },
+    "connected_component_overlap_primary": [],
+    "official_test_total": 899,
+    "margin_vs_all_official_test": {
+      "exact_id": 699,
+      "raw_numeric": 699,
+      "five_instructions": 699,
+      "six_states": 699,
+      "full_paired": 699
+    },
+    "split_reference_verified": true
+  },
+  "scene": {
+    "margin_test_n": 795,
+    "primary_train_n": 2242,
+    "margin_vs_main": {
+      "exact_id": 0,
+      "raw_numeric": 0,
+      "five_instructions": 0,
+      "six_states": 0,
+      "full_paired": 0
+    },
+    "connected_component_overlap_primary": [],
+    "official_test_total": 1035,
+    "margin_vs_all_official_test": {
+      "exact_id": 795,
+      "raw_numeric": 795,
+      "five_instructions": 795,
+      "six_states": 795,
+      "full_paired": 795
+    },
+    "split_reference_verified": true
+  },
+  "tangram": {
+    "margin_test_n": 572,
+    "primary_train_n": 2130,
+    "margin_vs_main": {
+      "exact_id": 0,
+      "raw_numeric": 0,
+      "five_instructions": 0,
+      "six_states": 0,
+      "full_paired": 0
+    },
+    "connected_component_overlap_primary": [],
+    "official_test_total": 800,
+    "margin_vs_all_official_test": {
+      "exact_id": 572,
+      "raw_numeric": 572,
+      "five_instructions": 572,
+      "six_states": 572,
+      "full_paired": 572
+    },
+    "split_reference_verified": true
+  }
+}

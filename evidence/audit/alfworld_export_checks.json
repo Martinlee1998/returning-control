@@ -1,0 +1,22 @@
+{
+  "official_crossover": {
+    "tasks": 134,
+    "arms_checked": 804,
+    "issues": []
+  },
+  "newroom_handoff_labels": {
+    "label_rows": 768,
+    "timings": [
+      "dev",
+      "event",
+      "matched",
+      "zero"
+    ],
+    "receivers": [
+      "4B",
+      "program"
+    ],
+    "issues": [],
+    "label_rows_checked": 768
+  }
+}

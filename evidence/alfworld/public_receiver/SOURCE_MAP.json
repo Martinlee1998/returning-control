@@ -1,0 +1,117 @@
+{
+  "official_freeze": "results/deadline_20261118/alfworld_official_return/official_public_receiver/FROZEN.json",
+  "official_crossover_freeze": "results/deadline_20261118/alfworld_receiver_crossover/FROZEN.json",
+  "additional_room_freeze": "results/deadline_20261118/alfworld_newroom_timing/FROZEN.json",
+  "frozen_source_sha256": {
+    "scripts/natural_native_20261110/actors.py": "60ca5d3674443d4f3785ecf201e0e1c069c6ab7f2f966bc643e72f010d22c53a",
+    "scripts/natural_native_20261110/public_binding.py": "4d88bc6d1b3c8133d2a414fe1da45a22ee66bec739cd117cedb8351029a55f95",
+    "scripts/natural_native_20261110/search_receiver.py": "c5fef5f0f1817a7ab3b2f5798bedc80cd9224ddb1387ac866113331476caa278",
+    "scripts/natural_event_20261110/rollout.py": "ff23b3c69bc3e26323fe3abc0f5b73ee793ab7add0100df1aef946e8f00b298b",
+    "scripts/natural_event_20261110/posthoc_receiver.py": "8ac7b3cc57751a825dacc8bfe0ea7731cffd0360d107f67282954814e73f0f14",
+    "results/natural_native_20261110/DEV_LOCATION_MODEL.json": "3d0c31904e354b724c4672bfd6b5ce174ae6ba802c43a8a2c45a38adea140cb0"
+  },
+  "original_runner_sha256": {
+    "scripts/alfworld_official_return_20261118/public_receiver.py": "2a2a71d89ef3bc1a63f4be215cdece290ccc8c618600e19870c9d1dbe4bc6e36",
+    "scripts/alfworld_newroom_timing_20261118/receiver.py": "896497282eb63c8380c1a3b5f08a98672f7819b46397144e0733ff6abec537b9"
+  },
+  "files": {
+    "actors.py": {
+      "source": "scripts/natural_native_20261110/actors.py",
+      "sha256": "0dc3fbdbbacd25fb6115fd636256c806f5e9304ff6a27ae6c579a6914207c501",
+      "fragments": {
+        "goal": {
+          "source_lines": [
+            7,
+            21
+          ],
+          "original_sha256": "1f84c70f0590d26f65ae1391f1106ca8d818e5ca01cf04c1d2b2e798e49c9d7e",
+          "portable_sha256": "1f84c70f0590d26f65ae1391f1106ca8d818e5ca01cf04c1d2b2e798e49c9d7e"
+        },
+        "replay": {
+          "source_lines": [
+            23,
+            45
+          ],
+          "original_sha256": "58f9129974dda9a2462ac2e954d8b405da52ed3cac6615ce889d4ffa56c7434d",
+          "portable_sha256": "58f9129974dda9a2462ac2e954d8b405da52ed3cac6615ce889d4ffa56c7434d"
+        },
+        "Ordinary": {
+          "source_lines": [
+            47,
+            81
+          ],
+          "original_sha256": "7b7e6ddc32ac6505421600cc78c58365836589fa23101ba32c534d2fe0bb1cb7",
+          "portable_sha256": "7b7e6ddc32ac6505421600cc78c58365836589fa23101ba32c534d2fe0bb1cb7"
+        }
+      }
+    },
+    "search_receiver.py": {
+      "source": "scripts/natural_native_20261110/search_receiver.py",
+      "sha256": "cf6c4c6d8a0839b9f274ce1f73253c66169c222194bd14d018d3e9107c5fb1e5",
+      "fragments": {
+        "kind": {
+          "source_lines": [
+            21,
+            22
+          ],
+          "original_sha256": "8f4ab670580ddea9c62dafdf52beeb829a6392fa0d311edd65031d30ee16ccb7",
+          "portable_sha256": "8f4ab670580ddea9c62dafdf52beeb829a6392fa0d311edd65031d30ee16ccb7"
+        },
+        "estimates": {
+          "source_lines": [
+            72,
+            81
+          ],
+          "original_sha256": "73d36ed7e2ecdfd745f7d0e2b38cc714a9e1c12cd7926f3b40b386096db0774f",
+          "portable_sha256": "73d36ed7e2ecdfd745f7d0e2b38cc714a9e1c12cd7926f3b40b386096db0774f"
+        },
+        "route_action": {
+          "source_lines": [
+            84,
+            99
+          ],
+          "original_sha256": "704dc10bca5f46720d04ec479dd329247dd33d515d6a6f7b154ff9ae01e97bfa",
+          "portable_sha256": "704dc10bca5f46720d04ec479dd329247dd33d515d6a6f7b154ff9ae01e97bfa"
+        }
+      }
+    },
+    "rollout.py": {
+      "source": "scripts/natural_event_20261110/rollout.py",
+      "sha256": "4511f580879b5cf2fb2c7ccd3dc3414b3e06711e198e4dc0fc3eb242545be1ea",
+      "fragments": {
+        "strong": {
+          "source_lines": [
+            10,
+            13
+          ],
+          "original_sha256": "43d592fa09d11db77a8dd2fb76db2eb8241541c539c4a2f27d2377a996c23668",
+          "portable_sha256": "34b965c119a544c37f0b4f38c7165cf3fb9e4abfd1d7a0091469ecad7b27342f"
+        }
+      }
+    },
+    "posthoc_receiver.py": {
+      "source": "scripts/natural_event_20261110/posthoc_receiver.py",
+      "sha256": "54b03756db3825b1132a0a5cfbd868670ac615212e15fa32510a4637c2233421",
+      "fragments": {
+        "repair": {
+          "source_lines": [
+            11,
+            34
+          ],
+          "original_sha256": "4c6e652420438e2c820fb1100724b634f5150e09115050f01d8663bd826de2cb",
+          "portable_sha256": "4c6e652420438e2c820fb1100724b634f5150e09115050f01d8663bd826de2cb"
+        }
+      }
+    },
+    "public_binding.py": {
+      "source": "scripts/natural_native_20261110/public_binding.py",
+      "sha256": "4d88bc6d1b3c8133d2a414fe1da45a22ee66bec739cd117cedb8351029a55f95",
+      "byte_identical": true
+    },
+    "DEV_LOCATION_MODEL.json": {
+      "source": "results/natural_native_20261110/DEV_LOCATION_MODEL.json",
+      "sha256": "3d0c31904e354b724c4672bfd6b5ce174ae6ba802c43a8a2c45a38adea140cb0",
+      "byte_identical": true
+    }
+  }
+}

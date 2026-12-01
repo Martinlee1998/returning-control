@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+type: software
+title: "Returning Control After Expert Consultation in Sequential Language Tasks"
+authors:
+  - family-names: Li
+    given-names: Yanqi
+preferred-citation:
+  type: article
+  title: "Returning Control After Expert Consultation in Sequential Language Tasks"
+  authors:
+    - family-names: Li
+      given-names: Yanqi

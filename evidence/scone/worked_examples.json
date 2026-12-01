@@ -1,0 +1,136 @@
+[
+  {
+    "task": "train-1758",
+    "domain": "scene",
+    "seed": 181119,
+    "block": "scene/block-0476",
+    "fourth": {
+      "instruction": "blue shirt takes it back",
+      "cpu": "Transfer the hat from person at position 6 to person at position 7",
+      "alternative": "Swap people at positions 6 and 7 retaining clothes",
+      "risk": 7.315882778971734e-07
+    },
+    "expert_changed_fourth_action": true,
+    "fifth_on_listener_successor": "cpu4",
+    "fifth_on_consulted_successor": "paid4",
+    "fifth": {
+      "cpu4": {
+        "instruction": "the orange shirt wearer takes it again",
+        "cpu": "Swap people at positions 6 and 7 retaining clothes",
+        "alternative": "Transfer the hat from person at position 7 to person at position 6",
+        "risk": 0.14893570023639882,
+        "candidate_state_hits": [
+          [
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "second_minus_first_instruction_score": 0.5295263017926898
+      },
+      "paid4": {
+        "instruction": "the orange shirt wearer takes it again",
+        "cpu": "Transfer the hat from person at position 7 to person at position 6",
+        "alternative": "Swap people at positions 7 and 6 retaining clothes",
+        "risk": 0.11974637638540955,
+        "candidate_state_hits": [
+          [
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            false,
+            true
+          ]
+        ],
+        "second_minus_first_instruction_score": 0.2384373801095145
+      }
+    }
+  },
+  {
+    "task": "train-4440",
+    "domain": "tangram",
+    "seed": 181120,
+    "block": "tangram/block-0098",
+    "fourth": {
+      "instruction": "remove the first figure",
+      "cpu": "('remove', 1, 0)",
+      "alternative": "('remove', 5, 0)",
+      "risk": 0.00018540074708719065
+    },
+    "expert_changed_fourth_action": false,
+    "fifth_on_listener_successor": "cpu4",
+    "fifth_on_consulted_successor": "cpu4",
+    "fifth": {
+      "cpu4": {
+        "instruction": "put it back in front of the last figure",
+        "cpu": "('insert', 1, 'C')",
+        "alternative": "('insert', 4, 'C')",
+        "risk": 0.027225377421163363,
+        "candidate_state_hits": [
+          [
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "second_minus_first_instruction_score": 0.4728660583496094
+      }
+    },
+    "observed_shape_orders": {
+      "before_fourth": [
+        "C",
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "after_fourth": [
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "fifth_candidate_states": [
+        [
+          "C",
+          "A",
+          "D",
+          "E",
+          "B"
+        ],
+        [
+          "A",
+          "D",
+          "E",
+          "C",
+          "B"
+        ]
+      ]
+    }
+  }
+]

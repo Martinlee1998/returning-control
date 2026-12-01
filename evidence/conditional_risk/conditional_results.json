@@ -1,0 +1,2021 @@
+{
+  "protocol": "Frozen conditional_risk_protocol.md; no native labels modified",
+  "repetitions": 10000,
+  "alpha": 0.005,
+  "outputs": {
+    "original_734_734/181119/raw/marginal/permanent": {
+      "fixed": {
+        "n_success_cal": 208,
+        "rank": 3,
+        "cutoff_node_rank": 826,
+        "calibration_calls": 1460,
+        "deployment_calls": 924,
+        "deployment_wins": 246,
+        "deployment_reference": 239,
+        "misses": 1,
+        "rescues": 8,
+        "full_calls": 3852,
+        "full_wins": 2650
+      },
+      "mean": {
+        "n_success_cal": 223.3919,
+        "rank": 3.0,
+        "cutoff_node_rank": 1148.5475,
+        "calibration_calls": 1462.5099,
+        "deployment_calls": 787.3557,
+        "deployment_wins": 228.9341,
+        "deployment_reference": 223.6081,
+        "misses": 3.0087,
+        "rescues": 8.3347,
+        "full_calls": 3717.8656,
+        "full_wins": 2648.326
+      },
+      "rank_frequencies": {
+        "3": 10000
+      },
+      "n_s_min_max": [
+        190,
+        260
+      ],
+      "conditional_realized_miss_fraction_mean": 0.013437031180613382,
+      "conditional_realized_fraction_exceeds_alpha": 0.6886
+    },
+    "original_734_734/181119/raw/marginal/reentry": {
+      "fixed": {
+        "n_success_cal": 208,
+        "rank": 3,
+        "cutoff_node_rank": 2055,
+        "calibration_calls": 1480,
+        "deployment_calls": 448,
+        "deployment_wins": 251,
+        "deployment_reference": 239,
+        "misses": 1,
+        "rescues": 13,
+        "full_calls": 3396,
+        "full_wins": 2655
+      },
+      "mean": {
+        "n_success_cal": 223.3919,
+        "rank": 3.0,
+        "cutoff_node_rank": 2072.0082,
+        "calibration_calls": 1481.9705,
+        "deployment_calls": 464.2951,
+        "deployment_wins": 232.5759,
+        "deployment_reference": 223.6081,
+        "misses": 3.013,
+        "rescues": 11.9808,
+        "full_calls": 3414.2656,
+        "full_wins": 2651.9678
+      },
+      "rank_frequencies": {
+        "3": 10000
+      },
+      "n_s_min_max": [
+        190,
+        260
+      ],
+      "conditional_realized_miss_fraction_mean": 0.013450728777324684,
+      "conditional_realized_fraction_exceeds_alpha": 0.6827
+    },
+    "original_734_734/181119/raw/conditional/permanent": {
+      "fixed": {
+        "n_success_cal": 208,
+        "rank": 1,
+        "cutoff_node_rank": 528,
+        "calibration_calls": 1460,
+        "deployment_calls": 1092,
+        "deployment_wins": 244,
+        "deployment_reference": 239,
+        "misses": 0,
+        "rescues": 5,
+        "full_calls": 4020,
+        "full_wins": 2648
+      },
+      "mean": {
+        "n_success_cal": 223.3919,
+        "rank": 0.9977,
+        "cutoff_node_rank": 639.1537,
+        "calibration_calls": 1462.5099,
+        "deployment_calls": 1057.5445,
+        "deployment_wins": 226.6244,
+        "deployment_reference": 223.6081,
+        "misses": 0.974,
+        "rescues": 3.9903,
+        "full_calls": 3988.0544,
+        "full_wins": 2646.0163
+      },
+      "rank_frequencies": {
+        "0": 23,
+        "1": 9977
+      },
+      "n_s_min_max": [
+        190,
+        260
+      ],
+      "conditional_realized_miss_fraction_mean": 0.004354203324608906,
+      "conditional_realized_fraction_exceeds_alpha": 0.2457
+    },
+    "original_734_734/181119/raw/conditional/reentry": {
+      "fixed": {
+        "n_success_cal": 208,
+        "rank": 1,
+        "cutoff_node_rank": 848,
+        "calibration_calls": 1480,
+        "deployment_calls": 1020,
+        "deployment_wins": 247,
+        "deployment_reference": 239,
+        "misses": 0,
+        "rescues": 8,
+        "full_calls": 3968,
+        "full_wins": 2651
+      },
+      "mean": {
+        "n_success_cal": 223.3919,
+        "rank": 0.9977,
+        "cutoff_node_rank": 1234.1453,
+        "calibration_calls": 1481.9705,
+        "deployment_calls": 868.5927,
+        "deployment_wins": 230.7465,
+        "deployment_reference": 223.6081,
+        "misses": 1.0072,
+        "rescues": 8.1456,
+        "full_calls": 3818.5632,
+        "full_wins": 2650.1384
+      },
+      "rank_frequencies": {
+        "0": 23,
+        "1": 9977
+      },
+      "n_s_min_max": [
+        190,
+        260
+      ],
+      "conditional_realized_miss_fraction_mean": 0.004503179658889003,
+      "conditional_realized_fraction_exceeds_alpha": 0.25
+    },
+    "original_734_734/181120/raw/marginal/permanent": {
+      "fixed": {
+        "n_success_cal": 229,
+        "rank": 3,
+        "cutoff_node_rank": 584,
+        "calibration_calls": 1454,
+        "deployment_calls": 1081,
+        "deployment_wins": 232,
+        "deployment_reference": 229,
+        "misses": 2,
+        "rescues": 5,
+        "full_calls": 4003,
+        "full_wins": 2676
+      },
+      "mean": {
+        "n_success_cal": 228.9184,
+        "rank": 3.0,
+        "cutoff_node_rank": 630.5398,
+        "calibration_calls": 1459.0468,
+        "deployment_calls": 1067.0886,
+        "deployment_wins": 229.145,
+        "deployment_reference": 229.0816,
+        "misses": 3.0185,
+        "rescues": 3.0819,
+        "full_calls": 3994.1354,
+        "full_wins": 2673.0634
+      },
+      "rank_frequencies": {
+        "3": 10000
+      },
+      "n_s_min_max": [
+        195,
+        269
+      ],
+      "conditional_realized_miss_fraction_mean": 0.013152952507191668,
+      "conditional_realized_fraction_exceeds_alpha": 0.6893
+    },
+    "original_734_734/181120/raw/marginal/reentry": {
+      "fixed": {
+        "n_success_cal": 229,
+        "rank": 3,
+        "cutoff_node_rank": 1984,
+        "calibration_calls": 1476,
+        "deployment_calls": 473,
+        "deployment_wins": 236,
+        "deployment_reference": 229,
+        "misses": 4,
+        "rescues": 11,
+        "full_calls": 3417,
+        "full_wins": 2680
+      },
+      "mean": {
+        "n_success_cal": 228.9184,
+        "rank": 3.0,
+        "cutoff_node_rank": 1845.5658,
+        "calibration_calls": 1484.5692,
+        "deployment_calls": 572.1514,
+        "deployment_wins": 236.6579,
+        "deployment_reference": 229.0816,
+        "misses": 2.9958,
+        "rescues": 10.5721,
+        "full_calls": 3524.7206,
+        "full_wins": 2680.5763
+      },
+      "rank_frequencies": {
+        "3": 10000
+      },
+      "n_s_min_max": [
+        195,
+        269
+      ],
+      "conditional_realized_miss_fraction_mean": 0.013053576172775059,
+      "conditional_realized_fraction_exceeds_alpha": 0.687
+    },
+    "original_734_734/181120/raw/conditional/permanent": {
+      "fixed": {
+        "n_success_cal": 229,
+        "rank": 1,
+        "cutoff_node_rank": 84,
+        "calibration_calls": 1454,
+        "deployment_calls": 1414,
+        "deployment_wins": 229,
+        "deployment_reference": 229,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 4336,
+        "full_wins": 2673
+      },
+      "mean": {
+        "n_success_cal": 228.9184,
+        "rank": 0.9997,
+        "cutoff_node_rank": 172.2161,
+        "calibration_calls": 1459.0468,
+        "deployment_calls": 1349.5305,
+        "deployment_wins": 228.4281,
+        "deployment_reference": 229.0816,
+        "misses": 1.0183,
+        "rescues": 0.3648,
+        "full_calls": 4276.5773,
+        "full_wins": 2672.3465
+      },
+      "rank_frequencies": {
+        "0": 3,
+        "1": 9997
+      },
+      "n_s_min_max": [
+        195,
+        269
+      ],
+      "conditional_realized_miss_fraction_mean": 0.004439261141787517,
+      "conditional_realized_fraction_exceeds_alpha": 0.2547
+    },
+    "original_734_734/181120/raw/conditional/reentry": {
+      "fixed": {
+        "n_success_cal": 229,
+        "rank": 1,
+        "cutoff_node_rank": 1264,
+        "calibration_calls": 1476,
+        "deployment_calls": 826,
+        "deployment_wins": 233,
+        "deployment_reference": 229,
+        "misses": 2,
+        "rescues": 6,
+        "full_calls": 3770,
+        "full_wins": 2677
+      },
+      "mean": {
+        "n_success_cal": 228.9184,
+        "rank": 0.9997,
+        "cutoff_node_rank": 1051.2825,
+        "calibration_calls": 1484.5692,
+        "deployment_calls": 956.9949,
+        "deployment_wins": 233.4991,
+        "deployment_reference": 229.0816,
+        "misses": 1.0036,
+        "rescues": 5.4211,
+        "full_calls": 3909.5641,
+        "full_wins": 2677.4175
+      },
+      "rank_frequencies": {
+        "0": 3,
+        "1": 9997
+      },
+      "n_s_min_max": [
+        195,
+        269
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0043770947348381615,
+      "conditional_realized_fraction_exceeds_alpha": 0.2522
+    },
+    "train334_cal400_target734/181119/raw/marginal/permanent": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 2,
+        "cutoff_node_rank": 794,
+        "calibration_calls": 795,
+        "deployment_calls": 838,
+        "deployment_wins": 247,
+        "deployment_reference": 239,
+        "misses": 1,
+        "rescues": 9,
+        "full_calls": 4570,
+        "full_wins": 2651
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 2.0,
+        "cutoff_node_rank": 215822.9909,
+        "calibration_calls": 797.1958,
+        "deployment_calls": 669.2628,
+        "deployment_wins": 237.8036,
+        "deployment_reference": 231.7281,
+        "misses": 3.6913,
+        "rescues": 9.7668,
+        "full_calls": 4403.4586,
+        "full_wins": 2649.0755
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.015896530681588632,
+      "conditional_realized_fraction_exceeds_alpha": 0.7183
+    },
+    "train334_cal400_target734/181119/raw/marginal/reentry": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 2,
+        "cutoff_node_rank": 1605,
+        "calibration_calls": 804,
+        "deployment_calls": 435,
+        "deployment_wins": 251,
+        "deployment_reference": 239,
+        "misses": 1,
+        "rescues": 13,
+        "full_calls": 4176,
+        "full_wins": 2655
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 2.0,
+        "cutoff_node_rank": 216418.5765,
+        "calibration_calls": 807.0927,
+        "deployment_calls": 420.6266,
+        "deployment_wins": 240.4902,
+        "deployment_reference": 231.7281,
+        "misses": 3.6486,
+        "rescues": 12.4107,
+        "full_calls": 4164.7193,
+        "full_wins": 2651.7621
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.015711940486385256,
+      "conditional_realized_fraction_exceeds_alpha": 0.7115
+    },
+    "train334_cal400_target734/181119/raw/conditional/permanent": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 795,
+        "deployment_calls": 1465,
+        "deployment_wins": 239,
+        "deployment_reference": 239,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5197,
+        "full_wins": 2643
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 797.1958,
+        "deployment_calls": 1462.8042,
+        "deployment_wins": 231.7281,
+        "deployment_reference": 231.7281,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5197.0,
+        "full_wins": 2643.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181119/raw/conditional/reentry": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 804,
+        "deployment_calls": 1465,
+        "deployment_wins": 239,
+        "deployment_reference": 239,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5206,
+        "full_wins": 2643
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 807.0927,
+        "deployment_calls": 1462.8042,
+        "deployment_wins": 231.7281,
+        "deployment_reference": 231.7281,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5206.8969,
+        "full_wins": 2643.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181119/failure/marginal/permanent": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 2,
+        "cutoff_node_rank": 635,
+        "calibration_calls": 795,
+        "deployment_calls": 992,
+        "deployment_wins": 247,
+        "deployment_reference": 239,
+        "misses": 1,
+        "rescues": 9,
+        "full_calls": 4724,
+        "full_wins": 2651
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 2.0,
+        "cutoff_node_rank": 215510.0515,
+        "calibration_calls": 797.1958,
+        "deployment_calls": 905.7759,
+        "deployment_wins": 238.2659,
+        "deployment_reference": 231.7281,
+        "misses": 3.6402,
+        "rescues": 10.178,
+        "full_calls": 4639.9717,
+        "full_wins": 2649.5378
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0156757873089878,
+      "conditional_realized_fraction_exceeds_alpha": 0.7129
+    },
+    "train334_cal400_target734/181119/failure/marginal/reentry": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 2,
+        "cutoff_node_rank": 1131,
+        "calibration_calls": 808,
+        "deployment_calls": 742,
+        "deployment_wins": 250,
+        "deployment_reference": 239,
+        "misses": 3,
+        "rescues": 14,
+        "full_calls": 4487,
+        "full_wins": 2654
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 2.0,
+        "cutoff_node_rank": 215822.9333,
+        "calibration_calls": 810.2383,
+        "deployment_calls": 788.4871,
+        "deployment_wins": 239.2418,
+        "deployment_reference": 231.7281,
+        "misses": 3.6859,
+        "rescues": 11.1996,
+        "full_calls": 4535.7254,
+        "full_wins": 2650.5137
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.015869347111101745,
+      "conditional_realized_fraction_exceeds_alpha": 0.7171
+    },
+    "train334_cal400_target734/181119/failure/conditional/permanent": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 795,
+        "deployment_calls": 1465,
+        "deployment_wins": 239,
+        "deployment_reference": 239,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5197,
+        "full_wins": 2643
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 797.1958,
+        "deployment_calls": 1462.8042,
+        "deployment_wins": 231.7281,
+        "deployment_reference": 231.7281,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5197.0,
+        "full_wins": 2643.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181119/failure/conditional/reentry": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 808,
+        "deployment_calls": 1465,
+        "deployment_wins": 239,
+        "deployment_reference": 239,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5210,
+        "full_wins": 2643
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 810.2383,
+        "deployment_calls": 1462.8042,
+        "deployment_wins": 231.7281,
+        "deployment_reference": 231.7281,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5210.0425,
+        "full_wins": 2643.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181119/rescue/marginal/permanent": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 2,
+        "cutoff_node_rank": 714,
+        "calibration_calls": 795,
+        "deployment_calls": 956,
+        "deployment_wins": 241,
+        "deployment_reference": 239,
+        "misses": 0,
+        "rescues": 2,
+        "full_calls": 4688,
+        "full_wins": 2645
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 2.0,
+        "cutoff_node_rank": 215832.126,
+        "calibration_calls": 797.1958,
+        "deployment_calls": 707.0674,
+        "deployment_wins": 234.9713,
+        "deployment_reference": 231.7281,
+        "misses": 3.6381,
+        "rescues": 6.8813,
+        "full_calls": 4441.2632,
+        "full_wins": 2646.2432
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.01566946332100508,
+      "conditional_realized_fraction_exceeds_alpha": 0.7145
+    },
+    "train334_cal400_target734/181119/rescue/marginal/reentry": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 2,
+        "cutoff_node_rank": 1040,
+        "calibration_calls": 802,
+        "deployment_calls": 823,
+        "deployment_wins": 242,
+        "deployment_reference": 239,
+        "misses": 1,
+        "rescues": 4,
+        "full_calls": 4562,
+        "full_wins": 2646
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 2.0,
+        "cutoff_node_rank": 216134.0388,
+        "calibration_calls": 802.8335,
+        "deployment_calls": 602.7963,
+        "deployment_wins": 236.07,
+        "deployment_reference": 231.7281,
+        "misses": 3.6552,
+        "rescues": 7.9971,
+        "full_calls": 4342.6298,
+        "full_wins": 2647.3419
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.015745690121974236,
+      "conditional_realized_fraction_exceeds_alpha": 0.7112
+    },
+    "train334_cal400_target734/181119/rescue/conditional/permanent": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 795,
+        "deployment_calls": 1465,
+        "deployment_wins": 239,
+        "deployment_reference": 239,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5197,
+        "full_wins": 2643
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 797.1958,
+        "deployment_calls": 1462.8042,
+        "deployment_wins": 231.7281,
+        "deployment_reference": 231.7281,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5197.0,
+        "full_wins": 2643.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181119/rescue/conditional/reentry": {
+      "fixed": {
+        "n_success_cal": 119,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 802,
+        "deployment_calls": 1465,
+        "deployment_wins": 239,
+        "deployment_reference": 239,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5204,
+        "full_wins": 2643
+      },
+      "mean": {
+        "n_success_cal": 126.2719,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 802.8335,
+        "deployment_calls": 1462.8042,
+        "deployment_wins": 231.7281,
+        "deployment_reference": 231.7281,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5202.6377,
+        "full_wins": 2643.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        101,
+        154
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181120/raw/marginal/permanent": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 2,
+        "cutoff_node_rank": 633,
+        "calibration_calls": 792,
+        "deployment_calls": 928,
+        "deployment_wins": 231,
+        "deployment_reference": 229,
+        "misses": 3,
+        "rescues": 5,
+        "full_calls": 4662,
+        "full_wins": 2675
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 2.0,
+        "cutoff_node_rank": 430143.158,
+        "calibration_calls": 795.7683,
+        "deployment_calls": 951.1566,
+        "deployment_wins": 233.9902,
+        "deployment_reference": 232.4327,
+        "misses": 3.6843,
+        "rescues": 5.2418,
+        "full_calls": 4688.9249,
+        "full_wins": 2674.5575
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.015823920577552497,
+      "conditional_realized_fraction_exceeds_alpha": 0.7154
+    },
+    "train334_cal400_target734/181120/raw/marginal/reentry": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 2,
+        "cutoff_node_rank": 1510,
+        "calibration_calls": 805,
+        "deployment_calls": 501,
+        "deployment_wins": 236,
+        "deployment_reference": 229,
+        "misses": 4,
+        "rescues": 11,
+        "full_calls": 4248,
+        "full_wins": 2680
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 2.0,
+        "cutoff_node_rank": 430870.3174,
+        "calibration_calls": 810.6007,
+        "deployment_calls": 606.1804,
+        "deployment_wins": 239.4519,
+        "deployment_reference": 232.4327,
+        "misses": 3.6875,
+        "rescues": 10.7067,
+        "full_calls": 4358.7811,
+        "full_wins": 2680.0192
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.015833829392186423,
+      "conditional_realized_fraction_exceeds_alpha": 0.7147
+    },
+    "train334_cal400_target734/181120/raw/conditional/permanent": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 792,
+        "deployment_calls": 1464,
+        "deployment_wins": 229,
+        "deployment_reference": 229,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5198,
+        "full_wins": 2673
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 795.7683,
+        "deployment_calls": 1460.2317,
+        "deployment_wins": 232.4327,
+        "deployment_reference": 232.4327,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5198.0,
+        "full_wins": 2673.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181120/raw/conditional/reentry": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 805,
+        "deployment_calls": 1464,
+        "deployment_wins": 229,
+        "deployment_reference": 229,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5211,
+        "full_wins": 2673
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 810.6007,
+        "deployment_calls": 1460.2317,
+        "deployment_wins": 232.4327,
+        "deployment_reference": 232.4327,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5212.8324,
+        "full_wins": 2673.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181120/failure/marginal/permanent": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 2,
+        "cutoff_node_rank": 384,
+        "calibration_calls": 792,
+        "deployment_calls": 1126,
+        "deployment_wins": 234,
+        "deployment_reference": 229,
+        "misses": 2,
+        "rescues": 7,
+        "full_calls": 4860,
+        "full_wins": 2678
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 2.0,
+        "cutoff_node_rank": 430050.9502,
+        "calibration_calls": 795.7683,
+        "deployment_calls": 1037.5748,
+        "deployment_wins": 236.535,
+        "deployment_reference": 232.4327,
+        "misses": 3.6985,
+        "rescues": 7.8008,
+        "full_calls": 4775.3431,
+        "full_wins": 2677.1023
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.015884886331707163,
+      "conditional_realized_fraction_exceeds_alpha": 0.718
+    },
+    "train334_cal400_target734/181120/failure/marginal/reentry": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 2,
+        "cutoff_node_rank": 968,
+        "calibration_calls": 810,
+        "deployment_calls": 845,
+        "deployment_wins": 236,
+        "deployment_reference": 229,
+        "misses": 2,
+        "rescues": 9,
+        "full_calls": 4597,
+        "full_wins": 2680
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 2.0,
+        "cutoff_node_rank": 430456.661,
+        "calibration_calls": 814.1293,
+        "deployment_calls": 860.2285,
+        "deployment_wins": 238.1895,
+        "deployment_reference": 232.4327,
+        "misses": 3.6691,
+        "rescues": 9.4259,
+        "full_calls": 4616.3578,
+        "full_wins": 2678.7568
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.01575215568509614,
+      "conditional_realized_fraction_exceeds_alpha": 0.7135
+    },
+    "train334_cal400_target734/181120/failure/conditional/permanent": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 792,
+        "deployment_calls": 1464,
+        "deployment_wins": 229,
+        "deployment_reference": 229,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5198,
+        "full_wins": 2673
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 795.7683,
+        "deployment_calls": 1460.2317,
+        "deployment_wins": 232.4327,
+        "deployment_reference": 232.4327,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5198.0,
+        "full_wins": 2673.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181120/failure/conditional/reentry": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 810,
+        "deployment_calls": 1464,
+        "deployment_wins": 229,
+        "deployment_reference": 229,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5216,
+        "full_wins": 2673
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 814.1293,
+        "deployment_calls": 1460.2317,
+        "deployment_wins": 232.4327,
+        "deployment_reference": 232.4327,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5216.361,
+        "full_wins": 2673.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181120/rescue/marginal/permanent": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 2,
+        "cutoff_node_rank": 671,
+        "calibration_calls": 792,
+        "deployment_calls": 987,
+        "deployment_wins": 231,
+        "deployment_reference": 229,
+        "misses": 4,
+        "rescues": 6,
+        "full_calls": 4721,
+        "full_wins": 2675
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 2.0,
+        "cutoff_node_rank": 430052.8109,
+        "calibration_calls": 795.7683,
+        "deployment_calls": 1082.3218,
+        "deployment_wins": 234.5099,
+        "deployment_reference": 232.4327,
+        "misses": 3.666,
+        "rescues": 5.7432,
+        "full_calls": 4820.0901,
+        "full_wins": 2675.0772
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.015748812893921573,
+      "conditional_realized_fraction_exceeds_alpha": 0.718
+    },
+    "train334_cal400_target734/181120/rescue/marginal/reentry": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 2,
+        "cutoff_node_rank": 972,
+        "calibration_calls": 807,
+        "deployment_calls": 854,
+        "deployment_wins": 229,
+        "deployment_reference": 229,
+        "misses": 5,
+        "rescues": 5,
+        "full_calls": 4603,
+        "full_wins": 2673
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 2.0,
+        "cutoff_node_rank": 430368.2606,
+        "calibration_calls": 808.831,
+        "deployment_calls": 921.3948,
+        "deployment_wins": 235.7519,
+        "deployment_reference": 232.4327,
+        "misses": 3.7051,
+        "rescues": 7.0243,
+        "full_calls": 4672.2258,
+        "full_wins": 2676.3192
+      },
+      "rank_frequencies": {
+        "2": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.015913345039469607,
+      "conditional_realized_fraction_exceeds_alpha": 0.718
+    },
+    "train334_cal400_target734/181120/rescue/conditional/permanent": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 792,
+        "deployment_calls": 1464,
+        "deployment_wins": 229,
+        "deployment_reference": 229,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5198,
+        "full_wins": 2673
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 795.7683,
+        "deployment_calls": 1460.2317,
+        "deployment_wins": 232.4327,
+        "deployment_reference": 232.4327,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5198.0,
+        "full_wins": 2673.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    },
+    "train334_cal400_target734/181120/rescue/conditional/reentry": {
+      "fixed": {
+        "n_success_cal": 130,
+        "rank": 0,
+        "cutoff_node_rank": -1,
+        "calibration_calls": 807,
+        "deployment_calls": 1464,
+        "deployment_wins": 229,
+        "deployment_reference": 229,
+        "misses": 0,
+        "rescues": 0,
+        "full_calls": 5213,
+        "full_wins": 2673
+      },
+      "mean": {
+        "n_success_cal": 126.5673,
+        "rank": 0.0,
+        "cutoff_node_rank": -1.0,
+        "calibration_calls": 808.831,
+        "deployment_calls": 1460.2317,
+        "deployment_wins": 232.4327,
+        "deployment_reference": 232.4327,
+        "misses": 0.0,
+        "rescues": 0.0,
+        "full_calls": 5211.0627,
+        "full_wins": 2673.0
+      },
+      "rank_frequencies": {
+        "0": 10000
+      },
+      "n_s_min_max": [
+        92,
+        156
+      ],
+      "conditional_realized_miss_fraction_mean": 0.0,
+      "conditional_realized_fraction_exceeds_alpha": 0.0
+    }
+  },
+  "patterns": {
+    "181119/risk/alchemy": {
+      "n": 376,
+      "order_none_four_five_both": {
+        "0000": 254,
+        "0001": 0,
+        "0010": 0,
+        "0011": 1,
+        "0100": 0,
+        "0101": 3,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 7,
+        "1011": 0,
+        "1100": 4,
+        "1101": 0,
+        "1110": 0,
+        "1111": 107
+      },
+      "ordering_violation": 0
+    },
+    "181119/risk/scene": {
+      "n": 560,
+      "order_none_four_five_both": {
+        "0000": 424,
+        "0001": 1,
+        "0010": 2,
+        "0011": 9,
+        "0100": 0,
+        "0101": 7,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 2,
+        "1011": 0,
+        "1100": 2,
+        "1101": 0,
+        "1110": 0,
+        "1111": 113
+      },
+      "ordering_violation": 0
+    },
+    "181119/risk/tangram": {
+      "n": 532,
+      "order_none_four_five_both": {
+        "0000": 312,
+        "0001": 0,
+        "0010": 0,
+        "0011": 6,
+        "0100": 0,
+        "0101": 7,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 4,
+        "1011": 0,
+        "1100": 10,
+        "1101": 0,
+        "1110": 0,
+        "1111": 193
+      },
+      "ordering_violation": 0
+    },
+    "181119/risk/pooled": {
+      "n": 1468,
+      "order_none_four_five_both": {
+        "0000": 990,
+        "0001": 1,
+        "0010": 2,
+        "0011": 16,
+        "0100": 0,
+        "0101": 17,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 13,
+        "1011": 0,
+        "1100": 16,
+        "1101": 0,
+        "1110": 0,
+        "1111": 413
+      },
+      "ordering_violation": 0
+    },
+    "181119/uniform/alchemy": {
+      "n": 376,
+      "order_none_four_five_both": {
+        "0000": 194,
+        "0001": 0,
+        "0010": 0,
+        "0011": 5,
+        "0100": 0,
+        "0101": 5,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 5,
+        "1011": 0,
+        "1100": 7,
+        "1101": 0,
+        "1110": 0,
+        "1111": 160
+      },
+      "ordering_violation": 0
+    },
+    "181119/uniform/scene": {
+      "n": 560,
+      "order_none_four_five_both": {
+        "0000": 337,
+        "0001": 1,
+        "0010": 0,
+        "0011": 4,
+        "0100": 0,
+        "0101": 9,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 1,
+        "1011": 0,
+        "1100": 2,
+        "1101": 0,
+        "1110": 0,
+        "1111": 206
+      },
+      "ordering_violation": 0
+    },
+    "181119/uniform/tangram": {
+      "n": 532,
+      "order_none_four_five_both": {
+        "0000": 234,
+        "0001": 0,
+        "0010": 0,
+        "0011": 5,
+        "0100": 0,
+        "0101": 6,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 11,
+        "1011": 0,
+        "1100": 10,
+        "1101": 0,
+        "1110": 0,
+        "1111": 266
+      },
+      "ordering_violation": 0
+    },
+    "181119/uniform/pooled": {
+      "n": 1468,
+      "order_none_four_five_both": {
+        "0000": 765,
+        "0001": 1,
+        "0010": 0,
+        "0011": 14,
+        "0100": 0,
+        "0101": 20,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 17,
+        "1011": 0,
+        "1100": 19,
+        "1101": 0,
+        "1110": 0,
+        "1111": 632
+      },
+      "ordering_violation": 0
+    },
+    "181120/risk/alchemy": {
+      "n": 376,
+      "order_none_four_five_both": {
+        "0000": 249,
+        "0001": 0,
+        "0010": 0,
+        "0011": 5,
+        "0100": 1,
+        "0101": 2,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 6,
+        "1011": 0,
+        "1100": 3,
+        "1101": 0,
+        "1110": 0,
+        "1111": 110
+      },
+      "ordering_violation": 0
+    },
+    "181120/risk/scene": {
+      "n": 560,
+      "order_none_four_five_both": {
+        "0000": 422,
+        "0001": 3,
+        "0010": 0,
+        "0011": 7,
+        "0100": 0,
+        "0101": 9,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 5,
+        "1011": 0,
+        "1100": 1,
+        "1101": 0,
+        "1110": 0,
+        "1111": 113
+      },
+      "ordering_violation": 0
+    },
+    "181120/risk/tangram": {
+      "n": 532,
+      "order_none_four_five_both": {
+        "0000": 309,
+        "0001": 0,
+        "0010": 0,
+        "0011": 6,
+        "0100": 0,
+        "0101": 2,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 4,
+        "1011": 0,
+        "1100": 10,
+        "1101": 0,
+        "1110": 0,
+        "1111": 201
+      },
+      "ordering_violation": 0
+    },
+    "181120/risk/pooled": {
+      "n": 1468,
+      "order_none_four_five_both": {
+        "0000": 980,
+        "0001": 3,
+        "0010": 0,
+        "0011": 18,
+        "0100": 1,
+        "0101": 13,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 15,
+        "1011": 0,
+        "1100": 14,
+        "1101": 0,
+        "1110": 0,
+        "1111": 424
+      },
+      "ordering_violation": 0
+    },
+    "181120/uniform/alchemy": {
+      "n": 376,
+      "order_none_four_five_both": {
+        "0000": 188,
+        "0001": 0,
+        "0010": 0,
+        "0011": 4,
+        "0100": 0,
+        "0101": 9,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 6,
+        "1011": 0,
+        "1100": 5,
+        "1101": 0,
+        "1110": 0,
+        "1111": 164
+      },
+      "ordering_violation": 0
+    },
+    "181120/uniform/scene": {
+      "n": 560,
+      "order_none_four_five_both": {
+        "0000": 342,
+        "0001": 1,
+        "0010": 0,
+        "0011": 8,
+        "0100": 0,
+        "0101": 7,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 5,
+        "1011": 0,
+        "1100": 2,
+        "1101": 0,
+        "1110": 0,
+        "1111": 195
+      },
+      "ordering_violation": 0
+    },
+    "181120/uniform/tangram": {
+      "n": 532,
+      "order_none_four_five_both": {
+        "0000": 232,
+        "0001": 0,
+        "0010": 1,
+        "0011": 6,
+        "0100": 0,
+        "0101": 4,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 9,
+        "1011": 0,
+        "1100": 6,
+        "1101": 0,
+        "1110": 0,
+        "1111": 274
+      },
+      "ordering_violation": 0
+    },
+    "181120/uniform/pooled": {
+      "n": 1468,
+      "order_none_four_five_both": {
+        "0000": 762,
+        "0001": 1,
+        "0010": 1,
+        "0011": 18,
+        "0100": 0,
+        "0101": 20,
+        "0110": 0,
+        "0111": 0,
+        "1000": 0,
+        "1001": 0,
+        "1010": 20,
+        "1011": 0,
+        "1100": 13,
+        "1101": 0,
+        "1110": 0,
+        "1111": 633
+      },
+      "ordering_violation": 0
+    }
+  },
+  "paired": {
+    "original_734_734/181119/raw/marginal": {
+      "fixed_calls_saved_wins_gained": [
+        456,
+        5
+      ],
+      "mean_calls_saved_wins_gained": [
+        303.6,
+        3.6418
+      ],
+      "mcse_calls_saved_wins_gained": [
+        1.5555204480772766,
+        0.028221426627512987
+      ],
+      "q10_median_q90": [
+        [
+          92.0,
+          0.0
+        ],
+        [
+          282.0,
+          4.0
+        ],
+        [
+          516.0,
+          7.0
+        ]
+      ]
+    },
+    "original_734_734/181119/raw/conditional": {
+      "fixed_calls_saved_wins_gained": [
+        52,
+        3
+      ],
+      "mean_calls_saved_wins_gained": [
+        169.4912,
+        4.1221
+      ],
+      "mcse_calls_saved_wins_gained": [
+        2.2368729271698173,
+        0.023685338471844238
+      ],
+      "q10_median_q90": [
+        [
+          -66.0,
+          1.0
+        ],
+        [
+          56.0,
+          4.0
+        ],
+        [
+          518.0,
+          8.0
+        ]
+      ]
+    },
+    "original_734_734/181120/raw/marginal": {
+      "fixed_calls_saved_wins_gained": [
+        586,
+        4
+      ],
+      "mean_calls_saved_wins_gained": [
+        469.4148,
+        7.5129
+      ],
+      "mcse_calls_saved_wins_gained": [
+        1.788653438262489,
+        0.027993601468412524
+      ],
+      "q10_median_q90": [
+        [
+          243.0,
+          4.0
+        ],
+        [
+          446.0,
+          8.0
+        ],
+        [
+          710.0,
+          11.0
+        ]
+      ]
+    },
+    "original_734_734/181120/raw/conditional": {
+      "fixed_calls_saved_wins_gained": [
+        566,
+        4
+      ],
+      "mean_calls_saved_wins_gained": [
+        367.0132,
+        5.071
+      ],
+      "mcse_calls_saved_wins_gained": [
+        1.8465680122644756,
+        0.0193249384300321
+      ],
+      "q10_median_q90": [
+        [
+          183.0,
+          3.0
+        ],
+        [
+          320.0,
+          5.0
+        ],
+        [
+          662.1000000000004,
+          7.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181119/raw/marginal": {
+      "fixed_calls_saved_wins_gained": [
+        394,
+        4
+      ],
+      "mean_calls_saved_wins_gained": [
+        238.7393,
+        2.6866
+      ],
+      "mcse_calls_saved_wins_gained": [
+        1.7181165868507307,
+        0.03179652726186633
+      ],
+      "q10_median_q90": [
+        [
+          5.0,
+          -2.0
+        ],
+        [
+          225.0,
+          3.0
+        ],
+        [
+          478.0,
+          6.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181119/raw/conditional": {
+      "fixed_calls_saved_wins_gained": [
+        -9,
+        0
+      ],
+      "mean_calls_saved_wins_gained": [
+        -9.8969,
+        0.0
+      ],
+      "mcse_calls_saved_wins_gained": [
+        0.02513503960652448,
+        0.0
+      ],
+      "q10_median_q90": [
+        [
+          -13.0,
+          0.0
+        ],
+        [
+          -10.0,
+          0.0
+        ],
+        [
+          -7.0,
+          0.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181119/failure/marginal": {
+      "fixed_calls_saved_wins_gained": [
+        237,
+        3
+      ],
+      "mean_calls_saved_wins_gained": [
+        104.2463,
+        0.9759
+      ],
+      "mcse_calls_saved_wins_gained": [
+        1.3440614546033105,
+        0.02011000647031314
+      ],
+      "q10_median_q90": [
+        [
+          -83.0,
+          -1.0
+        ],
+        [
+          104.0,
+          1.0
+        ],
+        [
+          257.0,
+          3.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181119/failure/conditional": {
+      "fixed_calls_saved_wins_gained": [
+        -13,
+        0
+      ],
+      "mean_calls_saved_wins_gained": [
+        -13.0425,
+        0.0
+      ],
+      "mcse_calls_saved_wins_gained": [
+        0.028517550737572183,
+        0.0
+      ],
+      "q10_median_q90": [
+        [
+          -17.0,
+          0.0
+        ],
+        [
+          -13.0,
+          0.0
+        ],
+        [
+          -9.0,
+          0.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181119/rescue/marginal": {
+      "fixed_calls_saved_wins_gained": [
+        126,
+        1
+      ],
+      "mean_calls_saved_wins_gained": [
+        98.6334,
+        1.0987
+      ],
+      "mcse_calls_saved_wins_gained": [
+        1.5409240036817204,
+        0.020210805987586997
+      ],
+      "q10_median_q90": [
+        [
+          -93.0,
+          -1.0
+        ],
+        [
+          96.0,
+          1.0
+        ],
+        [
+          321.0,
+          3.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181119/rescue/conditional": {
+      "fixed_calls_saved_wins_gained": [
+        -7,
+        0
+      ],
+      "mean_calls_saved_wins_gained": [
+        -5.6377,
+        0.0
+      ],
+      "mcse_calls_saved_wins_gained": [
+        0.019013153894135968,
+        0.0
+      ],
+      "q10_median_q90": [
+        [
+          -8.0,
+          0.0
+        ],
+        [
+          -6.0,
+          0.0
+        ],
+        [
+          -3.0,
+          0.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181120/raw/marginal": {
+      "fixed_calls_saved_wins_gained": [
+        414,
+        5
+      ],
+      "mean_calls_saved_wins_gained": [
+        330.1438,
+        5.4617
+      ],
+      "mcse_calls_saved_wins_gained": [
+        2.629982382619561,
+        0.02674667922350129
+      ],
+      "q10_median_q90": [
+        [
+          -24.0,
+          2.0
+        ],
+        [
+          342.5,
+          6.0
+        ],
+        [
+          705.0,
+          8.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181120/raw/conditional": {
+      "fixed_calls_saved_wins_gained": [
+        -13,
+        0
+      ],
+      "mean_calls_saved_wins_gained": [
+        -14.8324,
+        0.0
+      ],
+      "mcse_calls_saved_wins_gained": [
+        0.03073736329860204,
+        0.0
+      ],
+      "q10_median_q90": [
+        [
+          -19.0,
+          0.0
+        ],
+        [
+          -15.0,
+          0.0
+        ],
+        [
+          -11.0,
+          0.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181120/failure/marginal": {
+      "fixed_calls_saved_wins_gained": [
+        263,
+        2
+      ],
+      "mean_calls_saved_wins_gained": [
+        158.9853,
+        1.6545
+      ],
+      "mcse_calls_saved_wins_gained": [
+        1.7907427912364866,
+        0.02188700251491564
+      ],
+      "q10_median_q90": [
+        [
+          -91.0,
+          -1.0
+        ],
+        [
+          138.0,
+          2.0
+        ],
+        [
+          434.0,
+          4.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181120/failure/conditional": {
+      "fixed_calls_saved_wins_gained": [
+        -18,
+        0
+      ],
+      "mean_calls_saved_wins_gained": [
+        -18.361,
+        0.0
+      ],
+      "mcse_calls_saved_wins_gained": [
+        0.03393763510186911,
+        0.0
+      ],
+      "q10_median_q90": [
+        [
+          -23.0,
+          0.0
+        ],
+        [
+          -18.0,
+          0.0
+        ],
+        [
+          -14.0,
+          0.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181120/rescue/marginal": {
+      "fixed_calls_saved_wins_gained": [
+        118,
+        -2
+      ],
+      "mean_calls_saved_wins_gained": [
+        147.8643,
+        1.242
+      ],
+      "mcse_calls_saved_wins_gained": [
+        2.2245693514545555,
+        0.017610639212172707
+      ],
+      "q10_median_q90": [
+        [
+          -52.0,
+          0.0
+        ],
+        [
+          71.0,
+          1.0
+        ],
+        [
+          492.10000000000036,
+          4.0
+        ]
+      ]
+    },
+    "train334_cal400_target734/181120/rescue/conditional": {
+      "fixed_calls_saved_wins_gained": [
+        -15,
+        0
+      ],
+      "mean_calls_saved_wins_gained": [
+        -13.0627,
+        0.0
+      ],
+      "mcse_calls_saved_wins_gained": [
+        0.02851066742143504,
+        0.0
+      ],
+      "q10_median_q90": [
+        [
+          -17.0,
+          0.0
+        ],
+        [
+          -13.0,
+          0.0
+        ],
+        [
+          -9.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "billing": {
+    "181119": {
+      "training_blocks": 334,
+      "training_tasks": 586,
+      "training_extra_initial": 252,
+      "training_fourth": 580,
+      "training_reference_fifth": 586,
+      "training_distinct_fifth": 51,
+      "training_later_calls": 1217,
+      "training_risk_reference_later": 665
+    },
+    "181120": {
+      "training_blocks": 334,
+      "training_tasks": 589,
+      "training_extra_initial": 255,
+      "training_fourth": 581,
+      "training_reference_fifth": 589,
+      "training_distinct_fifth": 49,
+      "training_later_calls": 1219,
+      "training_risk_reference_later": 662
+    }
+  }
+}

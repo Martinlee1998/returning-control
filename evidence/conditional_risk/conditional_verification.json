@@ -1,0 +1,33 @@
+{
+  "matched_original_cells": [
+    "181119/raw/permanent",
+    "181119/raw/reentry",
+    "181119/failure/permanent",
+    "181119/failure/reentry",
+    "181119/rescue/permanent",
+    "181119/rescue/reentry",
+    "181120/raw/permanent",
+    "181120/raw/reentry",
+    "181120/failure/permanent",
+    "181120/failure/reentry",
+    "181120/rescue/permanent",
+    "181120/rescue/reentry"
+  ],
+  "exact_equalities": 60,
+  "paired_mean": [
+    268.2522,
+    4.59655
+  ],
+  "paired_mcse": [
+    1.452925983630068,
+    0.015697131895507865
+  ],
+  "rankzero_minimal_common_bank": [
+    5197,
+    5198
+  ],
+  "rankzero_standalone": [
+    4393,
+    4386
+  ]
+}

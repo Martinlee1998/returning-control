@@ -1,0 +1,210 @@
+{
+  "181119": {
+    "all": {
+      "tasks": 5877,
+      "eligible": 5849,
+      "paid": 1468,
+      "unaided": 2605,
+      "risk": 2638,
+      "fixed": 2607,
+      "exact_uniform": 2606.5833333333335,
+      "risk_minus_fixed": 31,
+      "risk_minus_uniform": 31.416666666666668,
+      "risk_minus_fixed_per1000": 5.2748000680619365,
+      "risk_minus_uniform_per1000": 5.345697918439114,
+      "uniform_draw_95pct_range": [
+        2596,
+        2617
+      ],
+      "full_suffix_candidate_records": 2541,
+      "expected_draws_with_archived_full_suffix": 638.5,
+      "fraction_uniform_draws_with_archived_full_suffix": 0.43494550408719346
+    },
+    "fixed_target": {
+      "tasks": 2941,
+      "eligible": 2922,
+      "paid": 734,
+      "unaided": 1291,
+      "risk": 1315,
+      "fixed": 1293,
+      "exact_uniform": 1292.5833333333333,
+      "risk_minus_fixed": 22,
+      "risk_minus_uniform": 22.416666666666668,
+      "risk_minus_fixed_per1000": 7.480448826929615,
+      "risk_minus_uniform_per1000": 7.622123994106313,
+      "uniform_draw_95pct_range": [
+        1285,
+        1301
+      ],
+      "full_suffix_candidate_records": 1257,
+      "expected_draws_with_archived_full_suffix": 316.0833333333333,
+      "fraction_uniform_draws_with_archived_full_suffix": 0.43063124432334243
+    },
+    "domains": {
+      "alchemy": {
+        "tasks": 1505,
+        "eligible": 1504,
+        "paid": 376,
+        "unaided": 686,
+        "risk": 692,
+        "fixed": 687,
+        "exact_uniform": 685.5,
+        "risk_minus_fixed": 5,
+        "risk_minus_uniform": 6.5,
+        "risk_minus_fixed_per1000": 3.3222591362126246,
+        "risk_minus_uniform_per1000": 4.318936877076412,
+        "uniform_draw_95pct_range": [
+          680,
+          691
+        ],
+        "full_suffix_candidate_records": 651,
+        "expected_draws_with_archived_full_suffix": 162.75,
+        "fraction_uniform_draws_with_archived_full_suffix": 0.4328457446808511
+      },
+      "scene": {
+        "tasks": 2242,
+        "eligible": 2240,
+        "paid": 560,
+        "unaided": 768,
+        "risk": 787,
+        "fixed": 777,
+        "exact_uniform": 774.5,
+        "risk_minus_fixed": 10,
+        "risk_minus_uniform": 12.5,
+        "risk_minus_fixed_per1000": 4.460303300624442,
+        "risk_minus_uniform_per1000": 5.575379125780553,
+        "uniform_draw_95pct_range": [
+          768,
+          781
+        ],
+        "full_suffix_candidate_records": 957,
+        "expected_draws_with_archived_full_suffix": 239.25,
+        "fraction_uniform_draws_with_archived_full_suffix": 0.42723214285714284
+      },
+      "tangram": {
+        "tasks": 2130,
+        "eligible": 2105,
+        "paid": 532,
+        "unaided": 1151,
+        "risk": 1159,
+        "fixed": 1143,
+        "exact_uniform": 1146.5833333333333,
+        "risk_minus_fixed": 16,
+        "risk_minus_uniform": 12.416666666666666,
+        "risk_minus_fixed_per1000": 7.511737089201878,
+        "risk_minus_uniform_per1000": 5.829420970266041,
+        "uniform_draw_95pct_range": [
+          1140,
+          1153
+        ],
+        "full_suffix_candidate_records": 933,
+        "expected_draws_with_archived_full_suffix": 236.5,
+        "fraction_uniform_draws_with_archived_full_suffix": 0.44454887218045114
+      }
+    }
+  },
+  "181120": {
+    "all": {
+      "tasks": 5877,
+      "eligible": 5831,
+      "paid": 1468,
+      "unaided": 2638,
+      "risk": 2668,
+      "fixed": 2641,
+      "exact_uniform": 2640.1666666666665,
+      "risk_minus_fixed": 27,
+      "risk_minus_uniform": 27.833333333333332,
+      "risk_minus_fixed_per1000": 4.594180704441041,
+      "risk_minus_uniform_per1000": 4.7359764051953945,
+      "uniform_draw_95pct_range": [
+        2630,
+        2651
+      ],
+      "full_suffix_candidate_records": 2590,
+      "expected_draws_with_archived_full_suffix": 653.1666666666666,
+      "fraction_uniform_draws_with_archived_full_suffix": 0.444936421435059
+    },
+    "fixed_target": {
+      "tasks": 2941,
+      "eligible": 2912,
+      "paid": 734,
+      "unaided": 1309,
+      "risk": 1322,
+      "fixed": 1311,
+      "exact_uniform": 1308.5,
+      "risk_minus_fixed": 11,
+      "risk_minus_uniform": 13.5,
+      "risk_minus_fixed_per1000": 3.7402244134648077,
+      "risk_minus_uniform_per1000": 4.5902754165249915,
+      "uniform_draw_95pct_range": [
+        1301,
+        1316
+      ],
+      "full_suffix_candidate_records": 1298,
+      "expected_draws_with_archived_full_suffix": 327.6666666666667,
+      "fraction_uniform_draws_with_archived_full_suffix": 0.4464123524069028
+    },
+    "domains": {
+      "alchemy": {
+        "tasks": 1505,
+        "eligible": 1504,
+        "paid": 376,
+        "unaided": 679,
+        "risk": 689,
+        "fixed": 679,
+        "exact_uniform": 680.0,
+        "risk_minus_fixed": 10,
+        "risk_minus_uniform": 9.0,
+        "risk_minus_fixed_per1000": 6.644518272425249,
+        "risk_minus_uniform_per1000": 5.980066445182724,
+        "uniform_draw_95pct_range": [
+          674,
+          686
+        ],
+        "full_suffix_candidate_records": 664,
+        "expected_draws_with_archived_full_suffix": 166.0,
+        "fraction_uniform_draws_with_archived_full_suffix": 0.44148936170212766
+      },
+      "scene": {
+        "tasks": 2242,
+        "eligible": 2240,
+        "paid": 560,
+        "unaided": 767,
+        "risk": 777,
+        "fixed": 771,
+        "exact_uniform": 771.75,
+        "risk_minus_fixed": 6,
+        "risk_minus_uniform": 5.25,
+        "risk_minus_fixed_per1000": 2.6761819803746656,
+        "risk_minus_uniform_per1000": 2.3416592328278325,
+        "uniform_draw_95pct_range": [
+          766,
+          778
+        ],
+        "full_suffix_candidate_records": 998,
+        "expected_draws_with_archived_full_suffix": 249.5,
+        "fraction_uniform_draws_with_archived_full_suffix": 0.4455357142857143
+      },
+      "tangram": {
+        "tasks": 2130,
+        "eligible": 2087,
+        "paid": 532,
+        "unaided": 1192,
+        "risk": 1202,
+        "fixed": 1191,
+        "exact_uniform": 1188.4166666666667,
+        "risk_minus_fixed": 11,
+        "risk_minus_uniform": 13.583333333333334,
+        "risk_minus_fixed_per1000": 5.164319248826291,
+        "risk_minus_uniform_per1000": 6.377151799687011,
+        "uniform_draw_95pct_range": [
+          1182,
+          1195
+        ],
+        "full_suffix_candidate_records": 928,
+        "expected_draws_with_archived_full_suffix": 237.66666666666666,
+        "fraction_uniform_draws_with_archived_full_suffix": 0.4467418546365915
+      }
+    }
+  }
+}

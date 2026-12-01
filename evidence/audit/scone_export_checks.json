@@ -1,0 +1,130 @@
+{
+  "jobs": [
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "alchemy",
+      "n": 376,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "scene",
+      "n": 560,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "tangram",
+      "n": 532,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "n": 376,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "scene",
+      "n": 560,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "tangram",
+      "n": 532,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "risk",
+      "domain": "alchemy",
+      "n": 376,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "risk",
+      "domain": "scene",
+      "n": 560,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "risk",
+      "domain": "tangram",
+      "n": 532,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "n": 376,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "scene",
+      "n": 560,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "tangram",
+      "n": 532,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "record_scoring_and_call_checks": "pass"
+    }
+  ],
+  "exports": [
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "n": 1468,
+      "native_all5_export_mismatch": [],
+      "native_strict_all5_export_mismatch": []
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "n": 1468,
+      "native_all5_export_mismatch": [],
+      "native_strict_all5_export_mismatch": []
+    },
+    {
+      "seed": "181120",
+      "entry": "risk",
+      "n": 1468,
+      "native_all5_export_mismatch": [],
+      "native_strict_all5_export_mismatch": []
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "n": 1468,
+      "native_all5_export_mismatch": [],
+      "native_strict_all5_export_mismatch": []
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "status": "complete",
+  "provenance": "Aggregation of existing independent audit receipts; no raw native edits",
+  "groups": {
+    "181119/alchemy": {
+      "status": "complete",
+      "seed": "181119",
+      "domain": "alchemy",
+      "tracks": 175,
+      "legal_transitions": 1046,
+      "independent_gold_endpoint_checks": 348
+    },
+    "181119/scene": {
+      "status": "complete",
+      "seed": "181119",
+      "domain": "scene",
+      "tracks": 310,
+      "legal_transitions": 1860,
+      "independent_gold_endpoint_checks": 620
+    },
+    "181119/tangram": {
+      "status": "complete",
+      "seed": "181119",
+      "domain": "tangram",
+      "tracks": 191,
+      "legal_transitions": 1146,
+      "independent_gold_endpoint_checks": 382
+    },
+    "181120/alchemy": {
+      "status": "complete",
+      "seed": "181120",
+      "domain": "alchemy",
+      "tracks": 194,
+      "legal_transitions": 1162,
+      "independent_gold_endpoint_checks": 387
+    },
+    "181120/scene": {
+      "status": "complete",
+      "seed": "181120",
+      "domain": "scene",
+      "tracks": 310,
+      "legal_transitions": 1860,
+      "independent_gold_endpoint_checks": 620
+    },
+    "181120/tangram": {
+      "status": "complete",
+      "seed": "181120",
+      "domain": "tangram",
+      "tracks": 222,
+      "legal_transitions": 1332,
+      "independent_gold_endpoint_checks": 444
+    }
+  },
+  "original_listener_crosschecks": {
+    "181119/alchemy": {
+      "status": "complete",
+      "tracks": 5,
+      "fields": "fifth candidate actions, probabilities, public input, full action/history, native endpoints and strict hits",
+      "selection": "first five existing tracks in public identity order; no outcome filtering"
+    },
+    "181119/scene": {
+      "status": "complete",
+      "tracks": 5,
+      "fields": "fifth candidate actions, probabilities, public input, full action/history, native endpoints and strict hits",
+      "selection": "first five existing tracks in public identity order; no outcome filtering"
+    },
+    "181119/tangram": {
+      "status": "complete",
+      "tracks": 5,
+      "fields": "fifth candidate actions, probabilities, public input, full action/history, native endpoints and strict hits",
+      "selection": "first five existing tracks in public identity order; no outcome filtering"
+    },
+    "181120/alchemy": {
+      "status": "complete",
+      "tracks": 5,
+      "fields": "fifth candidate actions, probabilities, public input, full action/history, native endpoints and strict hits",
+      "selection": "first five existing tracks in public identity order; no outcome filtering"
+    },
+    "181120/scene": {
+      "status": "complete",
+      "tracks": 5,
+      "fields": "fifth candidate actions, probabilities, public input, full action/history, native endpoints and strict hits",
+      "selection": "first five existing tracks in public identity order; no outcome filtering"
+    },
+    "181120/tangram": {
+      "status": "complete",
+      "tracks": 5,
+      "fields": "fifth candidate actions, probabilities, public input, full action/history, native endpoints and strict hits",
+      "selection": "first five existing tracks in public identity order; no outcome filtering"
+    }
+  },
+  "total_new_tracks": 1402,
+  "total_legal_transitions": 8406,
+  "total_gold_endpoint_checks": 2801,
+  "total_original_path_crosschecks": 30
+}

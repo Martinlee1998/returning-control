@@ -1,0 +1,236 @@
+{
+  "program_frequency": {
+    "coverage_tasks": 25,
+    "coverage_matches_manifest_dev": true,
+    "native_inspections": 582,
+    "coverage_official_splits": {
+      "valid_seen": 25
+    },
+    "coverage_rooms": [
+      "1",
+      "12",
+      "14",
+      "16",
+      "18",
+      "19",
+      "2",
+      "201",
+      "205",
+      "207",
+      "21",
+      "22",
+      "224",
+      "23",
+      "302",
+      "314",
+      "316",
+      "327",
+      "413",
+      "418",
+      "423",
+      "428",
+      "6",
+      "8"
+    ],
+    "cohorts": {
+      "official134": {
+        "n": 134,
+        "task_overlap": [],
+        "room_overlap": []
+      },
+      "additional96": {
+        "n": 96,
+        "task_overlap": [],
+        "room_overlap": []
+      }
+    }
+  },
+  "margin_selection": {
+    "n": 2066,
+    "domain_n": {
+      "alchemy": 699,
+      "scene": 795,
+      "tangram": 572
+    },
+    "official_split_n": {
+      "test": 2066
+    },
+    "focused_n": 515,
+    "leave_domain_out": {
+      "alchemy": {
+        "source_gated_n": {
+          "scene": 198,
+          "tangram": 143
+        },
+        "selected": {
+          "cutoff": "0.25",
+          "equal_domain_suffix_gain": 0.011072261072,
+          "switches": 45
+        },
+        "grid": [
+          {
+            "cutoff": "0.0",
+            "equal_domain_suffix_gain": -0.051087801088,
+            "switches": 112
+          },
+          {
+            "cutoff": "0.0625",
+            "equal_domain_suffix_gain": -0.027000777001,
+            "switches": 87
+          },
+          {
+            "cutoff": "0.125",
+            "equal_domain_suffix_gain": -0.002913752914,
+            "switches": 71
+          },
+          {
+            "cutoff": "0.25",
+            "equal_domain_suffix_gain": 0.011072261072,
+            "switches": 45
+          },
+          {
+            "cutoff": "0.5",
+            "equal_domain_suffix_gain": 0.006993006993,
+            "switches": 15
+          },
+          {
+            "cutoff": "1.0",
+            "equal_domain_suffix_gain": 0.006993006993,
+            "switches": 5
+          },
+          {
+            "cutoff": "2.0",
+            "equal_domain_suffix_gain": 0.0,
+            "switches": 0
+          },
+          {
+            "cutoff": "4.0",
+            "equal_domain_suffix_gain": 0.0,
+            "switches": 0
+          },
+          {
+            "cutoff": "inf",
+            "equal_domain_suffix_gain": 0.0,
+            "switches": 0
+          }
+        ]
+      },
+      "scene": {
+        "source_gated_n": {
+          "alchemy": 174,
+          "tangram": 143
+        },
+        "selected": {
+          "cutoff": "0.25",
+          "equal_domain_suffix_gain": 0.026485009244,
+          "switches": 44
+        },
+        "grid": [
+          {
+            "cutoff": "0.0",
+            "equal_domain_suffix_gain": -0.04133510168,
+            "switches": 118
+          },
+          {
+            "cutoff": "0.0625",
+            "equal_domain_suffix_gain": -0.004360581947,
+            "switches": 89
+          },
+          {
+            "cutoff": "0.125",
+            "equal_domain_suffix_gain": 0.009625432039,
+            "switches": 63
+          },
+          {
+            "cutoff": "0.25",
+            "equal_domain_suffix_gain": 0.026485009244,
+            "switches": 44
+          },
+          {
+            "cutoff": "0.5",
+            "equal_domain_suffix_gain": 0.021360823085,
+            "switches": 15
+          },
+          {
+            "cutoff": "1.0",
+            "equal_domain_suffix_gain": 0.009866570211,
+            "switches": 5
+          },
+          {
+            "cutoff": "2.0",
+            "equal_domain_suffix_gain": 0.0,
+            "switches": 0
+          },
+          {
+            "cutoff": "4.0",
+            "equal_domain_suffix_gain": 0.0,
+            "switches": 0
+          },
+          {
+            "cutoff": "inf",
+            "equal_domain_suffix_gain": 0.0,
+            "switches": 0
+          }
+        ]
+      },
+      "tangram": {
+        "source_gated_n": {
+          "alchemy": 174,
+          "scene": 198
+        },
+        "selected": {
+          "cutoff": "0.25",
+          "equal_domain_suffix_gain": 0.030564263323,
+          "switches": 57
+        },
+        "grid": [
+          {
+            "cutoff": "0.0",
+            "equal_domain_suffix_gain": -0.015499825845,
+            "switches": 152
+          },
+          {
+            "cutoff": "0.0625",
+            "equal_domain_suffix_gain": 0.017589690003,
+            "switches": 114
+          },
+          {
+            "cutoff": "0.125",
+            "equal_domain_suffix_gain": 0.027690700104,
+            "switches": 86
+          },
+          {
+            "cutoff": "0.25",
+            "equal_domain_suffix_gain": 0.030564263323,
+            "switches": 57
+          },
+          {
+            "cutoff": "0.5",
+            "equal_domain_suffix_gain": 0.014367816092,
+            "switches": 12
+          },
+          {
+            "cutoff": "1.0",
+            "equal_domain_suffix_gain": 0.002873563218,
+            "switches": 2
+          },
+          {
+            "cutoff": "2.0",
+            "equal_domain_suffix_gain": 0.0,
+            "switches": 0
+          },
+          {
+            "cutoff": "4.0",
+            "equal_domain_suffix_gain": 0.0,
+            "switches": 0
+          },
+          {
+            "cutoff": "inf",
+            "equal_domain_suffix_gain": 0.0,
+            "switches": 0
+          }
+        ]
+      }
+    }
+  }
+}

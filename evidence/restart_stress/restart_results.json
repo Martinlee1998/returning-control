@@ -1,0 +1,1270 @@
+{
+  "simulation_only": true,
+  "fault_rng_seed": 2026113004,
+  "split_rng_seed": 20261111083,
+  "rates": [
+    0,
+    0.01,
+    0.05,
+    0.1
+  ],
+  "draws": 10000,
+  "fields": [
+    "cutoff_rank",
+    "deployment_calls",
+    "deployment_wins",
+    "misses",
+    "rescues",
+    "reentries",
+    "reference_successes",
+    "calibration_historical_calls",
+    "calibration_fresh_mode_calls",
+    "full_historical_calls",
+    "full_fresh_mode_calls",
+    "deployment_fault_calls"
+  ],
+  "per_fit": {
+    "181119": {
+      "0": {
+        "permanent": {
+          "fixed": {
+            "cutoff_rank": 826,
+            "deployment_calls": 924,
+            "deployment_wins": 246,
+            "misses": 1,
+            "rescues": 8,
+            "reentries": 0,
+            "reference_successes": 239,
+            "calibration_historical_calls": 1460,
+            "calibration_fresh_mode_calls": 1460,
+            "full_historical_calls": 3852,
+            "full_fresh_mode_calls": 3852,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 1148.5475,
+            "deployment_calls": 787.3557,
+            "deployment_wins": 228.9341,
+            "misses": 3.0087,
+            "rescues": 8.3347,
+            "reentries": 0.0,
+            "reference_successes": 223.6081,
+            "calibration_historical_calls": 1462.5099,
+            "calibration_fresh_mode_calls": 1462.5099,
+            "full_historical_calls": 3717.8656,
+            "full_fresh_mode_calls": 3717.8656,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_rank": 2055,
+            "deployment_calls": 448,
+            "deployment_wins": 251,
+            "misses": 1,
+            "rescues": 13,
+            "reentries": 118,
+            "reference_successes": 239,
+            "calibration_historical_calls": 1480,
+            "calibration_fresh_mode_calls": 1811,
+            "full_historical_calls": 3396,
+            "full_fresh_mode_calls": 3727,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 2072.0082,
+            "deployment_calls": 464.2951,
+            "deployment_wins": 232.5759,
+            "misses": 3.013,
+            "rescues": 11.9808,
+            "reentries": 128.2739,
+            "reference_successes": 223.6081,
+            "calibration_historical_calls": 1481.9705,
+            "calibration_fresh_mode_calls": 1822.413,
+            "full_historical_calls": 3414.2656,
+            "full_fresh_mode_calls": 3754.7081,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "pointwise_first_loss_order_violations": 0,
+        "forbidden_patterns": 0,
+        "reachable_forbidden_patterns": 0,
+        "fixed_cutoff_order_reversal": false,
+        "split_cutoff_reversal_count": 0,
+        "split_cutoff_reversal_fraction": 0.0,
+        "fixed_cutoff_public_score": {
+          "permanent": 2.510472542964805e-06,
+          "reentry": 0.009455032374927737
+        },
+        "by_domain": {
+          "alchemy": {
+            "n": 376,
+            "selected_fault_assignments": 0,
+            "reachable_fault_assignments": 0,
+            "forbidden_patterns": 0,
+            "reachable_forbidden_patterns": 0
+          },
+          "scene": {
+            "n": 560,
+            "selected_fault_assignments": 0,
+            "reachable_fault_assignments": 0,
+            "forbidden_patterns": 0,
+            "reachable_forbidden_patterns": 0
+          },
+          "tangram": {
+            "n": 532,
+            "selected_fault_assignments": 0,
+            "reachable_fault_assignments": 0,
+            "forbidden_patterns": 0,
+            "reachable_forbidden_patterns": 0
+          }
+        },
+        "paired_fields": [
+          "deployment_calls_saved",
+          "wins_gained",
+          "additional_misses",
+          "historical_full_calls_saved",
+          "fresh_mode_full_calls_saved"
+        ],
+        "fixed_paired": [
+          476,
+          5,
+          0,
+          456,
+          125
+        ],
+        "split_mean_paired": [
+          323.0606,
+          3.6418,
+          0.0043,
+          303.6,
+          -36.8425
+        ],
+        "split_mcse_paired": [
+          1.5544474849483796,
+          0.028221426627512987,
+          0.027369381785234098,
+          1.5555204480772766,
+          1.5500260537977264
+        ]
+      },
+      "0.01": {
+        "permanent": {
+          "fixed": {
+            "cutoff_rank": 826,
+            "deployment_calls": 924,
+            "deployment_wins": 246,
+            "misses": 1,
+            "rescues": 8,
+            "reentries": 0,
+            "reference_successes": 239,
+            "calibration_historical_calls": 1460,
+            "calibration_fresh_mode_calls": 1460,
+            "full_historical_calls": 3852,
+            "full_fresh_mode_calls": 3852,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 1148.5475,
+            "deployment_calls": 787.3557,
+            "deployment_wins": 228.9341,
+            "misses": 3.0087,
+            "rescues": 8.3347,
+            "reentries": 0.0,
+            "reference_successes": 223.6081,
+            "calibration_historical_calls": 1462.5099,
+            "calibration_fresh_mode_calls": 1462.5099,
+            "full_historical_calls": 3717.8656,
+            "full_fresh_mode_calls": 3717.8656,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_rank": 2055,
+            "deployment_calls": 448,
+            "deployment_wins": 251,
+            "misses": 1,
+            "rescues": 13,
+            "reentries": 118,
+            "reference_successes": 239,
+            "calibration_historical_calls": 1480,
+            "calibration_fresh_mode_calls": 1811,
+            "full_historical_calls": 3396,
+            "full_fresh_mode_calls": 3727,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 2072.0082,
+            "deployment_calls": 464.2951,
+            "deployment_wins": 232.5759,
+            "misses": 3.013,
+            "rescues": 11.9808,
+            "reentries": 128.2739,
+            "reference_successes": 223.6081,
+            "calibration_historical_calls": 1481.9705,
+            "calibration_fresh_mode_calls": 1822.413,
+            "full_historical_calls": 3414.2656,
+            "full_fresh_mode_calls": 3754.7081,
+            "deployment_fault_calls": 0.0016
+          }
+        },
+        "pointwise_first_loss_order_violations": 0,
+        "forbidden_patterns": 3,
+        "reachable_forbidden_patterns": 0,
+        "fixed_cutoff_order_reversal": false,
+        "split_cutoff_reversal_count": 0,
+        "split_cutoff_reversal_fraction": 0.0,
+        "fixed_cutoff_public_score": {
+          "permanent": 2.510472542964805e-06,
+          "reentry": 0.009455032374927737
+        },
+        "by_domain": {
+          "alchemy": {
+            "n": 376,
+            "selected_fault_assignments": 6,
+            "reachable_fault_assignments": 1,
+            "forbidden_patterns": 0,
+            "reachable_forbidden_patterns": 0
+          },
+          "scene": {
+            "n": 560,
+            "selected_fault_assignments": 6,
+            "reachable_fault_assignments": 1,
+            "forbidden_patterns": 3,
+            "reachable_forbidden_patterns": 0
+          },
+          "tangram": {
+            "n": 532,
+            "selected_fault_assignments": 3,
+            "reachable_fault_assignments": 1,
+            "forbidden_patterns": 0,
+            "reachable_forbidden_patterns": 0
+          }
+        },
+        "paired_fields": [
+          "deployment_calls_saved",
+          "wins_gained",
+          "additional_misses",
+          "historical_full_calls_saved",
+          "fresh_mode_full_calls_saved"
+        ],
+        "fixed_paired": [
+          476,
+          5,
+          0,
+          456,
+          125
+        ],
+        "split_mean_paired": [
+          323.0606,
+          3.6418,
+          0.0043,
+          303.6,
+          -36.8425
+        ],
+        "split_mcse_paired": [
+          1.5544474849483796,
+          0.028221426627512987,
+          0.027369381785234098,
+          1.5555204480772766,
+          1.5500260537977264
+        ]
+      },
+      "0.05": {
+        "permanent": {
+          "fixed": {
+            "cutoff_rank": 826,
+            "deployment_calls": 924,
+            "deployment_wins": 246,
+            "misses": 1,
+            "rescues": 8,
+            "reentries": 0,
+            "reference_successes": 239,
+            "calibration_historical_calls": 1460,
+            "calibration_fresh_mode_calls": 1460,
+            "full_historical_calls": 3852,
+            "full_fresh_mode_calls": 3852,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 1148.5475,
+            "deployment_calls": 787.3557,
+            "deployment_wins": 228.9341,
+            "misses": 3.0087,
+            "rescues": 8.3347,
+            "reentries": 0.0,
+            "reference_successes": 223.6081,
+            "calibration_historical_calls": 1462.5099,
+            "calibration_fresh_mode_calls": 1462.5099,
+            "full_historical_calls": 3717.8656,
+            "full_fresh_mode_calls": 3717.8656,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_rank": 393,
+            "deployment_calls": 1262,
+            "deployment_wins": 242,
+            "misses": 0,
+            "rescues": 3,
+            "reentries": 74,
+            "reference_successes": 239,
+            "calibration_historical_calls": 1480,
+            "calibration_fresh_mode_calls": 1811,
+            "full_historical_calls": 4210,
+            "full_fresh_mode_calls": 4541,
+            "deployment_fault_calls": 1
+          },
+          "split_mean": {
+            "cutoff_rank": 953.6019,
+            "deployment_calls": 1003.0136,
+            "deployment_wins": 228.1708,
+            "misses": 1.2029,
+            "rescues": 5.7656,
+            "reentries": 104.1031,
+            "reference_successes": 223.6081,
+            "calibration_historical_calls": 1481.9705,
+            "calibration_fresh_mode_calls": 1822.413,
+            "full_historical_calls": 3952.9841,
+            "full_fresh_mode_calls": 4293.4266,
+            "deployment_fault_calls": 3.202
+          }
+        },
+        "pointwise_first_loss_order_violations": 6,
+        "forbidden_patterns": 17,
+        "reachable_forbidden_patterns": 6,
+        "fixed_cutoff_order_reversal": true,
+        "split_cutoff_reversal_count": 5969,
+        "split_cutoff_reversal_fraction": 0.5969,
+        "fixed_cutoff_public_score": {
+          "permanent": 2.510472542964805e-06,
+          "reentry": 5.108317299942709e-09
+        },
+        "by_domain": {
+          "alchemy": {
+            "n": 376,
+            "selected_fault_assignments": 25,
+            "reachable_fault_assignments": 7,
+            "forbidden_patterns": 4,
+            "reachable_forbidden_patterns": 2
+          },
+          "scene": {
+            "n": 560,
+            "selected_fault_assignments": 29,
+            "reachable_fault_assignments": 11,
+            "forbidden_patterns": 8,
+            "reachable_forbidden_patterns": 3
+          },
+          "tangram": {
+            "n": 532,
+            "selected_fault_assignments": 24,
+            "reachable_fault_assignments": 11,
+            "forbidden_patterns": 5,
+            "reachable_forbidden_patterns": 1
+          }
+        },
+        "paired_fields": [
+          "deployment_calls_saved",
+          "wins_gained",
+          "additional_misses",
+          "historical_full_calls_saved",
+          "fresh_mode_full_calls_saved"
+        ],
+        "fixed_paired": [
+          -338,
+          -4,
+          -1,
+          -358,
+          -689
+        ],
+        "split_mean_paired": [
+          -215.6579,
+          -0.7633,
+          -1.8058,
+          -235.1185,
+          -575.561
+        ],
+        "split_mcse_paired": [
+          3.0399336648071205,
+          0.037988309019515755,
+          0.025701258558077384,
+          3.0400740798237313,
+          3.042315236148218
+        ]
+      },
+      "0.1": {
+        "permanent": {
+          "fixed": {
+            "cutoff_rank": 826,
+            "deployment_calls": 924,
+            "deployment_wins": 246,
+            "misses": 1,
+            "rescues": 8,
+            "reentries": 0,
+            "reference_successes": 239,
+            "calibration_historical_calls": 1460,
+            "calibration_fresh_mode_calls": 1460,
+            "full_historical_calls": 3852,
+            "full_fresh_mode_calls": 3852,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 1148.5475,
+            "deployment_calls": 787.3557,
+            "deployment_wins": 228.9341,
+            "misses": 3.0087,
+            "rescues": 8.3347,
+            "reentries": 0.0,
+            "reference_successes": 223.6081,
+            "calibration_historical_calls": 1462.5099,
+            "calibration_fresh_mode_calls": 1462.5099,
+            "full_historical_calls": 3717.8656,
+            "full_fresh_mode_calls": 3717.8656,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_rank": 371,
+            "deployment_calls": 1275,
+            "deployment_wins": 241,
+            "misses": 1,
+            "rescues": 3,
+            "reentries": 70,
+            "reference_successes": 239,
+            "calibration_historical_calls": 1480,
+            "calibration_fresh_mode_calls": 1811,
+            "full_historical_calls": 4223,
+            "full_fresh_mode_calls": 4554,
+            "deployment_fault_calls": 4
+          },
+          "split_mean": {
+            "cutoff_rank": 478.7683,
+            "deployment_calls": 1231.4917,
+            "deployment_wins": 224.4922,
+            "misses": 1.6683,
+            "rescues": 2.5524,
+            "reentries": 75.445,
+            "reference_successes": 223.6081,
+            "calibration_historical_calls": 1481.9705,
+            "calibration_fresh_mode_calls": 1822.413,
+            "full_historical_calls": 4181.4622,
+            "full_fresh_mode_calls": 4521.9047,
+            "deployment_fault_calls": 5.1887
+          }
+        },
+        "pointwise_first_loss_order_violations": 13,
+        "forbidden_patterns": 37,
+        "reachable_forbidden_patterns": 13,
+        "fixed_cutoff_order_reversal": true,
+        "split_cutoff_reversal_count": 9380,
+        "split_cutoff_reversal_fraction": 0.938,
+        "fixed_cutoff_public_score": {
+          "permanent": 2.510472542964805e-06,
+          "reentry": 3.6414864588196356e-09
+        },
+        "by_domain": {
+          "alchemy": {
+            "n": 376,
+            "selected_fault_assignments": 40,
+            "reachable_fault_assignments": 15,
+            "forbidden_patterns": 7,
+            "reachable_forbidden_patterns": 4
+          },
+          "scene": {
+            "n": 560,
+            "selected_fault_assignments": 51,
+            "reachable_fault_assignments": 21,
+            "forbidden_patterns": 12,
+            "reachable_forbidden_patterns": 5
+          },
+          "tangram": {
+            "n": 532,
+            "selected_fault_assignments": 50,
+            "reachable_fault_assignments": 20,
+            "forbidden_patterns": 18,
+            "reachable_forbidden_patterns": 4
+          }
+        },
+        "paired_fields": [
+          "deployment_calls_saved",
+          "wins_gained",
+          "additional_misses",
+          "historical_full_calls_saved",
+          "fresh_mode_full_calls_saved"
+        ],
+        "fixed_paired": [
+          -351,
+          -5,
+          0,
+          -371,
+          -702
+        ],
+        "split_mean_paired": [
+          -444.136,
+          -4.4419,
+          -1.3404,
+          -463.5966,
+          -804.0391
+        ],
+        "split_mcse_paired": [
+          2.049816563791626,
+          0.02588763133130551,
+          0.028409390935908975,
+          2.0501266470076653,
+          2.049638924076851
+        ]
+      }
+    },
+    "181120": {
+      "0": {
+        "permanent": {
+          "fixed": {
+            "cutoff_rank": 584,
+            "deployment_calls": 1081,
+            "deployment_wins": 232,
+            "misses": 2,
+            "rescues": 5,
+            "reentries": 0,
+            "reference_successes": 229,
+            "calibration_historical_calls": 1454,
+            "calibration_fresh_mode_calls": 1454,
+            "full_historical_calls": 4003,
+            "full_fresh_mode_calls": 4003,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 630.5398,
+            "deployment_calls": 1067.0886,
+            "deployment_wins": 229.145,
+            "misses": 3.0185,
+            "rescues": 3.0819,
+            "reentries": 0.0,
+            "reference_successes": 229.0816,
+            "calibration_historical_calls": 1459.0468,
+            "calibration_fresh_mode_calls": 1459.0468,
+            "full_historical_calls": 3994.1354,
+            "full_fresh_mode_calls": 3994.1354,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_rank": 1984,
+            "deployment_calls": 473,
+            "deployment_wins": 236,
+            "misses": 4,
+            "rescues": 11,
+            "reentries": 131,
+            "reference_successes": 229,
+            "calibration_historical_calls": 1476,
+            "calibration_fresh_mode_calls": 1807,
+            "full_historical_calls": 3417,
+            "full_fresh_mode_calls": 3748,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 1845.5658,
+            "deployment_calls": 572.1514,
+            "deployment_wins": 236.6579,
+            "misses": 2.9958,
+            "rescues": 10.5721,
+            "reentries": 141.4755,
+            "reference_successes": 229.0816,
+            "calibration_historical_calls": 1484.5692,
+            "calibration_fresh_mode_calls": 1823.0472,
+            "full_historical_calls": 3524.7206,
+            "full_fresh_mode_calls": 3863.1986,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "pointwise_first_loss_order_violations": 0,
+        "forbidden_patterns": 0,
+        "reachable_forbidden_patterns": 0,
+        "fixed_cutoff_order_reversal": false,
+        "split_cutoff_reversal_count": 0,
+        "split_cutoff_reversal_fraction": 0.0,
+        "fixed_cutoff_public_score": {
+          "permanent": 3.9907803572758894e-05,
+          "reentry": 0.027225377421163363
+        },
+        "by_domain": {
+          "alchemy": {
+            "n": 376,
+            "selected_fault_assignments": 0,
+            "reachable_fault_assignments": 0,
+            "forbidden_patterns": 0,
+            "reachable_forbidden_patterns": 0
+          },
+          "scene": {
+            "n": 560,
+            "selected_fault_assignments": 0,
+            "reachable_fault_assignments": 0,
+            "forbidden_patterns": 0,
+            "reachable_forbidden_patterns": 0
+          },
+          "tangram": {
+            "n": 532,
+            "selected_fault_assignments": 0,
+            "reachable_fault_assignments": 0,
+            "forbidden_patterns": 0,
+            "reachable_forbidden_patterns": 0
+          }
+        },
+        "paired_fields": [
+          "deployment_calls_saved",
+          "wins_gained",
+          "additional_misses",
+          "historical_full_calls_saved",
+          "fresh_mode_full_calls_saved"
+        ],
+        "fixed_paired": [
+          608,
+          4,
+          2,
+          586,
+          255
+        ],
+        "split_mean_paired": [
+          494.9372,
+          7.5129,
+          -0.0227,
+          469.4148,
+          130.9368
+        ],
+        "split_mcse_paired": [
+          1.7873550820793704,
+          0.027993601468412524,
+          0.02977426945723711,
+          1.788653438262489,
+          1.783918377351861
+        ]
+      },
+      "0.01": {
+        "permanent": {
+          "fixed": {
+            "cutoff_rank": 584,
+            "deployment_calls": 1081,
+            "deployment_wins": 232,
+            "misses": 2,
+            "rescues": 5,
+            "reentries": 0,
+            "reference_successes": 229,
+            "calibration_historical_calls": 1454,
+            "calibration_fresh_mode_calls": 1454,
+            "full_historical_calls": 4003,
+            "full_fresh_mode_calls": 4003,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 630.5398,
+            "deployment_calls": 1067.0886,
+            "deployment_wins": 229.145,
+            "misses": 3.0185,
+            "rescues": 3.0819,
+            "reentries": 0.0,
+            "reference_successes": 229.0816,
+            "calibration_historical_calls": 1459.0468,
+            "calibration_fresh_mode_calls": 1459.0468,
+            "full_historical_calls": 3994.1354,
+            "full_fresh_mode_calls": 3994.1354,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_rank": 1984,
+            "deployment_calls": 473,
+            "deployment_wins": 235,
+            "misses": 5,
+            "rescues": 11,
+            "reentries": 131,
+            "reference_successes": 229,
+            "calibration_historical_calls": 1476,
+            "calibration_fresh_mode_calls": 1807,
+            "full_historical_calls": 3417,
+            "full_fresh_mode_calls": 3748,
+            "deployment_fault_calls": 1
+          },
+          "split_mean": {
+            "cutoff_rank": 1791.5406,
+            "deployment_calls": 597.9124,
+            "deployment_wins": 236.3519,
+            "misses": 3.0047,
+            "rescues": 10.275,
+            "reentries": 144.3889,
+            "reference_successes": 229.0816,
+            "calibration_historical_calls": 1484.5692,
+            "calibration_fresh_mode_calls": 1823.0472,
+            "full_historical_calls": 3550.4816,
+            "full_fresh_mode_calls": 3888.9596,
+            "deployment_fault_calls": 1.3533
+          }
+        },
+        "pointwise_first_loss_order_violations": 1,
+        "forbidden_patterns": 2,
+        "reachable_forbidden_patterns": 1,
+        "fixed_cutoff_order_reversal": false,
+        "split_cutoff_reversal_count": 1,
+        "split_cutoff_reversal_fraction": 0.0001,
+        "fixed_cutoff_public_score": {
+          "permanent": 3.9907803572758894e-05,
+          "reentry": 0.027225377421163363
+        },
+        "by_domain": {
+          "alchemy": {
+            "n": 376,
+            "selected_fault_assignments": 7,
+            "reachable_fault_assignments": 2,
+            "forbidden_patterns": 1,
+            "reachable_forbidden_patterns": 0
+          },
+          "scene": {
+            "n": 560,
+            "selected_fault_assignments": 8,
+            "reachable_fault_assignments": 4,
+            "forbidden_patterns": 0,
+            "reachable_forbidden_patterns": 0
+          },
+          "tangram": {
+            "n": 532,
+            "selected_fault_assignments": 6,
+            "reachable_fault_assignments": 5,
+            "forbidden_patterns": 1,
+            "reachable_forbidden_patterns": 1
+          }
+        },
+        "paired_fields": [
+          "deployment_calls_saved",
+          "wins_gained",
+          "additional_misses",
+          "historical_full_calls_saved",
+          "fresh_mode_full_calls_saved"
+        ],
+        "fixed_paired": [
+          608,
+          3,
+          3,
+          586,
+          255
+        ],
+        "split_mean_paired": [
+          469.1762,
+          7.2069,
+          -0.0138,
+          443.6538,
+          105.1758
+        ],
+        "split_mcse_paired": [
+          1.7521132741488363,
+          0.02599647708213686,
+          0.030137215882992008,
+          1.753386994120551,
+          1.7491178664592855
+        ]
+      },
+      "0.05": {
+        "permanent": {
+          "fixed": {
+            "cutoff_rank": 584,
+            "deployment_calls": 1081,
+            "deployment_wins": 232,
+            "misses": 2,
+            "rescues": 5,
+            "reentries": 0,
+            "reference_successes": 229,
+            "calibration_historical_calls": 1454,
+            "calibration_fresh_mode_calls": 1454,
+            "full_historical_calls": 4003,
+            "full_fresh_mode_calls": 4003,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 630.5398,
+            "deployment_calls": 1067.0886,
+            "deployment_wins": 229.145,
+            "misses": 3.0185,
+            "rescues": 3.0819,
+            "reentries": 0.0,
+            "reference_successes": 229.0816,
+            "calibration_historical_calls": 1459.0468,
+            "calibration_fresh_mode_calls": 1459.0468,
+            "full_historical_calls": 3994.1354,
+            "full_fresh_mode_calls": 3994.1354,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_rank": 1264,
+            "deployment_calls": 826,
+            "deployment_wins": 229,
+            "misses": 6,
+            "rescues": 6,
+            "reentries": 158,
+            "reference_successes": 229,
+            "calibration_historical_calls": 1476,
+            "calibration_fresh_mode_calls": 1807,
+            "full_historical_calls": 3770,
+            "full_fresh_mode_calls": 4101,
+            "deployment_fault_calls": 9
+          },
+          "split_mean": {
+            "cutoff_rank": 609.3804,
+            "deployment_calls": 1167.807,
+            "deployment_wins": 230.1041,
+            "misses": 2.5264,
+            "rescues": 3.5489,
+            "reentries": 85.6824,
+            "reference_successes": 229.0816,
+            "calibration_historical_calls": 1484.5692,
+            "calibration_fresh_mode_calls": 1823.0472,
+            "full_historical_calls": 4120.3762,
+            "full_fresh_mode_calls": 4458.8542,
+            "deployment_fault_calls": 4.5275
+          }
+        },
+        "pointwise_first_loss_order_violations": 9,
+        "forbidden_patterns": 21,
+        "reachable_forbidden_patterns": 9,
+        "fixed_cutoff_order_reversal": false,
+        "split_cutoff_reversal_count": 5719,
+        "split_cutoff_reversal_fraction": 0.5719,
+        "fixed_cutoff_public_score": {
+          "permanent": 3.9907803572758894e-05,
+          "reentry": 0.0015376309985269787
+        },
+        "by_domain": {
+          "alchemy": {
+            "n": 376,
+            "selected_fault_assignments": 17,
+            "reachable_fault_assignments": 7,
+            "forbidden_patterns": 4,
+            "reachable_forbidden_patterns": 2
+          },
+          "scene": {
+            "n": 560,
+            "selected_fault_assignments": 35,
+            "reachable_fault_assignments": 13,
+            "forbidden_patterns": 7,
+            "reachable_forbidden_patterns": 2
+          },
+          "tangram": {
+            "n": 532,
+            "selected_fault_assignments": 28,
+            "reachable_fault_assignments": 17,
+            "forbidden_patterns": 10,
+            "reachable_forbidden_patterns": 5
+          }
+        },
+        "paired_fields": [
+          "deployment_calls_saved",
+          "wins_gained",
+          "additional_misses",
+          "historical_full_calls_saved",
+          "fresh_mode_full_calls_saved"
+        ],
+        "fixed_paired": [
+          255,
+          -3,
+          4,
+          233,
+          -98
+        ],
+        "split_mean_paired": [
+          -100.7184,
+          0.9591,
+          -0.4921,
+          -126.2408,
+          -464.7188
+        ],
+        "split_mcse_paired": [
+          1.7888465633884738,
+          0.018202083688003176,
+          0.027102900503849933,
+          1.7895027783033342,
+          1.790115980649974
+        ]
+      },
+      "0.1": {
+        "permanent": {
+          "fixed": {
+            "cutoff_rank": 584,
+            "deployment_calls": 1081,
+            "deployment_wins": 232,
+            "misses": 2,
+            "rescues": 5,
+            "reentries": 0,
+            "reference_successes": 229,
+            "calibration_historical_calls": 1454,
+            "calibration_fresh_mode_calls": 1454,
+            "full_historical_calls": 4003,
+            "full_fresh_mode_calls": 4003,
+            "deployment_fault_calls": 0
+          },
+          "split_mean": {
+            "cutoff_rank": 630.5398,
+            "deployment_calls": 1067.0886,
+            "deployment_wins": 229.145,
+            "misses": 3.0185,
+            "rescues": 3.0819,
+            "reentries": 0.0,
+            "reference_successes": 229.0816,
+            "calibration_historical_calls": 1459.0468,
+            "calibration_fresh_mode_calls": 1459.0468,
+            "full_historical_calls": 3994.1354,
+            "full_fresh_mode_calls": 3994.1354,
+            "deployment_fault_calls": 0.0
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_rank": 253,
+            "deployment_calls": 1343,
+            "deployment_wins": 226,
+            "misses": 3,
+            "rescues": 0,
+            "reentries": 45,
+            "reference_successes": 229,
+            "calibration_historical_calls": 1476,
+            "calibration_fresh_mode_calls": 1807,
+            "full_historical_calls": 4287,
+            "full_fresh_mode_calls": 4618,
+            "deployment_fault_calls": 7
+          },
+          "split_mean": {
+            "cutoff_rank": 264.0725,
+            "deployment_calls": 1332.4136,
+            "deployment_wins": 226.862,
+            "misses": 2.8868,
+            "rescues": 0.6672,
+            "reentries": 42.1156,
+            "reference_successes": 229.0816,
+            "calibration_historical_calls": 1484.5692,
+            "calibration_fresh_mode_calls": 1823.0472,
+            "full_historical_calls": 4284.9828,
+            "full_fresh_mode_calls": 4623.4608,
+            "deployment_fault_calls": 4.9683
+          }
+        },
+        "pointwise_first_loss_order_violations": 17,
+        "forbidden_patterns": 41,
+        "reachable_forbidden_patterns": 17,
+        "fixed_cutoff_order_reversal": true,
+        "split_cutoff_reversal_count": 9337,
+        "split_cutoff_reversal_fraction": 0.9337,
+        "fixed_cutoff_public_score": {
+          "permanent": 3.9907803572758894e-05,
+          "reentry": 4.172171035344389e-07
+        },
+        "by_domain": {
+          "alchemy": {
+            "n": 376,
+            "selected_fault_assignments": 32,
+            "reachable_fault_assignments": 16,
+            "forbidden_patterns": 10,
+            "reachable_forbidden_patterns": 4
+          },
+          "scene": {
+            "n": 560,
+            "selected_fault_assignments": 69,
+            "reachable_fault_assignments": 26,
+            "forbidden_patterns": 14,
+            "reachable_forbidden_patterns": 6
+          },
+          "tangram": {
+            "n": 532,
+            "selected_fault_assignments": 52,
+            "reachable_fault_assignments": 28,
+            "forbidden_patterns": 17,
+            "reachable_forbidden_patterns": 7
+          }
+        },
+        "paired_fields": [
+          "deployment_calls_saved",
+          "wins_gained",
+          "additional_misses",
+          "historical_full_calls_saved",
+          "fresh_mode_full_calls_saved"
+        ],
+        "fixed_paired": [
+          -262,
+          -6,
+          1,
+          -284,
+          -615
+        ],
+        "split_mean_paired": [
+          -265.325,
+          -2.283,
+          -0.1317,
+          -290.8474,
+          -629.3254
+        ],
+        "split_mcse_paired": [
+          1.5797740300747178,
+          0.019594118835745057,
+          0.029536803369277314,
+          1.5807039741296862,
+          1.5786056160590294
+        ]
+      }
+    }
+  },
+  "equal_fit": {
+    "0": {
+      "permanent": {
+        "fixed": {
+          "cutoff_rank": 705.0,
+          "deployment_calls": 1002.5,
+          "deployment_wins": 239.0,
+          "misses": 1.5,
+          "rescues": 6.5,
+          "reentries": 0.0,
+          "reference_successes": 234.0,
+          "calibration_historical_calls": 1457.0,
+          "calibration_fresh_mode_calls": 1457.0,
+          "full_historical_calls": 3927.5,
+          "full_fresh_mode_calls": 3927.5,
+          "deployment_fault_calls": 0.0
+        },
+        "split_mean": {
+          "cutoff_rank": 889.54365,
+          "deployment_calls": 927.22215,
+          "deployment_wins": 229.03955,
+          "misses": 3.0136,
+          "rescues": 5.7083,
+          "reentries": 0.0,
+          "reference_successes": 226.34485,
+          "calibration_historical_calls": 1460.77835,
+          "calibration_fresh_mode_calls": 1460.77835,
+          "full_historical_calls": 3856.0005,
+          "full_fresh_mode_calls": 3856.0005,
+          "deployment_fault_calls": 0.0
+        }
+      },
+      "reentry": {
+        "fixed": {
+          "cutoff_rank": 2019.5,
+          "deployment_calls": 460.5,
+          "deployment_wins": 243.5,
+          "misses": 2.5,
+          "rescues": 12.0,
+          "reentries": 124.5,
+          "reference_successes": 234.0,
+          "calibration_historical_calls": 1478.0,
+          "calibration_fresh_mode_calls": 1809.0,
+          "full_historical_calls": 3406.5,
+          "full_fresh_mode_calls": 3737.5,
+          "deployment_fault_calls": 0.0
+        },
+        "split_mean": {
+          "cutoff_rank": 1958.787,
+          "deployment_calls": 518.22325,
+          "deployment_wins": 234.6169,
+          "misses": 3.0044,
+          "rescues": 11.27645,
+          "reentries": 134.8747,
+          "reference_successes": 226.34485,
+          "calibration_historical_calls": 1483.26985,
+          "calibration_fresh_mode_calls": 1822.7301,
+          "full_historical_calls": 3469.4931,
+          "full_fresh_mode_calls": 3808.95335,
+          "deployment_fault_calls": 0.0
+        }
+      }
+    },
+    "0.01": {
+      "permanent": {
+        "fixed": {
+          "cutoff_rank": 705.0,
+          "deployment_calls": 1002.5,
+          "deployment_wins": 239.0,
+          "misses": 1.5,
+          "rescues": 6.5,
+          "reentries": 0.0,
+          "reference_successes": 234.0,
+          "calibration_historical_calls": 1457.0,
+          "calibration_fresh_mode_calls": 1457.0,
+          "full_historical_calls": 3927.5,
+          "full_fresh_mode_calls": 3927.5,
+          "deployment_fault_calls": 0.0
+        },
+        "split_mean": {
+          "cutoff_rank": 889.54365,
+          "deployment_calls": 927.22215,
+          "deployment_wins": 229.03955,
+          "misses": 3.0136,
+          "rescues": 5.7083,
+          "reentries": 0.0,
+          "reference_successes": 226.34485,
+          "calibration_historical_calls": 1460.77835,
+          "calibration_fresh_mode_calls": 1460.77835,
+          "full_historical_calls": 3856.0005,
+          "full_fresh_mode_calls": 3856.0005,
+          "deployment_fault_calls": 0.0
+        }
+      },
+      "reentry": {
+        "fixed": {
+          "cutoff_rank": 2019.5,
+          "deployment_calls": 460.5,
+          "deployment_wins": 243.0,
+          "misses": 3.0,
+          "rescues": 12.0,
+          "reentries": 124.5,
+          "reference_successes": 234.0,
+          "calibration_historical_calls": 1478.0,
+          "calibration_fresh_mode_calls": 1809.0,
+          "full_historical_calls": 3406.5,
+          "full_fresh_mode_calls": 3737.5,
+          "deployment_fault_calls": 0.5
+        },
+        "split_mean": {
+          "cutoff_rank": 1931.7744,
+          "deployment_calls": 531.10375,
+          "deployment_wins": 234.4639,
+          "misses": 3.00885,
+          "rescues": 11.1279,
+          "reentries": 136.3314,
+          "reference_successes": 226.34485,
+          "calibration_historical_calls": 1483.26985,
+          "calibration_fresh_mode_calls": 1822.7301,
+          "full_historical_calls": 3482.3736,
+          "full_fresh_mode_calls": 3821.83385,
+          "deployment_fault_calls": 0.67745
+        }
+      }
+    },
+    "0.05": {
+      "permanent": {
+        "fixed": {
+          "cutoff_rank": 705.0,
+          "deployment_calls": 1002.5,
+          "deployment_wins": 239.0,
+          "misses": 1.5,
+          "rescues": 6.5,
+          "reentries": 0.0,
+          "reference_successes": 234.0,
+          "calibration_historical_calls": 1457.0,
+          "calibration_fresh_mode_calls": 1457.0,
+          "full_historical_calls": 3927.5,
+          "full_fresh_mode_calls": 3927.5,
+          "deployment_fault_calls": 0.0
+        },
+        "split_mean": {
+          "cutoff_rank": 889.54365,
+          "deployment_calls": 927.22215,
+          "deployment_wins": 229.03955,
+          "misses": 3.0136,
+          "rescues": 5.7083,
+          "reentries": 0.0,
+          "reference_successes": 226.34485,
+          "calibration_historical_calls": 1460.77835,
+          "calibration_fresh_mode_calls": 1460.77835,
+          "full_historical_calls": 3856.0005,
+          "full_fresh_mode_calls": 3856.0005,
+          "deployment_fault_calls": 0.0
+        }
+      },
+      "reentry": {
+        "fixed": {
+          "cutoff_rank": 828.5,
+          "deployment_calls": 1044.0,
+          "deployment_wins": 235.5,
+          "misses": 3.0,
+          "rescues": 4.5,
+          "reentries": 116.0,
+          "reference_successes": 234.0,
+          "calibration_historical_calls": 1478.0,
+          "calibration_fresh_mode_calls": 1809.0,
+          "full_historical_calls": 3990.0,
+          "full_fresh_mode_calls": 4321.0,
+          "deployment_fault_calls": 5.0
+        },
+        "split_mean": {
+          "cutoff_rank": 781.49115,
+          "deployment_calls": 1085.4103,
+          "deployment_wins": 229.13745,
+          "misses": 1.86465,
+          "rescues": 4.65725,
+          "reentries": 94.89275,
+          "reference_successes": 226.34485,
+          "calibration_historical_calls": 1483.26985,
+          "calibration_fresh_mode_calls": 1822.7301,
+          "full_historical_calls": 4036.68015,
+          "full_fresh_mode_calls": 4376.1404,
+          "deployment_fault_calls": 3.86475
+        }
+      }
+    },
+    "0.1": {
+      "permanent": {
+        "fixed": {
+          "cutoff_rank": 705.0,
+          "deployment_calls": 1002.5,
+          "deployment_wins": 239.0,
+          "misses": 1.5,
+          "rescues": 6.5,
+          "reentries": 0.0,
+          "reference_successes": 234.0,
+          "calibration_historical_calls": 1457.0,
+          "calibration_fresh_mode_calls": 1457.0,
+          "full_historical_calls": 3927.5,
+          "full_fresh_mode_calls": 3927.5,
+          "deployment_fault_calls": 0.0
+        },
+        "split_mean": {
+          "cutoff_rank": 889.54365,
+          "deployment_calls": 927.22215,
+          "deployment_wins": 229.03955,
+          "misses": 3.0136,
+          "rescues": 5.7083,
+          "reentries": 0.0,
+          "reference_successes": 226.34485,
+          "calibration_historical_calls": 1460.77835,
+          "calibration_fresh_mode_calls": 1460.77835,
+          "full_historical_calls": 3856.0005,
+          "full_fresh_mode_calls": 3856.0005,
+          "deployment_fault_calls": 0.0
+        }
+      },
+      "reentry": {
+        "fixed": {
+          "cutoff_rank": 312.0,
+          "deployment_calls": 1309.0,
+          "deployment_wins": 233.5,
+          "misses": 2.0,
+          "rescues": 1.5,
+          "reentries": 57.5,
+          "reference_successes": 234.0,
+          "calibration_historical_calls": 1478.0,
+          "calibration_fresh_mode_calls": 1809.0,
+          "full_historical_calls": 4255.0,
+          "full_fresh_mode_calls": 4586.0,
+          "deployment_fault_calls": 5.5
+        },
+        "split_mean": {
+          "cutoff_rank": 371.4204,
+          "deployment_calls": 1281.95265,
+          "deployment_wins": 225.6771,
+          "misses": 2.27755,
+          "rescues": 1.6098,
+          "reentries": 58.7803,
+          "reference_successes": 226.34485,
+          "calibration_historical_calls": 1483.26985,
+          "calibration_fresh_mode_calls": 1822.7301,
+          "full_historical_calls": 4233.2225,
+          "full_fresh_mode_calls": 4572.68275,
+          "deployment_fault_calls": 5.0785
+        }
+      }
+    }
+  },
+  "p0_checks": {
+    "181119": "All original arms and all 10001 P/R calls,wins,misses,rescues,historical calibration/full bills identical; fresh-mode ledger is deliberately separate.",
+    "181120": "All original arms and all 10001 P/R calls,wins,misses,rescues,historical calibration/full bills identical; fresh-mode ledger is deliberately separate."
+  }
+}

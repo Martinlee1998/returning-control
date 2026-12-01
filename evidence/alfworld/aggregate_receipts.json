@@ -1,0 +1,18 @@
+{
+  "newroom96": {
+    "program_reset_wins": 86,
+    "logical_expert_input_tokens": {
+      "event": 4771205,
+      "matched": 4828321
+    }
+  },
+  "official134_sensitivity": {
+    "opening_clusters": 78,
+    "interval_pp": [
+      -8.252969864443743,
+      -0.6218250851008125
+    ],
+    "draws": 10000,
+    "seed": 2026111101
+  }
+}

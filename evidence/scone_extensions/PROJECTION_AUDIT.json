@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "groups": {
+    "181119/alchemy": {
+      "original_margin_four_arm_success_call_equalities": 1504,
+      "original_margin_four_arm_strict_call_token_equalities": 1504,
+      "rows": 1504
+    },
+    "181120/alchemy": {
+      "original_margin_four_arm_success_call_equalities": 1504,
+      "original_margin_four_arm_strict_call_token_equalities": 1504,
+      "rows": 1504
+    },
+    "181119/scene": {
+      "original_margin_four_arm_success_call_equalities": 2240,
+      "original_margin_four_arm_strict_call_token_equalities": 2240,
+      "rows": 2240
+    },
+    "181120/scene": {
+      "original_margin_four_arm_success_call_equalities": 2240,
+      "original_margin_four_arm_strict_call_token_equalities": 2240,
+      "rows": 2240
+    },
+    "181119/tangram": {
+      "original_margin_four_arm_success_call_equalities": 2128,
+      "original_margin_four_arm_strict_call_token_equalities": 2128,
+      "rows": 2128
+    },
+    "181120/tangram": {
+      "original_margin_four_arm_success_call_equalities": 2128,
+      "original_margin_four_arm_strict_call_token_equalities": 2128,
+      "rows": 2128
+    }
+  },
+  "margins": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "entries": [
+    "risk"
+  ],
+  "total_original_margin_four_arm_equalities": 11744,
+  "all_original_primary_tasks_retained": true,
+  "full_original_compact_comparison": "enforced by local margin_analysis.py before final acceptance"
+}

@@ -1,0 +1,44 @@
+{
+  "181119/0.01": {
+    "selected": 15,
+    "spoil": 3,
+    "repair": 0,
+    "unchanged": 12,
+    "reachable": 3
+  },
+  "181119/0.05": {
+    "selected": 78,
+    "spoil": 18,
+    "repair": 2,
+    "unchanged": 58,
+    "reachable": 29
+  },
+  "181119/0.1": {
+    "selected": 141,
+    "spoil": 38,
+    "repair": 5,
+    "unchanged": 98,
+    "reachable": 56
+  },
+  "181120/0.01": {
+    "selected": 21,
+    "spoil": 3,
+    "repair": 1,
+    "unchanged": 17,
+    "reachable": 11
+  },
+  "181120/0.05": {
+    "selected": 80,
+    "spoil": 24,
+    "repair": 2,
+    "unchanged": 54,
+    "reachable": 37
+  },
+  "181120/0.1": {
+    "selected": 153,
+    "spoil": 46,
+    "repair": 4,
+    "unchanged": 103,
+    "reachable": 70
+  }
+}

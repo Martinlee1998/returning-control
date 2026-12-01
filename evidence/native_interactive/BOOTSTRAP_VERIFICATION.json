@@ -1,0 +1,8 @@
+{
+  "tasks": 800,
+  "room_clusters": 107,
+  "paired_draws": 5000,
+  "draw_seed": 202611303204,
+  "verified_estimate_and_interval_pairs": 36,
+  "absolute_tolerance": 1e-15
+}

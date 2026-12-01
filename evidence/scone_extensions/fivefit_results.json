@@ -1,0 +1,1721 @@
+{
+  "alpha": 0.005,
+  "calibration_blocks": 734,
+  "deployment_blocks": 734,
+  "rank": 3,
+  "endpoint": "strict native all-five",
+  "per_fit": {
+    "181119": {
+      "risk": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 413,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2605
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2638
+          },
+          "continued_consultation": {
+            "full_calls": 4393,
+            "full_wins": 2643
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 827,
+            "target_calls": 924,
+            "target_wins": 246,
+            "misses": 1,
+            "gains": 8,
+            "calibration_calls": 1460,
+            "full_calls": 3852,
+            "full_wins": 2650
+          },
+          "exact": {
+            "target_success": 228.8718582630925,
+            "target_followup_calls": 787.6015642665908,
+            "target_misses": 2.9959183414335677,
+            "target_gains": 8.367776604526115,
+            "reentries": 0.0,
+            "calibration_calls": 1462.5,
+            "full_calls": 3718.1015642665907,
+            "full_wins": 2648.3718582630927
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 2056,
+            "target_calls": 448,
+            "target_wins": 251,
+            "misses": 1,
+            "gains": 13,
+            "calibration_calls": 1480,
+            "full_calls": 3396,
+            "full_wins": 2655
+          },
+          "exact": {
+            "target_success": 232.51799013012348,
+            "target_followup_calls": 464.57005211860894,
+            "target_misses": 2.9959183414335677,
+            "target_gains": 12.013908471557215,
+            "reentries": 128.26849387212516,
+            "calibration_calls": 1482.0000000000002,
+            "full_calls": 3414.570052118609,
+            "full_wins": 2652.0179901301235
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": 456,
+            "completions_gained": 5
+          },
+          "exact": {
+            "full_calls_saved": 303.53151214798163,
+            "completions_gained": 3.646131867030988
+          }
+        }
+      },
+      "uniform": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 632,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2605
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2607
+          },
+          "continued_consultation": {
+            "full_calls": 4388,
+            "full_wins": 2606
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 607,
+            "target_calls": 1058,
+            "target_wins": 337,
+            "misses": 2,
+            "gains": 6,
+            "calibration_calls": 1457,
+            "full_calls": 3983,
+            "full_wins": 2610
+          },
+          "exact": {
+            "target_success": 336.3278258496012,
+            "target_followup_calls": 998.4964521762766,
+            "target_misses": 2.995918353957885,
+            "target_gains": 5.823744203559136,
+            "reentries": 0.0,
+            "calibration_calls": 1460.0,
+            "full_calls": 3926.4964521762768,
+            "full_wins": 2608.827825849601
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 2081,
+            "target_calls": 455,
+            "target_wins": 345,
+            "misses": 2,
+            "gains": 14,
+            "calibration_calls": 1475,
+            "full_calls": 3398,
+            "full_wins": 2618
+          },
+          "exact": {
+            "target_success": 343.9927907804702,
+            "target_followup_calls": 467.6660364714434,
+            "target_misses": 2.995918353957885,
+            "target_gains": 13.488709134428383,
+            "reentries": 119.03108685941696,
+            "calibration_calls": 1476.5,
+            "full_calls": 3412.1660364714435,
+            "full_wins": 2616.4927907804704
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": 585,
+            "completions_gained": 8
+          },
+          "exact": {
+            "full_calls_saved": 514.3304157048333,
+            "completions_gained": 7.664964930869019
+          }
+        }
+      }
+    },
+    "181120": {
+      "risk": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 424,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2638
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2668
+          },
+          "continued_consultation": {
+            "full_calls": 4386,
+            "full_wins": 2673
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 585,
+            "target_calls": 1081,
+            "target_wins": 232,
+            "misses": 2,
+            "gains": 5,
+            "calibration_calls": 1454,
+            "full_calls": 4003,
+            "full_wins": 2676
+          },
+          "exact": {
+            "target_success": 229.08198538662347,
+            "target_followup_calls": 1068.2985270779884,
+            "target_misses": 2.9959183414335677,
+            "target_gains": 3.0779037280571084,
+            "reentries": 0.0,
+            "calibration_calls": 1459.0,
+            "full_calls": 3995.298527077988,
+            "full_wins": 2673.0819853866233
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 1985,
+            "target_calls": 473,
+            "target_wins": 236,
+            "misses": 4,
+            "gains": 11,
+            "calibration_calls": 1476,
+            "full_calls": 3417,
+            "full_wins": 2680
+          },
+          "exact": {
+            "target_success": 236.59686435262813,
+            "target_followup_calls": 571.4849582729266,
+            "target_misses": 2.9959183414335677,
+            "target_gains": 10.592782694061746,
+            "reentries": 141.49826214503813,
+            "calibration_calls": 1484.5,
+            "full_calls": 3523.9849582729266,
+            "full_wins": 2680.596864352628
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": 586,
+            "completions_gained": 4
+          },
+          "exact": {
+            "full_calls_saved": 471.31356880506155,
+            "completions_gained": 7.514878966004659
+          }
+        }
+      },
+      "uniform": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 633,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2638
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2641
+          },
+          "continued_consultation": {
+            "full_calls": 4382,
+            "full_wins": 2647
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 407,
+            "target_calls": 1173,
+            "target_wins": 334,
+            "misses": 4,
+            "gains": 6,
+            "calibration_calls": 1454,
+            "full_calls": 4095,
+            "full_wins": 2649
+          },
+          "exact": {
+            "target_success": 336.21718607792315,
+            "target_followup_calls": 1229.105698745282,
+            "target_misses": 2.9959183664129636,
+            "target_gains": 3.2131044443363104,
+            "reentries": 0.0,
+            "calibration_calls": 1457.0,
+            "full_calls": 4154.105698745282,
+            "full_wins": 2647.217186077923
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 1991,
+            "target_calls": 471,
+            "target_wins": 338,
+            "misses": 4,
+            "gains": 10,
+            "calibration_calls": 1470,
+            "full_calls": 3409,
+            "full_wins": 2653
+          },
+          "exact": {
+            "target_success": 341.9394125059378,
+            "target_followup_calls": 654.502897687817,
+            "target_misses": 2.9959183664129636,
+            "target_gains": 8.935330872350866,
+            "reentries": 135.24023090530744,
+            "calibration_calls": 1474.5000000000002,
+            "full_calls": 3597.002897687817,
+            "full_wins": 2652.939412505938
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": 686,
+            "completions_gained": 4
+          },
+          "exact": {
+            "full_calls_saved": 557.1028010574651,
+            "completions_gained": 5.722226428014665
+          }
+        }
+      }
+    },
+    "181121": {
+      "risk": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 437,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2690
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2707
+          },
+          "continued_consultation": {
+            "full_calls": 4384,
+            "full_wins": 2700
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 243,
+            "target_calls": 1285,
+            "target_wins": 232,
+            "misses": 2,
+            "gains": 3,
+            "calibration_calls": 1454,
+            "full_calls": 4207,
+            "full_wins": 2701
+          },
+          "exact": {
+            "target_success": 232.0734324401401,
+            "target_followup_calls": 1223.327721093,
+            "target_misses": 2.9959137122155286,
+            "target_gains": 3.569346152355676,
+            "reentries": 0.0,
+            "calibration_calls": 1458.0,
+            "full_calls": 4149.327721093,
+            "full_wins": 2700.57343244014
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 2383,
+            "target_calls": 311,
+            "target_wins": 238,
+            "misses": 7,
+            "gains": 14,
+            "calibration_calls": 1475,
+            "full_calls": 3254,
+            "full_wins": 2707
+          },
+          "exact": {
+            "target_success": 239.32707632004647,
+            "target_followup_calls": 590.9359138717546,
+            "target_misses": 2.9959137122155286,
+            "target_gains": 10.822990032262123,
+            "reentries": 133.71451862693368,
+            "calibration_calls": 1482.0000000000002,
+            "full_calls": 3540.9359138717546,
+            "full_wins": 2707.8270763200467
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": 953,
+            "completions_gained": 6
+          },
+          "exact": {
+            "full_calls_saved": 608.3918072212455,
+            "completions_gained": 7.253643879906377
+          }
+        }
+      },
+      "uniform": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 646,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2690
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2690
+          },
+          "continued_consultation": {
+            "full_calls": 4386,
+            "full_wins": 2682
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 557,
+            "target_calls": 1097,
+            "target_wins": 344,
+            "misses": 1,
+            "gains": 8,
+            "calibration_calls": 1459,
+            "full_calls": 4024,
+            "full_wins": 2689
+          },
+          "exact": {
+            "target_success": 341.2338494061964,
+            "target_followup_calls": 966.1760528147631,
+            "target_misses": 2.9959170741268526,
+            "target_gains": 7.229766480323353,
+            "reentries": 0.0,
+            "calibration_calls": 1459.0,
+            "full_calls": 3893.1760528147634,
+            "full_wins": 2686.2338494061964
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 1235,
+            "target_calls": 847,
+            "target_wins": 345,
+            "misses": 1,
+            "gains": 9,
+            "calibration_calls": 1475,
+            "full_calls": 3790,
+            "full_wins": 2690
+          },
+          "exact": {
+            "target_success": 345.69510122523883,
+            "target_followup_calls": 575.6154663895661,
+            "target_misses": 2.9959170741268526,
+            "target_gains": 11.69101829936568,
+            "reentries": 130.67377727325334,
+            "calibration_calls": 1475.5,
+            "full_calls": 3519.115466389566,
+            "full_wins": 2690.695101225239
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": 234,
+            "completions_gained": 1
+          },
+          "exact": {
+            "full_calls_saved": 374.06058642519747,
+            "completions_gained": 4.461251819042445
+          }
+        }
+      }
+    },
+    "181122": {
+      "risk": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 430,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2632
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2669
+          },
+          "continued_consultation": {
+            "full_calls": 4384,
+            "full_wins": 2677
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 274,
+            "target_calls": 1253,
+            "target_wins": 241,
+            "misses": 2,
+            "gains": 0,
+            "calibration_calls": 1455,
+            "full_calls": 4176,
+            "full_wins": 2675
+          },
+          "exact": {
+            "target_success": 229.08793265596012,
+            "target_followup_calls": 1184.547140719845,
+            "target_misses": 2.9959180123581493,
+            "target_gains": 2.083850668318381,
+            "reentries": 0.0,
+            "calibration_calls": 1458.0,
+            "full_calls": 4110.547140719845,
+            "full_wins": 2676.0879326559602
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 1834,
+            "target_calls": 553,
+            "target_wins": 245,
+            "misses": 4,
+            "gains": 6,
+            "calibration_calls": 1470,
+            "full_calls": 3491,
+            "full_wins": 2679
+          },
+          "exact": {
+            "target_success": 233.49520204213488,
+            "target_followup_calls": 637.3860820593451,
+            "target_misses": 2.9959180123581493,
+            "target_gains": 6.491120054493036,
+            "reentries": 135.58950165841304,
+            "calibration_calls": 1475.0,
+            "full_calls": 3580.386082059345,
+            "full_wins": 2680.4952020421347
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": 685,
+            "completions_gained": 4
+          },
+          "exact": {
+            "full_calls_saved": 530.1610586604997,
+            "completions_gained": 4.407269386174761
+          }
+        }
+      },
+      "uniform": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 647,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2632
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2638
+          },
+          "continued_consultation": {
+            "full_calls": 4391,
+            "full_wins": 2638
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 275,
+            "target_calls": 1279,
+            "target_wins": 337,
+            "misses": 2,
+            "gains": 2,
+            "calibration_calls": 1460,
+            "full_calls": 4207,
+            "full_wins": 2638
+          },
+          "exact": {
+            "target_success": 340.0554270502572,
+            "target_followup_calls": 1192.3871518845513,
+            "target_misses": 2.9959183414335677,
+            "target_gains": 2.5513453916908064,
+            "reentries": 0.0,
+            "calibration_calls": 1461.5,
+            "full_calls": 4121.887151884552,
+            "full_wins": 2637.555427050257
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 2010,
+            "target_calls": 469,
+            "target_wins": 341,
+            "misses": 4,
+            "gains": 8,
+            "calibration_calls": 1472,
+            "full_calls": 3409,
+            "full_wins": 2642
+          },
+          "exact": {
+            "target_success": 347.74629259791794,
+            "target_followup_calls": 608.4223198651941,
+            "target_misses": 2.9959183414335677,
+            "target_gains": 10.242210939351532,
+            "reentries": 135.67211835442654,
+            "calibration_calls": 1479.5,
+            "full_calls": 3555.9223198651944,
+            "full_wins": 2645.246292597918
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": 798,
+            "completions_gained": 4
+          },
+          "exact": {
+            "full_calls_saved": 565.9648320193573,
+            "completions_gained": 7.690865547660735
+          }
+        }
+      }
+    },
+    "181123": {
+      "risk": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 440,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2603
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2632
+          },
+          "continued_consultation": {
+            "full_calls": 4381,
+            "full_wins": 2658
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 574,
+            "target_calls": 1065,
+            "target_wins": 254,
+            "misses": 6,
+            "gains": 2,
+            "calibration_calls": 1455,
+            "full_calls": 3988,
+            "full_wins": 2654
+          },
+          "exact": {
+            "target_success": 243.62982205338636,
+            "target_followup_calls": 1168.5301485878388,
+            "target_misses": 2.995918367345885,
+            "target_gains": 2.125740420732334,
+            "reentries": 0.0,
+            "calibration_calls": 1456.5,
+            "full_calls": 4093.030148587839,
+            "full_wins": 2657.1298220533863
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 839,
+            "target_calls": 1053,
+            "target_wins": 258,
+            "misses": 3,
+            "gains": 3,
+            "calibration_calls": 1482,
+            "full_calls": 4003,
+            "full_wins": 2658
+          },
+          "exact": {
+            "target_success": 246.15324361240485,
+            "target_followup_calls": 1009.5823663382604,
+            "target_misses": 2.995918367345885,
+            "target_gains": 4.649161979750767,
+            "reentries": 112.53143928703052,
+            "calibration_calls": 1483.0,
+            "full_calls": 3960.5823663382603,
+            "full_wins": 2659.653243612405
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": -15,
+            "completions_gained": 4
+          },
+          "exact": {
+            "full_calls_saved": 132.44778224957872,
+            "completions_gained": 2.5234215590184874
+          }
+        }
+      },
+      "uniform": {
+        "ordering_diagnostic": {
+          "reference_and_immediate_success": 632,
+          "forbidden_reference_immediate_success_late_failure": 0,
+          "reentry_first_loss_before_permanent": 0,
+          "interpretation": "Protocol-specific diagnostic; native history uniqueness can impose equality. Not a general expert reliability claim."
+        },
+        "baselines": {
+          "unaided": {
+            "full_calls": 0,
+            "full_wins": 2603
+          },
+          "immediate_return": {
+            "full_calls": 1468,
+            "full_wins": 2609
+          },
+          "continued_consultation": {
+            "full_calls": 4385,
+            "full_wins": 2618
+          }
+        },
+        "permanent": {
+          "fixed": {
+            "cutoff_node_rank": 708,
+            "target_calls": 998,
+            "target_wins": 331,
+            "misses": 4,
+            "gains": 5,
+            "calibration_calls": 1457,
+            "full_calls": 3923,
+            "full_wins": 2619
+          },
+          "exact": {
+            "target_success": 333.90379539925874,
+            "target_followup_calls": 1082.360942346543,
+            "target_misses": 2.995918353957885,
+            "target_gains": 3.399713753216576,
+            "reentries": 0.0,
+            "calibration_calls": 1458.5,
+            "full_calls": 4008.860942346543,
+            "full_wins": 2618.403795399259
+          }
+        },
+        "reentry": {
+          "fixed": {
+            "cutoff_node_rank": 1814,
+            "target_calls": 579,
+            "target_wins": 338,
+            "misses": 4,
+            "gains": 12,
+            "calibration_calls": 1472,
+            "full_calls": 3519,
+            "full_wins": 2626
+          },
+          "exact": {
+            "target_success": 340.0129484228066,
+            "target_followup_calls": 622.4991190505091,
+            "target_misses": 2.995918353957885,
+            "target_gains": 9.508866776764469,
+            "reentries": 132.55865830080455,
+            "calibration_calls": 1474.0,
+            "full_calls": 3564.499119050509,
+            "full_wins": 2624.5129484228064
+          }
+        },
+        "difference": {
+          "fixed": {
+            "full_calls_saved": 404,
+            "completions_gained": 7
+          },
+          "exact": {
+            "full_calls_saved": 444.36182329603434,
+            "completions_gained": 6.109153023547833
+          }
+        }
+      }
+    }
+  },
+  "across_fit": {
+    "risk": {
+      "fixed": {
+        "full_calls_saved": {
+          "per_seed": [
+            456,
+            586,
+            953,
+            685,
+            -15
+          ],
+          "mean": 533.0,
+          "sd_across_seeds": 356.5620563099781,
+          "ci95_t4": [
+            90.26973155439691,
+            975.7302684456031
+          ]
+        },
+        "completions_gained": {
+          "per_seed": [
+            5,
+            4,
+            6,
+            4,
+            4
+          ],
+          "mean": 4.6,
+          "sd_across_seeds": 0.8944271909999159,
+          "ci95_t4": [
+            3.4894219579208823,
+            5.710578042079117
+          ]
+        },
+        "permanent_misses": {
+          "per_seed": [
+            1,
+            2,
+            2,
+            2,
+            6
+          ],
+          "mean": 2.6,
+          "sd_across_seeds": 1.9493588689617927,
+          "ci95_t4": [
+            0.17955127283093342,
+            5.020448727169066
+          ]
+        },
+        "permanent_full_calls": {
+          "per_seed": [
+            3852,
+            4003,
+            4207,
+            4176,
+            3988
+          ],
+          "mean": 4045.2,
+          "sd_across_seeds": 146.34445667670505,
+          "ci95_t4": [
+            3863.4893568078446,
+            4226.910643192155
+          ]
+        },
+        "permanent_full_wins": {
+          "per_seed": [
+            2650,
+            2676,
+            2701,
+            2675,
+            2654
+          ],
+          "mean": 2671.2,
+          "sd_across_seeds": 20.437710243566915,
+          "ci95_t4": [
+            2645.8232309848427,
+            2696.576769015157
+          ]
+        },
+        "permanent_target_calls": {
+          "per_seed": [
+            924,
+            1081,
+            1285,
+            1253,
+            1065
+          ],
+          "mean": 1121.6,
+          "sd_across_seeds": 148.20863672539465,
+          "ci95_t4": [
+            937.5746715552172,
+            1305.6253284447826
+          ]
+        },
+        "permanent_target_wins": {
+          "per_seed": [
+            246,
+            232,
+            232,
+            241,
+            254
+          ],
+          "mean": 241.0,
+          "sd_across_seeds": 9.433981132056603,
+          "ci95_t4": [
+            229.28616526859173,
+            252.71383473140827
+          ]
+        },
+        "reentry_misses": {
+          "per_seed": [
+            1,
+            4,
+            7,
+            4,
+            3
+          ],
+          "mean": 3.8,
+          "sd_across_seeds": 2.16794833886788,
+          "ci95_t4": [
+            1.108136597662099,
+            6.4918634023379
+          ]
+        },
+        "reentry_full_calls": {
+          "per_seed": [
+            3396,
+            3417,
+            3254,
+            3491,
+            4003
+          ],
+          "mean": 3512.2,
+          "sd_across_seeds": 287.4746945384932,
+          "ci95_t4": [
+            3155.2530213969285,
+            3869.146978603071
+          ]
+        },
+        "reentry_full_wins": {
+          "per_seed": [
+            2655,
+            2680,
+            2707,
+            2679,
+            2658
+          ],
+          "mean": 2675.8,
+          "sd_across_seeds": 20.921281031523858,
+          "ci95_t4": [
+            2649.822798546854,
+            2701.7772014531465
+          ]
+        },
+        "reentry_target_calls": {
+          "per_seed": [
+            448,
+            473,
+            311,
+            553,
+            1053
+          ],
+          "mean": 567.6,
+          "sd_across_seeds": 285.01017525695465,
+          "ci95_t4": [
+            213.71312626169419,
+            921.4868737383058
+          ]
+        },
+        "reentry_target_wins": {
+          "per_seed": [
+            251,
+            236,
+            238,
+            245,
+            258
+          ],
+          "mean": 245.6,
+          "sd_across_seeds": 9.126883367283709,
+          "ci95_t4": [
+            234.26747750703908,
+            256.9325224929609
+          ]
+        }
+      },
+      "exact": {
+        "full_calls_saved": {
+          "per_seed": [
+            303.53151214798163,
+            471.31356880506155,
+            608.3918072212455,
+            530.1610586604997,
+            132.44778224957872
+          ],
+          "mean": 409.1691458168734,
+          "sd_across_seeds": 191.00043442414042,
+          "ci95_t4": [
+            172.01078275113937,
+            646.3275088826075
+          ]
+        },
+        "completions_gained": {
+          "per_seed": [
+            3.646131867030988,
+            7.514878966004659,
+            7.253643879906377,
+            4.407269386174761,
+            2.5234215590184874
+          ],
+          "mean": 5.069069131627055,
+          "sd_across_seeds": 2.2190878476720237,
+          "ci95_t4": [
+            2.3137076423212246,
+            7.824430620932885
+          ]
+        },
+        "permanent_misses": {
+          "per_seed": [
+            2.9959183414335677,
+            2.9959183414335677,
+            2.9959137122155286,
+            2.9959180123581493,
+            2.995918367345885
+          ],
+          "mean": 2.9959173549573395,
+          "sd_across_seeds": 2.0416258833395205e-06,
+          "ci95_t4": [
+            2.9959148199439825,
+            2.9959198899706965
+          ]
+        },
+        "permanent_full_calls": {
+          "per_seed": [
+            3718.1015642665907,
+            3995.298527077988,
+            4149.327721093,
+            4110.547140719845,
+            4093.030148587839
+          ],
+          "mean": 4013.261020349052,
+          "sd_across_seeds": 174.48753950320273,
+          "ci95_t4": [
+            3796.606124412768,
+            4229.915916285336
+          ]
+        },
+        "permanent_full_wins": {
+          "per_seed": [
+            2648.3718582630927,
+            2673.0819853866233,
+            2700.57343244014,
+            2676.0879326559602,
+            2657.1298220533863
+          ],
+          "mean": 2671.0490061598402,
+          "sd_across_seeds": 20.057493954074957,
+          "ci95_t4": [
+            2646.1443380228757,
+            2695.953674296805
+          ]
+        },
+        "permanent_target_followup_calls": {
+          "per_seed": [
+            787.6015642665908,
+            1068.2985270779884,
+            1223.327721093,
+            1184.547140719845,
+            1168.5301485878388
+          ],
+          "mean": 1086.4610203490527,
+          "sd_across_seeds": 176.5896183553322,
+          "ci95_t4": [
+            867.1960487806941,
+            1305.7259919174112
+          ]
+        },
+        "permanent_target_success": {
+          "per_seed": [
+            228.8718582630925,
+            229.08198538662347,
+            232.0734324401401,
+            229.08793265596012,
+            243.62982205338636
+          ],
+          "mean": 232.54900615984053,
+          "sd_across_seeds": 6.335047962037616,
+          "ci95_t4": [
+            224.6830051784843,
+            240.41500714119675
+          ]
+        },
+        "reentry_misses": {
+          "per_seed": [
+            2.9959183414335677,
+            2.9959183414335677,
+            2.9959137122155286,
+            2.9959180123581493,
+            2.995918367345885
+          ],
+          "mean": 2.9959173549573395,
+          "sd_across_seeds": 2.0416258833395205e-06,
+          "ci95_t4": [
+            2.9959148199439825,
+            2.9959198899706965
+          ]
+        },
+        "reentry_full_calls": {
+          "per_seed": [
+            3414.570052118609,
+            3523.9849582729266,
+            3540.9359138717546,
+            3580.386082059345,
+            3960.5823663382603
+          ],
+          "mean": 3604.0918745321787,
+          "sd_across_seeds": 208.5496043603149,
+          "ci95_t4": [
+            3345.143338958337,
+            3863.0404101060203
+          ]
+        },
+        "reentry_full_wins": {
+          "per_seed": [
+            2652.0179901301235,
+            2680.596864352628,
+            2707.8270763200467,
+            2680.4952020421347,
+            2659.653243612405
+          ],
+          "mean": 2676.118075291468,
+          "sd_across_seeds": 21.774895655778188,
+          "ci95_t4": [
+            2649.0809712910445,
+            2703.1551792918913
+          ]
+        },
+        "reentry_target_followup_calls": {
+          "per_seed": [
+            464.57005211860894,
+            571.4849582729266,
+            590.9359138717546,
+            637.3860820593451,
+            1009.5823663382604
+          ],
+          "mean": 654.7918745321791,
+          "sd_across_seeds": 208.19535442610146,
+          "ci95_t4": [
+            396.28319834801624,
+            913.3005507163421
+          ]
+        },
+        "reentry_target_success": {
+          "per_seed": [
+            232.51799013012348,
+            236.59686435262813,
+            239.32707632004647,
+            233.49520204213488,
+            246.15324361240485
+          ],
+          "mean": 237.6180752914676,
+          "sd_across_seeds": 5.473152817322153,
+          "ci95_t4": [
+            230.82225848153118,
+            244.413892101404
+          ]
+        }
+      },
+      "baselines": {
+        "unaided": {
+          "full_calls": {
+            "per_seed": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean": 0.0,
+            "sd_across_seeds": 0.0,
+            "ci95_t4": [
+              0.0,
+              0.0
+            ]
+          },
+          "full_wins": {
+            "per_seed": [
+              2605,
+              2638,
+              2690,
+              2632,
+              2603
+            ],
+            "mean": 2633.6,
+            "sd_across_seeds": 35.2036929880943,
+            "ci95_t4": [
+              2589.888841812865,
+              2677.311158187135
+            ]
+          }
+        },
+        "immediate_return": {
+          "full_calls": {
+            "per_seed": [
+              1468,
+              1468,
+              1468,
+              1468,
+              1468
+            ],
+            "mean": 1468.0,
+            "sd_across_seeds": 0.0,
+            "ci95_t4": [
+              1468.0,
+              1468.0
+            ]
+          },
+          "full_wins": {
+            "per_seed": [
+              2638,
+              2668,
+              2707,
+              2669,
+              2632
+            ],
+            "mean": 2662.8,
+            "sd_across_seeds": 29.92824752637548,
+            "ci95_t4": [
+              2625.639172517169,
+              2699.9608274828315
+            ]
+          }
+        },
+        "continued_consultation": {
+          "full_calls": {
+            "per_seed": [
+              4393,
+              4386,
+              4384,
+              4384,
+              4381
+            ],
+            "mean": 4385.6,
+            "sd_across_seeds": 4.505552130427525,
+            "ci95_t4": [
+              4380.005618127619,
+              4391.194381872382
+            ]
+          },
+          "full_wins": {
+            "per_seed": [
+              2643,
+              2673,
+              2700,
+              2677,
+              2658
+            ],
+            "mean": 2670.2,
+            "sd_across_seeds": 21.39392437118539,
+            "ci95_t4": [
+              2643.6359343280046,
+              2696.764065671995
+            ]
+          }
+        }
+      }
+    },
+    "uniform": {
+      "fixed": {
+        "full_calls_saved": {
+          "per_seed": [
+            585,
+            686,
+            234,
+            798,
+            404
+          ],
+          "mean": 541.4,
+          "sd_across_seeds": 224.73717983457922,
+          "ci95_t4": [
+            262.351934741558,
+            820.4480652584419
+          ]
+        },
+        "completions_gained": {
+          "per_seed": [
+            8,
+            4,
+            1,
+            4,
+            7
+          ],
+          "mean": 4.8,
+          "sd_across_seeds": 2.7748873851023217,
+          "ci95_t4": [
+            1.354522234848663,
+            8.245477765151337
+          ]
+        },
+        "permanent_misses": {
+          "per_seed": [
+            2,
+            4,
+            1,
+            2,
+            4
+          ],
+          "mean": 2.6,
+          "sd_across_seeds": 1.3416407864998738,
+          "ci95_t4": [
+            0.934132936881324,
+            4.265867063118677
+          ]
+        },
+        "permanent_full_calls": {
+          "per_seed": [
+            3983,
+            4095,
+            4024,
+            4207,
+            3923
+          ],
+          "mean": 4046.4,
+          "sd_across_seeds": 109.43399837344882,
+          "ci95_t4": [
+            3910.5197440401994,
+            4182.2802559598
+          ]
+        },
+        "permanent_full_wins": {
+          "per_seed": [
+            2610,
+            2649,
+            2689,
+            2638,
+            2619
+          ],
+          "mean": 2641.0,
+          "sd_across_seeds": 30.911163032147464,
+          "ci95_t4": [
+            2602.6187217203756,
+            2679.3812782796244
+          ]
+        },
+        "permanent_target_calls": {
+          "per_seed": [
+            1058,
+            1173,
+            1097,
+            1279,
+            998
+          ],
+          "mean": 1121.0,
+          "sd_across_seeds": 108.79108419351284,
+          "ci95_t4": [
+            985.9180274313605,
+            1256.0819725686395
+          ]
+        },
+        "permanent_target_wins": {
+          "per_seed": [
+            337,
+            334,
+            344,
+            337,
+            331
+          ],
+          "mean": 336.6,
+          "sd_across_seeds": 4.8270073544588685,
+          "ci95_t4": [
+            330.60647874890367,
+            342.5935212510964
+          ]
+        },
+        "reentry_misses": {
+          "per_seed": [
+            2,
+            4,
+            1,
+            4,
+            4
+          ],
+          "mean": 3.0,
+          "sd_across_seeds": 1.4142135623730951,
+          "ci95_t4": [
+            1.2440219338298344,
+            4.755978066170165
+          ]
+        },
+        "reentry_full_calls": {
+          "per_seed": [
+            3398,
+            3409,
+            3790,
+            3409,
+            3519
+          ],
+          "mean": 3505.0,
+          "sd_across_seeds": 166.80977189601333,
+          "ci95_t4": [
+            3297.878311688138,
+            3712.121688311862
+          ]
+        },
+        "reentry_full_wins": {
+          "per_seed": [
+            2618,
+            2653,
+            2690,
+            2642,
+            2626
+          ],
+          "mean": 2645.8,
+          "sd_across_seeds": 28.217016142746207,
+          "ci95_t4": [
+            2610.763946918818,
+            2680.8360530811824
+          ]
+        },
+        "reentry_target_calls": {
+          "per_seed": [
+            455,
+            471,
+            847,
+            469,
+            579
+          ],
+          "mean": 564.2,
+          "sd_across_seeds": 165.73231429024335,
+          "ci95_t4": [
+            358.41615200681366,
+            769.9838479931864
+          ]
+        },
+        "reentry_target_wins": {
+          "per_seed": [
+            345,
+            338,
+            345,
+            341,
+            338
+          ],
+          "mean": 341.4,
+          "sd_across_seeds": 3.5071355833500366,
+          "ci95_t4": [
+            337.0453160093349,
+            345.75468399066506
+          ]
+        }
+      },
+      "exact": {
+        "full_calls_saved": {
+          "per_seed": [
+            514.3304157048333,
+            557.1028010574651,
+            374.06058642519747,
+            565.9648320193573,
+            444.36182329603434
+          ],
+          "mean": 491.1640917005775,
+          "sd_across_seeds": 81.2148785435151,
+          "ci95_t4": [
+            390.3225008946034,
+            592.0056825065516
+          ]
+        },
+        "completions_gained": {
+          "per_seed": [
+            7.664964930869019,
+            5.722226428014665,
+            4.461251819042445,
+            7.690865547660735,
+            6.109153023547833
+          ],
+          "mean": 6.3296923498269395,
+          "sd_across_seeds": 1.3733597305386687,
+          "ci95_t4": [
+            4.624441015834252,
+            8.034943683819627
+          ]
+        },
+        "permanent_misses": {
+          "per_seed": [
+            2.995918353957885,
+            2.9959183664129636,
+            2.9959170741268526,
+            2.9959183414335677,
+            2.995918353957885
+          ],
+          "mean": 2.995918097977831,
+          "sd_across_seeds": 5.72418229550349e-07,
+          "ci95_t4": [
+            2.995917387226723,
+            2.9959188087289386
+          ]
+        },
+        "permanent_full_calls": {
+          "per_seed": [
+            3926.4964521762768,
+            4154.105698745282,
+            3893.1760528147634,
+            4121.887151884552,
+            4008.860942346543
+          ],
+          "mean": 4020.905259593483,
+          "sd_across_seeds": 115.44754038211698,
+          "ci95_t4": [
+            3877.558205019833,
+            4164.252314167133
+          ]
+        },
+        "permanent_full_wins": {
+          "per_seed": [
+            2608.827825849601,
+            2647.217186077923,
+            2686.2338494061964,
+            2637.555427050257,
+            2618.403795399259
+          ],
+          "mean": 2639.647616756648,
+          "sd_across_seeds": 30.137651564835487,
+          "ci95_t4": [
+            2602.2267798181824,
+            2677.0684536951135
+          ]
+        },
+        "permanent_target_followup_calls": {
+          "per_seed": [
+            998.4964521762766,
+            1229.105698745282,
+            966.1760528147631,
+            1192.3871518845513,
+            1082.360942346543
+          ],
+          "mean": 1093.7052595934833,
+          "sd_across_seeds": 115.68113925124251,
+          "ci95_t4": [
+            950.0681537140192,
+            1237.3423654729474
+          ]
+        },
+        "permanent_target_success": {
+          "per_seed": [
+            336.3278258496012,
+            336.21718607792315,
+            341.2338494061964,
+            340.0554270502572,
+            333.90379539925874
+          ],
+          "mean": 337.5476167566473,
+          "sd_across_seeds": 3.0171506984115517,
+          "ci95_t4": [
+            333.8013293572743,
+            341.2939041560203
+          ]
+        },
+        "reentry_misses": {
+          "per_seed": [
+            2.995918353957885,
+            2.9959183664129636,
+            2.9959170741268526,
+            2.9959183414335677,
+            2.995918353957885
+          ],
+          "mean": 2.995918097977831,
+          "sd_across_seeds": 5.72418229550349e-07,
+          "ci95_t4": [
+            2.995917387226723,
+            2.9959188087289386
+          ]
+        },
+        "reentry_full_calls": {
+          "per_seed": [
+            3412.1660364714435,
+            3597.002897687817,
+            3519.115466389566,
+            3555.9223198651944,
+            3564.499119050509
+          ],
+          "mean": 3529.7411678929057,
+          "sd_across_seeds": 71.33464313271332,
+          "ci95_t4": [
+            3441.1675096903023,
+            3618.314826095509
+          ]
+        },
+        "reentry_full_wins": {
+          "per_seed": [
+            2616.4927907804704,
+            2652.939412505938,
+            2690.695101225239,
+            2645.246292597918,
+            2624.5129484228064
+          ],
+          "mean": 2645.9773091064744,
+          "sd_across_seeds": 29.063472785150342,
+          "ci95_t4": [
+            2609.8902412863786,
+            2682.0643769265703
+          ]
+        },
+        "reentry_target_followup_calls": {
+          "per_seed": [
+            467.6660364714434,
+            654.502897687817,
+            575.6154663895661,
+            608.4223198651941,
+            622.4991190505091
+          ],
+          "mean": 585.741167892906,
+          "sd_across_seeds": 71.82970068783094,
+          "ci95_t4": [
+            496.55281454707415,
+            674.9295212387378
+          ]
+        },
+        "reentry_target_success": {
+          "per_seed": [
+            343.9927907804702,
+            341.9394125059378,
+            345.69510122523883,
+            347.74629259791794,
+            340.0129484228066
+          ],
+          "mean": 343.8773091064743,
+          "sd_across_seeds": 3.0403726822949912,
+          "ci95_t4": [
+            340.1021878057464,
+            347.6524304072022
+          ]
+        }
+      },
+      "baselines": {
+        "unaided": {
+          "full_calls": {
+            "per_seed": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "mean": 0.0,
+            "sd_across_seeds": 0.0,
+            "ci95_t4": [
+              0.0,
+              0.0
+            ]
+          },
+          "full_wins": {
+            "per_seed": [
+              2605,
+              2638,
+              2690,
+              2632,
+              2603
+            ],
+            "mean": 2633.6,
+            "sd_across_seeds": 35.2036929880943,
+            "ci95_t4": [
+              2589.888841812865,
+              2677.311158187135
+            ]
+          }
+        },
+        "immediate_return": {
+          "full_calls": {
+            "per_seed": [
+              1468,
+              1468,
+              1468,
+              1468,
+              1468
+            ],
+            "mean": 1468.0,
+            "sd_across_seeds": 0.0,
+            "ci95_t4": [
+              1468.0,
+              1468.0
+            ]
+          },
+          "full_wins": {
+            "per_seed": [
+              2607,
+              2641,
+              2690,
+              2638,
+              2609
+            ],
+            "mean": 2637.0,
+            "sd_across_seeds": 33.57826678076163,
+            "ci95_t4": [
+              2595.307075016247,
+              2678.692924983753
+            ]
+          }
+        },
+        "continued_consultation": {
+          "full_calls": {
+            "per_seed": [
+              4388,
+              4382,
+              4386,
+              4391,
+              4385
+            ],
+            "mean": 4386.4,
+            "sd_across_seeds": 3.361547262794322,
+            "ci95_t4": [
+              4382.226087785528,
+              4390.573912214471
+            ]
+          },
+          "full_wins": {
+            "per_seed": [
+              2606,
+              2647,
+              2682,
+              2638,
+              2618
+            ],
+            "mean": 2638.2,
+            "sd_across_seeds": 29.329166370696594,
+            "ci95_t4": [
+              2601.783030020177,
+              2674.6169699798224
+            ]
+          }
+        }
+      }
+    }
+  },
+  "cohorts": {
+    "original_two_rechecked": [
+      "181119",
+      "181120"
+    ],
+    "new_three_training_replicates": [
+      "181121",
+      "181122",
+      "181123"
+    ]
+  },
+  "interpretation": "Five independent listener initializations on the same original corpus; no new tasks. Exact split expectations condition on each fitted listener. Across-fit t4 intervals are descriptive small-sample initialization intervals, not task-population intervals or hard risk guarantees."
+}

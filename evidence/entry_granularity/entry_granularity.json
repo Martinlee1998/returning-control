@@ -1,0 +1,1771 @@
+{
+  "schema": 1,
+  "endpoint": "archived strict all-five success with immediate return after third consultation",
+  "domain_fixed_quotas": {
+    "alchemy": 376,
+    "scene": 560,
+    "tangram": 532
+  },
+  "fits": {
+    "181119": {
+      "coverage": {
+        "alchemy": {
+          "excluded_original_incomplete_tasks": [
+            "train-D11009"
+          ],
+          "tasks": 1505,
+          "unaided": 686,
+          "eligible_tasks": 1504,
+          "full_suffix_candidate_tasks": 651
+        },
+        "scene": {
+          "excluded_original_incomplete_tasks": [
+            "train-1443",
+            "train-4469"
+          ],
+          "tasks": 2242,
+          "unaided": 768,
+          "eligible_tasks": 2240,
+          "full_suffix_candidate_tasks": 957
+        },
+        "tangram": {
+          "excluded_original_incomplete_tasks": [
+            "train-2907",
+            "train-4885"
+          ],
+          "tasks": 2130,
+          "unaided": 1151,
+          "eligible_tasks": 2105,
+          "full_suffix_candidate_tasks": 933
+        }
+      },
+      "one_per_eligible_block": {
+        "2": {
+          "pooled": {
+            "risk": {
+              "calls": 2936,
+              "rescues": 67,
+              "spoils": 34,
+              "archived_full_suffix_recipients": 1809,
+              "completions": 2638,
+              "exact": {
+                "calls": "2936",
+                "rescues": "67",
+                "spoils": "34",
+                "archived_full_suffix_recipients": "1809",
+                "completions": "2638"
+              }
+            },
+            "uniform": {
+              "calls": 2936,
+              "rescues": 41,
+              "spoils": 38.5,
+              "archived_full_suffix_recipients": 1278,
+              "completions": 2607.5,
+              "exact": {
+                "calls": "2936",
+                "rescues": "41",
+                "spoils": "77/2",
+                "archived_full_suffix_recipients": "1278",
+                "completions": "5215/2"
+              }
+            },
+            "risk_minus_uniform_completions": 30.5,
+            "risk_minus_uniform_completions_exact": "61/2",
+            "complete_blocks": 2936,
+            "eligible_blocks": 2936
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 752,
+                "rescues": 17,
+                "spoils": 12,
+                "archived_full_suffix_recipients": 477,
+                "completions": 691,
+                "exact": {
+                  "calls": "752",
+                  "rescues": "17",
+                  "spoils": "12",
+                  "archived_full_suffix_recipients": "477",
+                  "completions": "691"
+                }
+              },
+              "uniform": {
+                "calls": 752,
+                "rescues": 10,
+                "spoils": 11,
+                "archived_full_suffix_recipients": 325.5,
+                "completions": 685,
+                "exact": {
+                  "calls": "752",
+                  "rescues": "10",
+                  "spoils": "11",
+                  "archived_full_suffix_recipients": "651/2",
+                  "completions": "685"
+                }
+              },
+              "risk_minus_uniform_completions": 6,
+              "risk_minus_uniform_completions_exact": "6",
+              "complete_blocks": 752,
+              "eligible_blocks": 752
+            },
+            "scene": {
+              "risk": {
+                "calls": 1120,
+                "rescues": 29,
+                "spoils": 7,
+                "archived_full_suffix_recipients": 677,
+                "completions": 790,
+                "exact": {
+                  "calls": "1120",
+                  "rescues": "29",
+                  "spoils": "7",
+                  "archived_full_suffix_recipients": "677",
+                  "completions": "790"
+                }
+              },
+              "uniform": {
+                "calls": 1120,
+                "rescues": 20,
+                "spoils": 7,
+                "archived_full_suffix_recipients": 478.5,
+                "completions": 781,
+                "exact": {
+                  "calls": "1120",
+                  "rescues": "20",
+                  "spoils": "7",
+                  "archived_full_suffix_recipients": "957/2",
+                  "completions": "781"
+                }
+              },
+              "risk_minus_uniform_completions": 9,
+              "risk_minus_uniform_completions_exact": "9",
+              "complete_blocks": 1120,
+              "eligible_blocks": 1120
+            },
+            "tangram": {
+              "risk": {
+                "calls": 1064,
+                "rescues": 21,
+                "spoils": 15,
+                "archived_full_suffix_recipients": 655,
+                "completions": 1157,
+                "exact": {
+                  "calls": "1064",
+                  "rescues": "21",
+                  "spoils": "15",
+                  "archived_full_suffix_recipients": "655",
+                  "completions": "1157"
+                }
+              },
+              "uniform": {
+                "calls": 1064,
+                "rescues": 11,
+                "spoils": 20.5,
+                "archived_full_suffix_recipients": 474,
+                "completions": 1141.5,
+                "exact": {
+                  "calls": "1064",
+                  "rescues": "11",
+                  "spoils": "41/2",
+                  "archived_full_suffix_recipients": "474",
+                  "completions": "2283/2"
+                }
+              },
+              "risk_minus_uniform_completions": 15.5,
+              "risk_minus_uniform_completions_exact": "31/2",
+              "complete_blocks": 1064,
+              "eligible_blocks": 1064
+            }
+          }
+        },
+        "4": {
+          "pooled": {
+            "risk": {
+              "calls": 1468,
+              "rescues": 52,
+              "spoils": 19,
+              "archived_full_suffix_recipients": 1468,
+              "completions": 2638,
+              "exact": {
+                "calls": "1468",
+                "rescues": "52",
+                "spoils": "19",
+                "archived_full_suffix_recipients": "1468",
+                "completions": "2638"
+              }
+            },
+            "uniform": {
+              "calls": 1468,
+              "rescues": 20.5,
+              "spoils": 18.916666666666668,
+              "archived_full_suffix_recipients": 638.5,
+              "completions": 2606.5833333333335,
+              "exact": {
+                "calls": "1468",
+                "rescues": "41/2",
+                "spoils": "227/12",
+                "archived_full_suffix_recipients": "1277/2",
+                "completions": "31279/12"
+              }
+            },
+            "risk_minus_uniform_completions": 31.416666666666668,
+            "risk_minus_uniform_completions_exact": "377/12",
+            "complete_blocks": 1468,
+            "eligible_blocks": 1468
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 376,
+                "rescues": 13,
+                "spoils": 7,
+                "archived_full_suffix_recipients": 376,
+                "completions": 692,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "13",
+                  "spoils": "7",
+                  "archived_full_suffix_recipients": "376",
+                  "completions": "692"
+                }
+              },
+              "uniform": {
+                "calls": 376,
+                "rescues": 5,
+                "spoils": 5.5,
+                "archived_full_suffix_recipients": 162.75,
+                "completions": 685.5,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "5",
+                  "spoils": "11/2",
+                  "archived_full_suffix_recipients": "651/4",
+                  "completions": "1371/2"
+                }
+              },
+              "risk_minus_uniform_completions": 6.5,
+              "risk_minus_uniform_completions_exact": "13/2",
+              "complete_blocks": 376,
+              "eligible_blocks": 376
+            },
+            "scene": {
+              "risk": {
+                "calls": 560,
+                "rescues": 23,
+                "spoils": 4,
+                "archived_full_suffix_recipients": 560,
+                "completions": 787,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "23",
+                  "spoils": "4",
+                  "archived_full_suffix_recipients": "560",
+                  "completions": "787"
+                }
+              },
+              "uniform": {
+                "calls": 560,
+                "rescues": 10,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 239.25,
+                "completions": 774.5,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "10",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "957/4",
+                  "completions": "1549/2"
+                }
+              },
+              "risk_minus_uniform_completions": 12.5,
+              "risk_minus_uniform_completions_exact": "25/2",
+              "complete_blocks": 560,
+              "eligible_blocks": 560
+            },
+            "tangram": {
+              "risk": {
+                "calls": 532,
+                "rescues": 16,
+                "spoils": 8,
+                "archived_full_suffix_recipients": 532,
+                "completions": 1159,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "16",
+                  "spoils": "8",
+                  "archived_full_suffix_recipients": "532",
+                  "completions": "1159"
+                }
+              },
+              "uniform": {
+                "calls": 532,
+                "rescues": 5.5,
+                "spoils": 9.916666666666666,
+                "archived_full_suffix_recipients": 236.5,
+                "completions": 1146.5833333333333,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "11/2",
+                  "spoils": "119/12",
+                  "archived_full_suffix_recipients": "473/2",
+                  "completions": "13759/12"
+                }
+              },
+              "risk_minus_uniform_completions": 12.416666666666666,
+              "risk_minus_uniform_completions_exact": "149/12",
+              "complete_blocks": 532,
+              "eligible_blocks": 532
+            }
+          }
+        },
+        "8": {
+          "pooled": {
+            "risk": {
+              "calls": 734,
+              "rescues": 35,
+              "spoils": 7,
+              "archived_full_suffix_recipients": 734,
+              "completions": 2633,
+              "exact": {
+                "calls": "734",
+                "rescues": "35",
+                "spoils": "7",
+                "archived_full_suffix_recipients": "734",
+                "completions": "2633"
+              }
+            },
+            "uniform": {
+              "calls": 734,
+              "rescues": 10.25,
+              "spoils": 9.410714285714286,
+              "archived_full_suffix_recipients": 319.0357142857143,
+              "completions": 2605.839285714286,
+              "exact": {
+                "calls": "734",
+                "rescues": "41/4",
+                "spoils": "527/56",
+                "archived_full_suffix_recipients": "8933/28",
+                "completions": "145927/56"
+              }
+            },
+            "risk_minus_uniform_completions": 27.160714285714285,
+            "risk_minus_uniform_completions_exact": "1521/56",
+            "complete_blocks": 734,
+            "eligible_blocks": 734
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 188,
+                "rescues": 9,
+                "spoils": 2,
+                "archived_full_suffix_recipients": 188,
+                "completions": 693,
+                "exact": {
+                  "calls": "188",
+                  "rescues": "9",
+                  "spoils": "2",
+                  "archived_full_suffix_recipients": "188",
+                  "completions": "693"
+                }
+              },
+              "uniform": {
+                "calls": 188,
+                "rescues": 2.5,
+                "spoils": 2.75,
+                "archived_full_suffix_recipients": 81.375,
+                "completions": 685.75,
+                "exact": {
+                  "calls": "188",
+                  "rescues": "5/2",
+                  "spoils": "11/4",
+                  "archived_full_suffix_recipients": "651/8",
+                  "completions": "2743/4"
+                }
+              },
+              "risk_minus_uniform_completions": 7.25,
+              "risk_minus_uniform_completions_exact": "29/4",
+              "complete_blocks": 188,
+              "eligible_blocks": 188
+            },
+            "scene": {
+              "risk": {
+                "calls": 280,
+                "rescues": 14,
+                "spoils": 1,
+                "archived_full_suffix_recipients": 280,
+                "completions": 781,
+                "exact": {
+                  "calls": "280",
+                  "rescues": "14",
+                  "spoils": "1",
+                  "archived_full_suffix_recipients": "280",
+                  "completions": "781"
+                }
+              },
+              "uniform": {
+                "calls": 280,
+                "rescues": 5,
+                "spoils": 1.75,
+                "archived_full_suffix_recipients": 119.625,
+                "completions": 771.25,
+                "exact": {
+                  "calls": "280",
+                  "rescues": "5",
+                  "spoils": "7/4",
+                  "archived_full_suffix_recipients": "957/8",
+                  "completions": "3085/4"
+                }
+              },
+              "risk_minus_uniform_completions": 9.75,
+              "risk_minus_uniform_completions_exact": "39/4",
+              "complete_blocks": 280,
+              "eligible_blocks": 280
+            },
+            "tangram": {
+              "risk": {
+                "calls": 266,
+                "rescues": 12,
+                "spoils": 4,
+                "archived_full_suffix_recipients": 266,
+                "completions": 1159,
+                "exact": {
+                  "calls": "266",
+                  "rescues": "12",
+                  "spoils": "4",
+                  "archived_full_suffix_recipients": "266",
+                  "completions": "1159"
+                }
+              },
+              "uniform": {
+                "calls": 266,
+                "rescues": 2.75,
+                "spoils": 4.910714285714286,
+                "archived_full_suffix_recipients": 118.03571428571429,
+                "completions": 1148.8392857142858,
+                "exact": {
+                  "calls": "266",
+                  "rescues": "11/4",
+                  "spoils": "275/56",
+                  "archived_full_suffix_recipients": "3305/28",
+                  "completions": "64335/56"
+                }
+              },
+              "risk_minus_uniform_completions": 10.160714285714286,
+              "risk_minus_uniform_completions_exact": "569/56",
+              "complete_blocks": 266,
+              "eligible_blocks": 266
+            }
+          }
+        }
+      },
+      "fixed_1468": {
+        "2": {
+          "pooled": {
+            "risk": {
+              "calls": 1468,
+              "rescues": 33.5,
+              "spoils": 17,
+              "archived_full_suffix_recipients": 904.5,
+              "completions": 2621.5,
+              "exact": {
+                "calls": "1468",
+                "rescues": "67/2",
+                "spoils": "17",
+                "archived_full_suffix_recipients": "1809/2",
+                "completions": "5243/2"
+              }
+            },
+            "uniform": {
+              "calls": 1468,
+              "rescues": 20.5,
+              "spoils": 19.25,
+              "archived_full_suffix_recipients": 639,
+              "completions": 2606.25,
+              "exact": {
+                "calls": "1468",
+                "rescues": "41/2",
+                "spoils": "77/4",
+                "archived_full_suffix_recipients": "639",
+                "completions": "10425/4"
+              }
+            },
+            "risk_minus_uniform_completions": 15.25,
+            "risk_minus_uniform_completions_exact": "61/4",
+            "complete_blocks": 2936,
+            "eligible_blocks": 2936
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 376,
+                "rescues": 8.5,
+                "spoils": 6,
+                "archived_full_suffix_recipients": 238.5,
+                "completions": 688.5,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "17/2",
+                  "spoils": "6",
+                  "archived_full_suffix_recipients": "477/2",
+                  "completions": "1377/2"
+                }
+              },
+              "uniform": {
+                "calls": 376,
+                "rescues": 5,
+                "spoils": 5.5,
+                "archived_full_suffix_recipients": 162.75,
+                "completions": 685.5,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "5",
+                  "spoils": "11/2",
+                  "archived_full_suffix_recipients": "651/4",
+                  "completions": "1371/2"
+                }
+              },
+              "risk_minus_uniform_completions": 3,
+              "risk_minus_uniform_completions_exact": "3",
+              "complete_blocks": 752,
+              "eligible_blocks": 752,
+              "eligible_block_selection_probability": "1/2"
+            },
+            "scene": {
+              "risk": {
+                "calls": 560,
+                "rescues": 14.5,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 338.5,
+                "completions": 779,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "29/2",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "677/2",
+                  "completions": "779"
+                }
+              },
+              "uniform": {
+                "calls": 560,
+                "rescues": 10,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 239.25,
+                "completions": 774.5,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "10",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "957/4",
+                  "completions": "1549/2"
+                }
+              },
+              "risk_minus_uniform_completions": 4.5,
+              "risk_minus_uniform_completions_exact": "9/2",
+              "complete_blocks": 1120,
+              "eligible_blocks": 1120,
+              "eligible_block_selection_probability": "1/2"
+            },
+            "tangram": {
+              "risk": {
+                "calls": 532,
+                "rescues": 10.5,
+                "spoils": 7.5,
+                "archived_full_suffix_recipients": 327.5,
+                "completions": 1154,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "21/2",
+                  "spoils": "15/2",
+                  "archived_full_suffix_recipients": "655/2",
+                  "completions": "1154"
+                }
+              },
+              "uniform": {
+                "calls": 532,
+                "rescues": 5.5,
+                "spoils": 10.25,
+                "archived_full_suffix_recipients": 237,
+                "completions": 1146.25,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "11/2",
+                  "spoils": "41/4",
+                  "archived_full_suffix_recipients": "237",
+                  "completions": "4585/4"
+                }
+              },
+              "risk_minus_uniform_completions": 7.75,
+              "risk_minus_uniform_completions_exact": "31/4",
+              "complete_blocks": 1064,
+              "eligible_blocks": 1064,
+              "eligible_block_selection_probability": "1/2"
+            }
+          }
+        },
+        "4": {
+          "pooled": {
+            "risk": {
+              "calls": 1468,
+              "rescues": 52,
+              "spoils": 19,
+              "archived_full_suffix_recipients": 1468,
+              "completions": 2638,
+              "exact": {
+                "calls": "1468",
+                "rescues": "52",
+                "spoils": "19",
+                "archived_full_suffix_recipients": "1468",
+                "completions": "2638"
+              }
+            },
+            "uniform": {
+              "calls": 1468,
+              "rescues": 20.5,
+              "spoils": 18.916666666666668,
+              "archived_full_suffix_recipients": 638.5,
+              "completions": 2606.5833333333335,
+              "exact": {
+                "calls": "1468",
+                "rescues": "41/2",
+                "spoils": "227/12",
+                "archived_full_suffix_recipients": "1277/2",
+                "completions": "31279/12"
+              }
+            },
+            "risk_minus_uniform_completions": 31.416666666666668,
+            "risk_minus_uniform_completions_exact": "377/12",
+            "complete_blocks": 1468,
+            "eligible_blocks": 1468
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 376,
+                "rescues": 13,
+                "spoils": 7,
+                "archived_full_suffix_recipients": 376,
+                "completions": 692,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "13",
+                  "spoils": "7",
+                  "archived_full_suffix_recipients": "376",
+                  "completions": "692"
+                }
+              },
+              "uniform": {
+                "calls": 376,
+                "rescues": 5,
+                "spoils": 5.5,
+                "archived_full_suffix_recipients": 162.75,
+                "completions": 685.5,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "5",
+                  "spoils": "11/2",
+                  "archived_full_suffix_recipients": "651/4",
+                  "completions": "1371/2"
+                }
+              },
+              "risk_minus_uniform_completions": 6.5,
+              "risk_minus_uniform_completions_exact": "13/2",
+              "complete_blocks": 376,
+              "eligible_blocks": 376
+            },
+            "scene": {
+              "risk": {
+                "calls": 560,
+                "rescues": 23,
+                "spoils": 4,
+                "archived_full_suffix_recipients": 560,
+                "completions": 787,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "23",
+                  "spoils": "4",
+                  "archived_full_suffix_recipients": "560",
+                  "completions": "787"
+                }
+              },
+              "uniform": {
+                "calls": 560,
+                "rescues": 10,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 239.25,
+                "completions": 774.5,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "10",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "957/4",
+                  "completions": "1549/2"
+                }
+              },
+              "risk_minus_uniform_completions": 12.5,
+              "risk_minus_uniform_completions_exact": "25/2",
+              "complete_blocks": 560,
+              "eligible_blocks": 560
+            },
+            "tangram": {
+              "risk": {
+                "calls": 532,
+                "rescues": 16,
+                "spoils": 8,
+                "archived_full_suffix_recipients": 532,
+                "completions": 1159,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "16",
+                  "spoils": "8",
+                  "archived_full_suffix_recipients": "532",
+                  "completions": "1159"
+                }
+              },
+              "uniform": {
+                "calls": 532,
+                "rescues": 5.5,
+                "spoils": 9.916666666666666,
+                "archived_full_suffix_recipients": 236.5,
+                "completions": 1146.5833333333333,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "11/2",
+                  "spoils": "119/12",
+                  "archived_full_suffix_recipients": "473/2",
+                  "completions": "13759/12"
+                }
+              },
+              "risk_minus_uniform_completions": 12.416666666666666,
+              "risk_minus_uniform_completions_exact": "149/12",
+              "complete_blocks": 532,
+              "eligible_blocks": 532
+            }
+          }
+        },
+        "8": {
+          "pooled": {
+            "risk": {
+              "calls": 1468,
+              "rescues": 53,
+              "spoils": 19,
+              "archived_full_suffix_recipients": 1234,
+              "completions": 2639,
+              "exact": {
+                "calls": "1468",
+                "rescues": "53",
+                "spoils": "19",
+                "archived_full_suffix_recipients": "1234",
+                "completions": "2639"
+              }
+            },
+            "uniform": {
+              "calls": 1468,
+              "rescues": 20.5,
+              "spoils": 18.821428571428573,
+              "archived_full_suffix_recipients": 638.0714285714286,
+              "completions": 2606.6785714285716,
+              "exact": {
+                "calls": "1468",
+                "rescues": "41/2",
+                "spoils": "527/28",
+                "archived_full_suffix_recipients": "8933/14",
+                "completions": "72987/28"
+              }
+            },
+            "risk_minus_uniform_completions": 32.32142857142857,
+            "risk_minus_uniform_completions_exact": "905/28",
+            "complete_blocks": 734,
+            "eligible_blocks": 734
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 376,
+                "rescues": 12,
+                "spoils": 7,
+                "archived_full_suffix_recipients": 319,
+                "completions": 691,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "12",
+                  "spoils": "7",
+                  "archived_full_suffix_recipients": "319",
+                  "completions": "691"
+                }
+              },
+              "uniform": {
+                "calls": 376,
+                "rescues": 5,
+                "spoils": 5.5,
+                "archived_full_suffix_recipients": 162.75,
+                "completions": 685.5,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "5",
+                  "spoils": "11/2",
+                  "archived_full_suffix_recipients": "651/4",
+                  "completions": "1371/2"
+                }
+              },
+              "risk_minus_uniform_completions": 5.5,
+              "risk_minus_uniform_completions_exact": "11/2",
+              "complete_blocks": 188,
+              "eligible_blocks": 188
+            },
+            "scene": {
+              "risk": {
+                "calls": 560,
+                "rescues": 23,
+                "spoils": 4,
+                "archived_full_suffix_recipients": 461,
+                "completions": 787,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "23",
+                  "spoils": "4",
+                  "archived_full_suffix_recipients": "461",
+                  "completions": "787"
+                }
+              },
+              "uniform": {
+                "calls": 560,
+                "rescues": 10,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 239.25,
+                "completions": 774.5,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "10",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "957/4",
+                  "completions": "1549/2"
+                }
+              },
+              "risk_minus_uniform_completions": 12.5,
+              "risk_minus_uniform_completions_exact": "25/2",
+              "complete_blocks": 280,
+              "eligible_blocks": 280
+            },
+            "tangram": {
+              "risk": {
+                "calls": 532,
+                "rescues": 18,
+                "spoils": 8,
+                "archived_full_suffix_recipients": 454,
+                "completions": 1161,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "18",
+                  "spoils": "8",
+                  "archived_full_suffix_recipients": "454",
+                  "completions": "1161"
+                }
+              },
+              "uniform": {
+                "calls": 532,
+                "rescues": 5.5,
+                "spoils": 9.821428571428571,
+                "archived_full_suffix_recipients": 236.07142857142858,
+                "completions": 1146.6785714285713,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "11/2",
+                  "spoils": "275/28",
+                  "archived_full_suffix_recipients": "3305/14",
+                  "completions": "32107/28"
+                }
+              },
+              "risk_minus_uniform_completions": 14.321428571428571,
+              "risk_minus_uniform_completions_exact": "401/28",
+              "complete_blocks": 266,
+              "eligible_blocks": 266
+            }
+          }
+        }
+      }
+    },
+    "181120": {
+      "coverage": {
+        "alchemy": {
+          "excluded_original_incomplete_tasks": [
+            "train-D11009"
+          ],
+          "tasks": 1505,
+          "unaided": 679,
+          "eligible_tasks": 1504,
+          "full_suffix_candidate_tasks": 664
+        },
+        "scene": {
+          "excluded_original_incomplete_tasks": [
+            "train-1443",
+            "train-4469"
+          ],
+          "tasks": 2242,
+          "unaided": 767,
+          "eligible_tasks": 2240,
+          "full_suffix_candidate_tasks": 998
+        },
+        "tangram": {
+          "excluded_original_incomplete_tasks": [
+            "train-2907",
+            "train-4885"
+          ],
+          "tasks": 2130,
+          "unaided": 1192,
+          "eligible_tasks": 2087,
+          "full_suffix_candidate_tasks": 928
+        }
+      },
+      "one_per_eligible_block": {
+        "2": {
+          "pooled": {
+            "risk": {
+              "calls": 2936,
+              "rescues": 65,
+              "spoils": 33,
+              "archived_full_suffix_recipients": 1856,
+              "completions": 2670,
+              "exact": {
+                "calls": "2936",
+                "rescues": "65",
+                "spoils": "33",
+                "archived_full_suffix_recipients": "1856",
+                "completions": "2670"
+              }
+            },
+            "uniform": {
+              "calls": 2936,
+              "rescues": 39,
+              "spoils": 35,
+              "archived_full_suffix_recipients": 1304.5,
+              "completions": 2642,
+              "exact": {
+                "calls": "2936",
+                "rescues": "39",
+                "spoils": "35",
+                "archived_full_suffix_recipients": "2609/2",
+                "completions": "2642"
+              }
+            },
+            "risk_minus_uniform_completions": 28,
+            "risk_minus_uniform_completions_exact": "28",
+            "complete_blocks": 2936,
+            "eligible_blocks": 2936
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 752,
+                "rescues": 20,
+                "spoils": 7,
+                "archived_full_suffix_recipients": 480,
+                "completions": 692,
+                "exact": {
+                  "calls": "752",
+                  "rescues": "20",
+                  "spoils": "7",
+                  "archived_full_suffix_recipients": "480",
+                  "completions": "692"
+                }
+              },
+              "uniform": {
+                "calls": 752,
+                "rescues": 12.5,
+                "spoils": 10.5,
+                "archived_full_suffix_recipients": 332,
+                "completions": 681,
+                "exact": {
+                  "calls": "752",
+                  "rescues": "25/2",
+                  "spoils": "21/2",
+                  "archived_full_suffix_recipients": "332",
+                  "completions": "681"
+                }
+              },
+              "risk_minus_uniform_completions": 11,
+              "risk_minus_uniform_completions_exact": "11",
+              "complete_blocks": 752,
+              "eligible_blocks": 752
+            },
+            "scene": {
+              "risk": {
+                "calls": 1120,
+                "rescues": 26,
+                "spoils": 12,
+                "archived_full_suffix_recipients": 714,
+                "completions": 781,
+                "exact": {
+                  "calls": "1120",
+                  "rescues": "26",
+                  "spoils": "12",
+                  "archived_full_suffix_recipients": "714",
+                  "completions": "781"
+                }
+              },
+              "uniform": {
+                "calls": 1120,
+                "rescues": 16.5,
+                "spoils": 7,
+                "archived_full_suffix_recipients": 499,
+                "completions": 776.5,
+                "exact": {
+                  "calls": "1120",
+                  "rescues": "33/2",
+                  "spoils": "7",
+                  "archived_full_suffix_recipients": "499",
+                  "completions": "1553/2"
+                }
+              },
+              "risk_minus_uniform_completions": 4.5,
+              "risk_minus_uniform_completions_exact": "9/2",
+              "complete_blocks": 1120,
+              "eligible_blocks": 1120
+            },
+            "tangram": {
+              "risk": {
+                "calls": 1064,
+                "rescues": 19,
+                "spoils": 14,
+                "archived_full_suffix_recipients": 662,
+                "completions": 1197,
+                "exact": {
+                  "calls": "1064",
+                  "rescues": "19",
+                  "spoils": "14",
+                  "archived_full_suffix_recipients": "662",
+                  "completions": "1197"
+                }
+              },
+              "uniform": {
+                "calls": 1064,
+                "rescues": 10,
+                "spoils": 17.5,
+                "archived_full_suffix_recipients": 473.5,
+                "completions": 1184.5,
+                "exact": {
+                  "calls": "1064",
+                  "rescues": "10",
+                  "spoils": "35/2",
+                  "archived_full_suffix_recipients": "947/2",
+                  "completions": "2369/2"
+                }
+              },
+              "risk_minus_uniform_completions": 12.5,
+              "risk_minus_uniform_completions_exact": "25/2",
+              "complete_blocks": 1064,
+              "eligible_blocks": 1064
+            }
+          }
+        },
+        "4": {
+          "pooled": {
+            "risk": {
+              "calls": 1468,
+              "rescues": 50,
+              "spoils": 20,
+              "archived_full_suffix_recipients": 1468,
+              "completions": 2668,
+              "exact": {
+                "calls": "1468",
+                "rescues": "50",
+                "spoils": "20",
+                "archived_full_suffix_recipients": "1468",
+                "completions": "2668"
+              }
+            },
+            "uniform": {
+              "calls": 1468,
+              "rescues": 19.583333333333332,
+              "spoils": 17.416666666666668,
+              "archived_full_suffix_recipients": 653.1666666666666,
+              "completions": 2640.1666666666665,
+              "exact": {
+                "calls": "1468",
+                "rescues": "235/12",
+                "spoils": "209/12",
+                "archived_full_suffix_recipients": "3919/6",
+                "completions": "15841/6"
+              }
+            },
+            "risk_minus_uniform_completions": 27.833333333333332,
+            "risk_minus_uniform_completions_exact": "167/6",
+            "complete_blocks": 1468,
+            "eligible_blocks": 1468
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 376,
+                "rescues": 14,
+                "spoils": 4,
+                "archived_full_suffix_recipients": 376,
+                "completions": 689,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "14",
+                  "spoils": "4",
+                  "archived_full_suffix_recipients": "376",
+                  "completions": "689"
+                }
+              },
+              "uniform": {
+                "calls": 376,
+                "rescues": 6.25,
+                "spoils": 5.25,
+                "archived_full_suffix_recipients": 166,
+                "completions": 680,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "25/4",
+                  "spoils": "21/4",
+                  "archived_full_suffix_recipients": "166",
+                  "completions": "680"
+                }
+              },
+              "risk_minus_uniform_completions": 9,
+              "risk_minus_uniform_completions_exact": "9",
+              "complete_blocks": 376,
+              "eligible_blocks": 376
+            },
+            "scene": {
+              "risk": {
+                "calls": 560,
+                "rescues": 18,
+                "spoils": 8,
+                "archived_full_suffix_recipients": 560,
+                "completions": 777,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "18",
+                  "spoils": "8",
+                  "archived_full_suffix_recipients": "560",
+                  "completions": "777"
+                }
+              },
+              "uniform": {
+                "calls": 560,
+                "rescues": 8.25,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 249.5,
+                "completions": 771.75,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "33/4",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "499/2",
+                  "completions": "3087/4"
+                }
+              },
+              "risk_minus_uniform_completions": 5.25,
+              "risk_minus_uniform_completions_exact": "21/4",
+              "complete_blocks": 560,
+              "eligible_blocks": 560
+            },
+            "tangram": {
+              "risk": {
+                "calls": 532,
+                "rescues": 18,
+                "spoils": 8,
+                "archived_full_suffix_recipients": 532,
+                "completions": 1202,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "18",
+                  "spoils": "8",
+                  "archived_full_suffix_recipients": "532",
+                  "completions": "1202"
+                }
+              },
+              "uniform": {
+                "calls": 532,
+                "rescues": 5.083333333333333,
+                "spoils": 8.666666666666666,
+                "archived_full_suffix_recipients": 237.66666666666666,
+                "completions": 1188.4166666666667,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "61/12",
+                  "spoils": "26/3",
+                  "archived_full_suffix_recipients": "713/3",
+                  "completions": "14261/12"
+                }
+              },
+              "risk_minus_uniform_completions": 13.583333333333334,
+              "risk_minus_uniform_completions_exact": "163/12",
+              "complete_blocks": 532,
+              "eligible_blocks": 532
+            }
+          }
+        },
+        "8": {
+          "pooled": {
+            "risk": {
+              "calls": 734,
+              "rescues": 37,
+              "spoils": 11,
+              "archived_full_suffix_recipients": 734,
+              "completions": 2664,
+              "exact": {
+                "calls": "734",
+                "rescues": "37",
+                "spoils": "11",
+                "archived_full_suffix_recipients": "734",
+                "completions": "2664"
+              }
+            },
+            "uniform": {
+              "calls": 734,
+              "rescues": 9.839285714285714,
+              "spoils": 8.68452380952381,
+              "archived_full_suffix_recipients": 326.19642857142856,
+              "completions": 2639.154761904762,
+              "exact": {
+                "calls": "734",
+                "rescues": "551/56",
+                "spoils": "1459/168",
+                "archived_full_suffix_recipients": "18267/56",
+                "completions": "221689/84"
+              }
+            },
+            "risk_minus_uniform_completions": 24.845238095238095,
+            "risk_minus_uniform_completions_exact": "2087/84",
+            "complete_blocks": 734,
+            "eligible_blocks": 734
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 188,
+                "rescues": 12,
+                "spoils": 2,
+                "archived_full_suffix_recipients": 188,
+                "completions": 689,
+                "exact": {
+                  "calls": "188",
+                  "rescues": "12",
+                  "spoils": "2",
+                  "archived_full_suffix_recipients": "188",
+                  "completions": "689"
+                }
+              },
+              "uniform": {
+                "calls": 188,
+                "rescues": 3.125,
+                "spoils": 2.625,
+                "archived_full_suffix_recipients": 83,
+                "completions": 679.5,
+                "exact": {
+                  "calls": "188",
+                  "rescues": "25/8",
+                  "spoils": "21/8",
+                  "archived_full_suffix_recipients": "83",
+                  "completions": "1359/2"
+                }
+              },
+              "risk_minus_uniform_completions": 9.5,
+              "risk_minus_uniform_completions_exact": "19/2",
+              "complete_blocks": 188,
+              "eligible_blocks": 188
+            },
+            "scene": {
+              "risk": {
+                "calls": 280,
+                "rescues": 13,
+                "spoils": 4,
+                "archived_full_suffix_recipients": 280,
+                "completions": 776,
+                "exact": {
+                  "calls": "280",
+                  "rescues": "13",
+                  "spoils": "4",
+                  "archived_full_suffix_recipients": "280",
+                  "completions": "776"
+                }
+              },
+              "uniform": {
+                "calls": 280,
+                "rescues": 4.125,
+                "spoils": 1.75,
+                "archived_full_suffix_recipients": 124.75,
+                "completions": 769.375,
+                "exact": {
+                  "calls": "280",
+                  "rescues": "33/8",
+                  "spoils": "7/4",
+                  "archived_full_suffix_recipients": "499/4",
+                  "completions": "6155/8"
+                }
+              },
+              "risk_minus_uniform_completions": 6.625,
+              "risk_minus_uniform_completions_exact": "53/8",
+              "complete_blocks": 280,
+              "eligible_blocks": 280
+            },
+            "tangram": {
+              "risk": {
+                "calls": 266,
+                "rescues": 12,
+                "spoils": 5,
+                "archived_full_suffix_recipients": 266,
+                "completions": 1199,
+                "exact": {
+                  "calls": "266",
+                  "rescues": "12",
+                  "spoils": "5",
+                  "archived_full_suffix_recipients": "266",
+                  "completions": "1199"
+                }
+              },
+              "uniform": {
+                "calls": 266,
+                "rescues": 2.5892857142857144,
+                "spoils": 4.309523809523809,
+                "archived_full_suffix_recipients": 118.44642857142857,
+                "completions": 1190.279761904762,
+                "exact": {
+                  "calls": "266",
+                  "rescues": "145/56",
+                  "spoils": "181/42",
+                  "archived_full_suffix_recipients": "6633/56",
+                  "completions": "199967/168"
+                }
+              },
+              "risk_minus_uniform_completions": 8.720238095238095,
+              "risk_minus_uniform_completions_exact": "1465/168",
+              "complete_blocks": 266,
+              "eligible_blocks": 266
+            }
+          }
+        }
+      },
+      "fixed_1468": {
+        "2": {
+          "pooled": {
+            "risk": {
+              "calls": 1468,
+              "rescues": 32.5,
+              "spoils": 16.5,
+              "archived_full_suffix_recipients": 928,
+              "completions": 2654,
+              "exact": {
+                "calls": "1468",
+                "rescues": "65/2",
+                "spoils": "33/2",
+                "archived_full_suffix_recipients": "928",
+                "completions": "2654"
+              }
+            },
+            "uniform": {
+              "calls": 1468,
+              "rescues": 19.5,
+              "spoils": 17.5,
+              "archived_full_suffix_recipients": 652.25,
+              "completions": 2640,
+              "exact": {
+                "calls": "1468",
+                "rescues": "39/2",
+                "spoils": "35/2",
+                "archived_full_suffix_recipients": "2609/4",
+                "completions": "2640"
+              }
+            },
+            "risk_minus_uniform_completions": 14,
+            "risk_minus_uniform_completions_exact": "14",
+            "complete_blocks": 2936,
+            "eligible_blocks": 2936
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 376,
+                "rescues": 10,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 240,
+                "completions": 685.5,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "10",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "240",
+                  "completions": "1371/2"
+                }
+              },
+              "uniform": {
+                "calls": 376,
+                "rescues": 6.25,
+                "spoils": 5.25,
+                "archived_full_suffix_recipients": 166,
+                "completions": 680,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "25/4",
+                  "spoils": "21/4",
+                  "archived_full_suffix_recipients": "166",
+                  "completions": "680"
+                }
+              },
+              "risk_minus_uniform_completions": 5.5,
+              "risk_minus_uniform_completions_exact": "11/2",
+              "complete_blocks": 752,
+              "eligible_blocks": 752,
+              "eligible_block_selection_probability": "1/2"
+            },
+            "scene": {
+              "risk": {
+                "calls": 560,
+                "rescues": 13,
+                "spoils": 6,
+                "archived_full_suffix_recipients": 357,
+                "completions": 774,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "13",
+                  "spoils": "6",
+                  "archived_full_suffix_recipients": "357",
+                  "completions": "774"
+                }
+              },
+              "uniform": {
+                "calls": 560,
+                "rescues": 8.25,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 249.5,
+                "completions": 771.75,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "33/4",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "499/2",
+                  "completions": "3087/4"
+                }
+              },
+              "risk_minus_uniform_completions": 2.25,
+              "risk_minus_uniform_completions_exact": "9/4",
+              "complete_blocks": 1120,
+              "eligible_blocks": 1120,
+              "eligible_block_selection_probability": "1/2"
+            },
+            "tangram": {
+              "risk": {
+                "calls": 532,
+                "rescues": 9.5,
+                "spoils": 7,
+                "archived_full_suffix_recipients": 331,
+                "completions": 1194.5,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "19/2",
+                  "spoils": "7",
+                  "archived_full_suffix_recipients": "331",
+                  "completions": "2389/2"
+                }
+              },
+              "uniform": {
+                "calls": 532,
+                "rescues": 5,
+                "spoils": 8.75,
+                "archived_full_suffix_recipients": 236.75,
+                "completions": 1188.25,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "5",
+                  "spoils": "35/4",
+                  "archived_full_suffix_recipients": "947/4",
+                  "completions": "4753/4"
+                }
+              },
+              "risk_minus_uniform_completions": 6.25,
+              "risk_minus_uniform_completions_exact": "25/4",
+              "complete_blocks": 1064,
+              "eligible_blocks": 1064,
+              "eligible_block_selection_probability": "1/2"
+            }
+          }
+        },
+        "4": {
+          "pooled": {
+            "risk": {
+              "calls": 1468,
+              "rescues": 50,
+              "spoils": 20,
+              "archived_full_suffix_recipients": 1468,
+              "completions": 2668,
+              "exact": {
+                "calls": "1468",
+                "rescues": "50",
+                "spoils": "20",
+                "archived_full_suffix_recipients": "1468",
+                "completions": "2668"
+              }
+            },
+            "uniform": {
+              "calls": 1468,
+              "rescues": 19.583333333333332,
+              "spoils": 17.416666666666668,
+              "archived_full_suffix_recipients": 653.1666666666666,
+              "completions": 2640.1666666666665,
+              "exact": {
+                "calls": "1468",
+                "rescues": "235/12",
+                "spoils": "209/12",
+                "archived_full_suffix_recipients": "3919/6",
+                "completions": "15841/6"
+              }
+            },
+            "risk_minus_uniform_completions": 27.833333333333332,
+            "risk_minus_uniform_completions_exact": "167/6",
+            "complete_blocks": 1468,
+            "eligible_blocks": 1468
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 376,
+                "rescues": 14,
+                "spoils": 4,
+                "archived_full_suffix_recipients": 376,
+                "completions": 689,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "14",
+                  "spoils": "4",
+                  "archived_full_suffix_recipients": "376",
+                  "completions": "689"
+                }
+              },
+              "uniform": {
+                "calls": 376,
+                "rescues": 6.25,
+                "spoils": 5.25,
+                "archived_full_suffix_recipients": 166,
+                "completions": 680,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "25/4",
+                  "spoils": "21/4",
+                  "archived_full_suffix_recipients": "166",
+                  "completions": "680"
+                }
+              },
+              "risk_minus_uniform_completions": 9,
+              "risk_minus_uniform_completions_exact": "9",
+              "complete_blocks": 376,
+              "eligible_blocks": 376
+            },
+            "scene": {
+              "risk": {
+                "calls": 560,
+                "rescues": 18,
+                "spoils": 8,
+                "archived_full_suffix_recipients": 560,
+                "completions": 777,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "18",
+                  "spoils": "8",
+                  "archived_full_suffix_recipients": "560",
+                  "completions": "777"
+                }
+              },
+              "uniform": {
+                "calls": 560,
+                "rescues": 8.25,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 249.5,
+                "completions": 771.75,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "33/4",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "499/2",
+                  "completions": "3087/4"
+                }
+              },
+              "risk_minus_uniform_completions": 5.25,
+              "risk_minus_uniform_completions_exact": "21/4",
+              "complete_blocks": 560,
+              "eligible_blocks": 560
+            },
+            "tangram": {
+              "risk": {
+                "calls": 532,
+                "rescues": 18,
+                "spoils": 8,
+                "archived_full_suffix_recipients": 532,
+                "completions": 1202,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "18",
+                  "spoils": "8",
+                  "archived_full_suffix_recipients": "532",
+                  "completions": "1202"
+                }
+              },
+              "uniform": {
+                "calls": 532,
+                "rescues": 5.083333333333333,
+                "spoils": 8.666666666666666,
+                "archived_full_suffix_recipients": 237.66666666666666,
+                "completions": 1188.4166666666667,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "61/12",
+                  "spoils": "26/3",
+                  "archived_full_suffix_recipients": "713/3",
+                  "completions": "14261/12"
+                }
+              },
+              "risk_minus_uniform_completions": 13.583333333333334,
+              "risk_minus_uniform_completions_exact": "163/12",
+              "complete_blocks": 532,
+              "eligible_blocks": 532
+            }
+          }
+        },
+        "8": {
+          "pooled": {
+            "risk": {
+              "calls": 1468,
+              "rescues": 54,
+              "spoils": 16,
+              "archived_full_suffix_recipients": 1231,
+              "completions": 2676,
+              "exact": {
+                "calls": "1468",
+                "rescues": "54",
+                "spoils": "16",
+                "archived_full_suffix_recipients": "1231",
+                "completions": "2676"
+              }
+            },
+            "uniform": {
+              "calls": 1468,
+              "rescues": 19.678571428571427,
+              "spoils": 17.36904761904762,
+              "archived_full_suffix_recipients": 652.3928571428571,
+              "completions": 2640.309523809524,
+              "exact": {
+                "calls": "1468",
+                "rescues": "551/28",
+                "spoils": "1459/84",
+                "archived_full_suffix_recipients": "18267/28",
+                "completions": "110893/42"
+              }
+            },
+            "risk_minus_uniform_completions": 35.69047619047619,
+            "risk_minus_uniform_completions_exact": "1499/42",
+            "complete_blocks": 734,
+            "eligible_blocks": 734
+          },
+          "domains": {
+            "alchemy": {
+              "risk": {
+                "calls": 376,
+                "rescues": 16,
+                "spoils": 4,
+                "archived_full_suffix_recipients": 317,
+                "completions": 691,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "16",
+                  "spoils": "4",
+                  "archived_full_suffix_recipients": "317",
+                  "completions": "691"
+                }
+              },
+              "uniform": {
+                "calls": 376,
+                "rescues": 6.25,
+                "spoils": 5.25,
+                "archived_full_suffix_recipients": 166,
+                "completions": 680,
+                "exact": {
+                  "calls": "376",
+                  "rescues": "25/4",
+                  "spoils": "21/4",
+                  "archived_full_suffix_recipients": "166",
+                  "completions": "680"
+                }
+              },
+              "risk_minus_uniform_completions": 11,
+              "risk_minus_uniform_completions_exact": "11",
+              "complete_blocks": 188,
+              "eligible_blocks": 188
+            },
+            "scene": {
+              "risk": {
+                "calls": 560,
+                "rescues": 19,
+                "spoils": 5,
+                "archived_full_suffix_recipients": 473,
+                "completions": 781,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "19",
+                  "spoils": "5",
+                  "archived_full_suffix_recipients": "473",
+                  "completions": "781"
+                }
+              },
+              "uniform": {
+                "calls": 560,
+                "rescues": 8.25,
+                "spoils": 3.5,
+                "archived_full_suffix_recipients": 249.5,
+                "completions": 771.75,
+                "exact": {
+                  "calls": "560",
+                  "rescues": "33/4",
+                  "spoils": "7/2",
+                  "archived_full_suffix_recipients": "499/2",
+                  "completions": "3087/4"
+                }
+              },
+              "risk_minus_uniform_completions": 9.25,
+              "risk_minus_uniform_completions_exact": "37/4",
+              "complete_blocks": 280,
+              "eligible_blocks": 280
+            },
+            "tangram": {
+              "risk": {
+                "calls": 532,
+                "rescues": 19,
+                "spoils": 7,
+                "archived_full_suffix_recipients": 441,
+                "completions": 1204,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "19",
+                  "spoils": "7",
+                  "archived_full_suffix_recipients": "441",
+                  "completions": "1204"
+                }
+              },
+              "uniform": {
+                "calls": 532,
+                "rescues": 5.178571428571429,
+                "spoils": 8.619047619047619,
+                "archived_full_suffix_recipients": 236.89285714285714,
+                "completions": 1188.5595238095239,
+                "exact": {
+                  "calls": "532",
+                  "rescues": "145/28",
+                  "spoils": "181/21",
+                  "archived_full_suffix_recipients": "6633/28",
+                  "completions": "99839/84"
+                }
+              },
+              "risk_minus_uniform_completions": 15.44047619047619,
+              "risk_minus_uniform_completions_exact": "1297/84",
+              "complete_blocks": 266,
+              "eligible_blocks": 266
+            }
+          }
+        }
+      }
+    }
+  }
+}

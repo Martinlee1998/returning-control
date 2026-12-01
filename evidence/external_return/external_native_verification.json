@@ -1,0 +1,14 @@
+{
+  "181119": {
+    "risk_native_episodes": 1468,
+    "uniform_native_episodes": 334,
+    "native_strict_branch_checks": 7208,
+    "policy_metric_equalities": 144
+  },
+  "181120": {
+    "risk_native_episodes": 1468,
+    "uniform_native_episodes": 334,
+    "native_strict_branch_checks": 7208,
+    "policy_metric_equalities": 144
+  }
+}

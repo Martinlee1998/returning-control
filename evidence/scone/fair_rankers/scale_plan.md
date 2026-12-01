@@ -1,0 +1,7 @@
+# Secondary pressure test
+
+November 16, 2026. The matched learned-score results, their absolute costs, and the old paper's thirteen-scale sensitivity have already been seen. This secondary design was fixed after those results and before computing this combined selector's source choices or deployment performance.
+
+For each main listener fit, both policies receive the same fifteen candidates: the original runner-up score at step four and the same score multiplied at step five by each of the thirteen previously studied factors, 2^j for j = -6 through +6, plus the two unscaled failure and rescue forests already fitted in the main comparison. No factor is applied to a forest. All fair-study feature, training, block, cost, formal-calibration and outcome definitions remain in force.
+
+Evaluate the candidate families on the same 334 out-of-fold risk trajectories at rank one. The raw candidates have no fitted weights. Retain their original node tie keys. Select the cheapest later-call schedule, resolving ties by larger all-five completion count, then by the main candidate order (unscaled raw, failure, rescue), then by increasing absolute exponent and smaller exponent. Both rules choose independently. Only this single combined choice is evaluated on the designated 734 targets in each listener fit; no target performance is used to choose a scale, ranking or rule. Report both fits even if adverse, the fixed deployment, exact finite-pool means, identical shared 10,000 redraws and paired conditional intervals. No new trajectories or score acquisitions.

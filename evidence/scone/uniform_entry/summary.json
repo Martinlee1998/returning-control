@@ -1,0 +1,200 @@
+{
+  "fits": {
+    "181119": {
+      "domains": {
+        "alchemy": {
+          "tasks": 1505,
+          "cpu": 686,
+          "fixed": 687,
+          "risk": 692,
+          "complete_blocks": 376,
+          "fully_resolved_blocks": 376,
+          "coverage": {
+            "eligible": 1504,
+            "original_gap": 651,
+            "gap_known": 1504,
+            "used_own_t3": 651,
+            "used_dev_dense": 337,
+            "used_dev_dense+new": 255,
+            "used_new": 227,
+            "used_dev_dense+other_t3": 9,
+            "used_new+other_t3": 17,
+            "used_other_t3": 8
+          },
+          "expected_low": 685.5,
+          "expected_high": 685.5,
+          "exact": true
+        },
+        "scene": {
+          "tasks": 2242,
+          "cpu": 768,
+          "fixed": 777,
+          "risk": 787,
+          "complete_blocks": 560,
+          "fully_resolved_blocks": 560,
+          "coverage": {
+            "eligible": 2240,
+            "gap_known": 2240,
+            "used_dev_dense+new": 391,
+            "used_dev_dense": 416,
+            "used_new": 424,
+            "original_gap": 957,
+            "used_own_t3": 957,
+            "used_dev_dense+other_t3": 19,
+            "used_new+other_t3": 16,
+            "used_other_t3": 17
+          },
+          "expected_low": 774.5,
+          "expected_high": 774.5,
+          "exact": true
+        },
+        "tangram": {
+          "tasks": 2130,
+          "cpu": 1151,
+          "fixed": 1143,
+          "risk": 1159,
+          "complete_blocks": 532,
+          "fully_resolved_blocks": 532,
+          "coverage": {
+            "eligible": 2105,
+            "gap_known": 2105,
+            "used_dev_dense": 630,
+            "used_dev_dense+new": 450,
+            "original_gap": 933,
+            "used_own_t3": 933,
+            "used_dev_dense+other_t3": 17,
+            "used_new": 64,
+            "used_new+other_t3": 8,
+            "used_other_t3": 3
+          },
+          "expected_low": 1146.5833333333333,
+          "expected_high": 1146.5833333333333,
+          "exact": true
+        }
+      },
+      "n": 5877,
+      "fixed": 2607,
+      "risk": 2638,
+      "expected_bounds": [
+        2606.583333333333,
+        2606.583333333333
+      ],
+      "risk_minus_fixed": 31,
+      "risk_minus_uniform_bounds": [
+        31.41666666666697,
+        31.41666666666697
+      ],
+      "risk_minus_uniform_per_thousand_bounds": [
+        5.345697918439164,
+        5.345697918439164
+      ]
+    },
+    "181120": {
+      "domains": {
+        "alchemy": {
+          "tasks": 1505,
+          "cpu": 679,
+          "fixed": 679,
+          "risk": 689,
+          "complete_blocks": 376,
+          "fully_resolved_blocks": 376,
+          "coverage": {
+            "eligible": 1504,
+            "original_gap": 664,
+            "gap_known": 1504,
+            "used_own_t3": 664,
+            "used_dev_dense": 332,
+            "used_dev_dense+new": 261,
+            "used_new": 221,
+            "used_dev_dense+other_t3": 10,
+            "used_new+other_t3": 6,
+            "used_other_t3": 10
+          },
+          "expected_low": 680.0,
+          "expected_high": 680.0,
+          "exact": true
+        },
+        "scene": {
+          "tasks": 2242,
+          "cpu": 767,
+          "fixed": 771,
+          "risk": 777,
+          "complete_blocks": 560,
+          "fully_resolved_blocks": 560,
+          "coverage": {
+            "eligible": 2240,
+            "gap_known": 2240,
+            "used_new": 404,
+            "used_dev_dense": 404,
+            "original_gap": 998,
+            "used_own_t3": 998,
+            "used_dev_dense+new": 388,
+            "used_dev_dense+other_t3": 20,
+            "used_other_t3": 16,
+            "used_new+other_t3": 10
+          },
+          "expected_low": 771.75,
+          "expected_high": 771.75,
+          "exact": true
+        },
+        "tangram": {
+          "tasks": 2130,
+          "cpu": 1192,
+          "fixed": 1191,
+          "risk": 1202,
+          "complete_blocks": 532,
+          "fully_resolved_blocks": 532,
+          "coverage": {
+            "eligible": 2087,
+            "gap_known": 2087,
+            "used_dev_dense": 677,
+            "used_dev_dense+new": 405,
+            "original_gap": 928,
+            "used_own_t3": 928,
+            "used_new": 56,
+            "used_dev_dense+other_t3": 18,
+            "used_other_t3": 2,
+            "used_new+other_t3": 1
+          },
+          "expected_low": 1188.4166666666667,
+          "expected_high": 1188.4166666666667,
+          "exact": true
+        }
+      },
+      "n": 5877,
+      "fixed": 2641,
+      "risk": 2668,
+      "expected_bounds": [
+        2640.166666666667,
+        2640.166666666667
+      ],
+      "risk_minus_fixed": 27,
+      "risk_minus_uniform_bounds": [
+        27.83333333333303,
+        27.83333333333303
+      ],
+      "risk_minus_uniform_per_thousand_bounds": [
+        4.735976405195343,
+        4.735976405195343
+      ]
+    }
+  },
+  "outstanding": [
+    {
+      "domain": "alchemy",
+      "missing_unique": 0,
+      "relevant_unique": 0
+    },
+    {
+      "domain": "scene",
+      "missing_unique": 0,
+      "relevant_unique": 0
+    },
+    {
+      "domain": "tangram",
+      "missing_unique": 0,
+      "relevant_unique": 0
+    }
+  ],
+  "compact_archive_checked": true
+}

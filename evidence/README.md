@@ -1,0 +1,43 @@
+# Numerical supplement
+
+From the repository root, run
+
+~~~sh
+python -B evidence/reproduce.py
+~~~
+
+The replay uses Python 3.10 or later and NumPy. It works offline with the distributed records and prints PASS after the numerical checks. Use a new or empty output directory to keep the reconstructed tables, summaries and logs.
+
+~~~sh
+python -B evidence/reproduce.py --output-dir replay
+~~~
+
+The original replay scripts are preserved where possible. The portable entry point uses the numerical inputs to the manuscript figures.
+
+| Evidence | Replay or saved outputs |
+|---|---|
+| SCONE main comparison and cutoff checks | [scone](scone/) contains the compact task and branch ledger, recorded scores and reference summaries. The replay reconstructs both entry rosters, the full-bill and held-deployment comparison, paired intervals, 10,000 calibration splits and alternative endpoint checks. The generated table_inputs.json contains the primary and external-return tables. |
+| Shared learned rankings | [fair_rankers](scone/fair_rankers/) contains public numerical inputs, frozen scores, acquisition bills and exact split calculations. |
+| Additional SCONE fits and expert margins | [scone_extensions](scone_extensions/) reproduces the five-fit fixed and exact results, the frozen learned-ranking repetition and all four margins on the original risk roster. It includes the complete compact native projections, training selection records and verification receipts. |
+| Conditional protection of reference successes | [conditional_risk](conditional_risk/) contains the protocol, summary and script for both calibration designs. The 10,000 paired draws are regenerated on demand. |
+| Restart action substitution and ordering | [restart_stress](restart_stress/) contains the frozen random draws and both recorded legal candidate endpoints, the simulated rate results and the separate native ordering audit. The replay checks exact zero-rate identity against the reconstructed original ledger, then verifies all rates and the candidate substitution counts. |
+| External return criteria | [external_return](external_return/) contains the protocol, all out-of-fold candidate statistics and frozen decisions, query identity annotations, isolated formal labels and the scoring script. |
+| First-call allocation | [uniform_entry](scone/uniform_entry/) contains the exact uniform lottery records. [entry_granularity](entry_granularity/) reconstructs the nested two-, four- and eight-task comparisons from the same immediate-return branches. |
+| Household comparisons | [alfworld](alfworld/) contains paired records on 134 official and 96 additional tasks, wait-cap comparisons, and bounds for the incomplete assignment support. [public_receiver](alfworld/public_receiver/) includes the frozen program's decision code and a recorded native action fixture. |
+| Independent native ALFWorld study | [native_interactive](native_interactive/) contains the 64 fitting, 800 calibration and 800 evaluation task records, logical role-specific bills, frozen sources and native verification receipts. The replay reconstructs the primary cutoffs and crossovers, both 800-task reset controls, and the tolerance and six-family analyses. |
+| Data provenance and endpoints | [audit](audit/) contains the margin-development panel, canonical identifier mapping, compact source signatures, and the strict endpoint audit. The replay also checks the program's public-inspection coverage against both household cohorts. |
+| Secondary measurements | [secondary](secondary/) preserves archived timing, model-size and ensemble counts. |
+
+For an optional local refit of the learned comparisons, use Python 3.11 or later, install scikit-learn 1.9.1 and run
+
+~~~sh
+python -B evidence/reproduce.py --refit
+~~~
+
+The refit repeats the training-only folds, posterior sampling, policy selection and first-loss calibration using the distributed numerical records. It includes the original forest recipe for the three added listeners. The optional full source-split verifier accepts the twelve pinned upstream public SCONE TSVs. The default replay verifies their compact signatures and archived split assignments without downloading the original text or state files. [Full source-split verifier](scone/source_split/README.md)
+
+This supplement replays recorded actions, branch outcomes and model scores. The strict endpoint audit checks projected native labels and recorded boundary-case action masks. Timing and native-execution receipts describe the original environment. Re-executing the original language models, simulators or listener training requires upstream software, corpus releases and the original experiment environment. The numerical replay code is included here. The original native collector source and its runtime notes are in [the native experiment directory](../experiments/native_alfworld/). Original third-party data and software remain subject to their respective upstream terms.
+
+The restart stress varies the probability of selecting the other legal candidate after returning control and consulting again. It uses recorded native continuations under an imposed substitution rule. The rates describe the simulation. The native ordering audit uses the original actions and outcomes.
+
+The independent native ALFWorld records and their numerical replay are included. End-to-end simulator and model execution requires the original research dependencies described in the native study's README.

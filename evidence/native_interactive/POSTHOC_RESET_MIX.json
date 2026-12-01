@@ -1,0 +1,89 @@
+{
+  "status": "post-hoc descriptive expectation",
+  "n": 800,
+  "single_model_endpoints": {
+    "base": {
+      "won": 292,
+      "expert_calls": 0,
+      "base_calls": 25631,
+      "native_actions": 25625,
+      "policy_failures": 6,
+      "n": 800,
+      "fitting_calls": 0,
+      "calibration_calls": 0,
+      "reused_primary_logical_calls": 13980,
+      "distinct_new_receipts_used": 11651
+    },
+    "expert": {
+      "won": 650,
+      "expert_calls": 16422,
+      "base_calls": 0,
+      "native_actions": 16419,
+      "policy_failures": 3,
+      "n": 800,
+      "fitting_calls": 0,
+      "calibration_calls": 0,
+      "reused_primary_logical_calls": 319,
+      "distinct_new_receipts_used": 15949
+    }
+  },
+  "construction": "Use the same probability p on each evaluation task to select the full Flash-only path at reset, otherwise select the full receiver-only path. Match expected evaluation expert calls to each actual policy.",
+  "interpretation": "Algebraic expectation under independent assignment on the 800 observed tasks. No randomized router was executed. Expected expert calls are the sole matching criterion; realized call counts, tokens, monetary cost, total computation, and missed-success risk can differ.",
+  "comparisons": {
+    "reference": {
+      "expected_expert_calls": 5326,
+      "p_flash_exact": "2663/8211",
+      "p_flash": 0.32432103276093044,
+      "observed_wins": 446,
+      "mix_expected_wins": 408.1069297284131,
+      "observed_minus_mix_wins": 37.89307027158689,
+      "observed_receiver_calls": 16938,
+      "mix_expected_receiver_calls": 17318.32760930459,
+      "observed_minus_mix_receiver_calls": -380.3276093045914
+    },
+    "actionable_marginal_permanent": {
+      "expected_expert_calls": 5208,
+      "p_flash_exact": "124/391",
+      "p_flash": 0.3171355498721228,
+      "observed_wins": 439,
+      "mix_expected_wins": 405.53452685421996,
+      "observed_minus_mix_wins": 33.46547314578005,
+      "observed_receiver_calls": 17292,
+      "mix_expected_receiver_calls": 17502.49872122762,
+      "observed_minus_mix_receiver_calls": -210.49872122762147
+    },
+    "actionable_marginal_reentry": {
+      "expected_expert_calls": 5222,
+      "p_flash_exact": "373/1173",
+      "p_flash": 0.31798806479113384,
+      "observed_wins": 441,
+      "mix_expected_wins": 405.8397271952259,
+      "observed_minus_mix_wins": 35.16027280477408,
+      "observed_receiver_calls": 17209,
+      "mix_expected_receiver_calls": 17480.64791133845,
+      "observed_minus_mix_receiver_calls": -271.6479113384484
+    },
+    "actionable_conditional_ref_win_permanent": {
+      "expected_expert_calls": 5294,
+      "p_flash_exact": "2647/8211",
+      "p_flash": 0.3223724272317623,
+      "observed_wins": 443,
+      "mix_expected_wins": 407.4093289489709,
+      "observed_minus_mix_wins": 35.590671051029105,
+      "observed_receiver_calls": 17011,
+      "mix_expected_receiver_calls": 17368.2723176227,
+      "observed_minus_mix_receiver_calls": -357.2723176227013
+    },
+    "actionable_conditional_ref_win_reentry": {
+      "expected_expert_calls": 5231,
+      "p_flash_exact": "5231/16422",
+      "p_flash": 0.3185361100962124,
+      "observed_wins": 441,
+      "mix_expected_wins": 406.035927414444,
+      "observed_minus_mix_wins": 34.96407258555596,
+      "observed_receiver_calls": 17201,
+      "mix_expected_receiver_calls": 17466.60096212398,
+      "observed_minus_mix_receiver_calls": -265.60096212398
+    }
+  }
+}

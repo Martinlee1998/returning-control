@@ -1,0 +1,20 @@
+{
+  "results/deadline_20261118/source_replication/181119/alchemy/native/lattice.jsonl": "5ed3a41e0cd1379a31b0d98fe313297ff20686b54d4861d68adf1ce707f328df",
+  "results/deadline_20261118/source_replication/181119/alchemy/native/decisions.jsonl": "0a745d6b0eab6f1e06bfc293bf2441656acde3551c7797eea85f408a0d577ebc",
+  "results/deadline_20261118/source_replication/181119/alchemy/native/block_outcomes.jsonl": "47ce0c8b70fb8df30b42d54282933dc50a49767ffa9cf7e92edad8734ec61ac2",
+  "results/deadline_20261118/source_replication/181119/scene/native/lattice.jsonl": "ab2ef1da76551f03d487be2cefc52257922987f5290218cebc59d480ca81c19f",
+  "results/deadline_20261118/source_replication/181119/scene/native/decisions.jsonl": "1cac3a43ba450c6fe679c71a907e7aafcfb6638524f25034dea3efc78c027b8b",
+  "results/deadline_20261118/source_replication/181119/scene/native/block_outcomes.jsonl": "1e2f2ae0f861f7e9972dcc69fb0431ec21e409d0a4740217dab1c869e5fa3842",
+  "results/deadline_20261118/source_replication/181119/tangram/native/lattice.jsonl": "58e859aeb8b6d427fcbf70e19493c44f9ef702a89bcd024c329367796eb44eb4",
+  "results/deadline_20261118/source_replication/181119/tangram/native/decisions.jsonl": "adf3794e7a2d8d4625a0f5eb2535c07e8b792821e78d8118776fd47d8fbf3da9",
+  "results/deadline_20261118/source_replication/181119/tangram/native/block_outcomes.jsonl": "77a120f988732ee1b1545efd0d14287c7a13f0cc0443569d6f5611582913e65d",
+  "results/deadline_20261118/source_replication/181120/alchemy/native/lattice.jsonl": "0a6b48bf982296bded6ed1936d135ed5557afd8c6c1a76839f4f856f06e23ee4",
+  "results/deadline_20261118/source_replication/181120/alchemy/native/decisions.jsonl": "0d2fee2586fe89ce74e83c02d2de11ca8f947e3d7260ecc30c3a3e2be223bc22",
+  "results/deadline_20261118/source_replication/181120/alchemy/native/block_outcomes.jsonl": "55197f154328f011c056eb12458eb224dcc8459f59025dfa5f98a18b43dc2a3f",
+  "results/deadline_20261118/source_replication/181120/scene/native/lattice.jsonl": "470be3f21cfb220bb304e5dcf674ccd2b522014c7681983611499c7175fc83fa",
+  "results/deadline_20261118/source_replication/181120/scene/native/decisions.jsonl": "9ae7489712dbb36d498d99b15bd75aa778729285c93417d82d2f2b788ca113b1",
+  "results/deadline_20261118/source_replication/181120/scene/native/block_outcomes.jsonl": "7c63bf3606d4010314f073f385707dd5e0c0dd847a3bbfa3451d724a71677598",
+  "results/deadline_20261118/source_replication/181120/tangram/native/lattice.jsonl": "168b7dac9e78ea6e515bb07a5d2f1edb1a742d92745183344bd62b415caa29ac",
+  "results/deadline_20261118/source_replication/181120/tangram/native/decisions.jsonl": "81ba873f20438eef1a1d65b8b16bf64f6fa711ca355676c567fc50bc7423ad1f",
+  "results/deadline_20261118/source_replication/181120/tangram/native/block_outcomes.jsonl": "b8076603a57b69de4e10a51a72799ed48e519615e349da527f4eae3fdd708459"
+}

@@ -1,0 +1,619 @@
+{
+  "jobs": [
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "alchemy",
+      "n": 376,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 4,
+      "retained_state_hit_without_action_arms": 4,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "scene",
+      "n": 560,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 0,
+      "retained_state_hit_without_action_arms": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "tangram",
+      "n": 532,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 0,
+      "retained_state_hit_without_action_arms": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "n": 376,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 4,
+      "retained_state_hit_without_action_arms": 4,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "scene",
+      "n": 560,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 0,
+      "retained_state_hit_without_action_arms": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "tangram",
+      "n": 532,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 0,
+      "retained_state_hit_without_action_arms": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "risk",
+      "domain": "alchemy",
+      "n": 376,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 0,
+      "retained_state_hit_without_action_arms": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "risk",
+      "domain": "scene",
+      "n": 560,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 0,
+      "retained_state_hit_without_action_arms": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "risk",
+      "domain": "tangram",
+      "n": 532,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 0,
+      "retained_state_hit_without_action_arms": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "n": 376,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 4,
+      "retained_state_hit_without_action_arms": 4,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "scene",
+      "n": 560,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 0,
+      "retained_state_hit_without_action_arms": 0,
+      "record_scoring_and_call_checks": "pass"
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "tangram",
+      "n": 532,
+      "legacy_vs_executed_allfive_different_rows": 0,
+      "fair_fallback_needed_arms": 0,
+      "fair_fallback_mismatched_arms": 0,
+      "stopped_arms": 0,
+      "retained_state_hit_without_action_arms": 0,
+      "record_scoring_and_call_checks": "pass"
+    }
+  ],
+  "boundary_cases": [
+    {
+      "seed": "181119",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "baseline",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "domain": "alchemy",
+      "id": "train-B21208",
+      "kind": "baseline",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "domain": "alchemy",
+      "id": "train-C10487",
+      "kind": "baseline",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "domain": "alchemy",
+      "id": "train-D10580",
+      "kind": "baseline",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "immediate",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "early",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "late",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "entry": "risk",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "through",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "immediate",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "early",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "late",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181119",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "through",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181120",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "baseline",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181120",
+      "domain": "alchemy",
+      "id": "train-B21208",
+      "kind": "baseline",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181120",
+      "domain": "alchemy",
+      "id": "train-C10487",
+      "kind": "baseline",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181120",
+      "domain": "alchemy",
+      "id": "train-D10580",
+      "kind": "baseline",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "immediate",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "early",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "late",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "seed": "181120",
+      "entry": "uniform",
+      "domain": "alchemy",
+      "id": "train-B21129",
+      "kind": "through",
+      "all5": 0,
+      "strict_all5": 0,
+      "hits": [
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "executed": [
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    }
+  ],
+  "baseline": {
+    "181119": {
+      "n": 5877,
+      "stopped_n": 5,
+      "ordinary_vs_strict_all5_mismatches": [],
+      "export_mismatches": []
+    },
+    "181120": {
+      "n": 5877,
+      "stopped_n": 4,
+      "ordinary_vs_strict_all5_mismatches": [],
+      "export_mismatches": []
+    }
+  },
+  "all_branch_arms": 23488,
+  "retained_state_hit_without_action_arms": 12,
+  "boundary_cases_n": 20
+}

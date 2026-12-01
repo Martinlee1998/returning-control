@@ -1,0 +1,123 @@
+{
+  "groups": {
+    "scores4/alchemy": {
+      "cost": {
+        "status": "complete",
+        "logical_unique": 1677,
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "distinct_forwards": 243,
+        "input_tokens": 75125,
+        "gpu_seconds": 23.013402780999968
+      },
+      "inventory": {
+        "unique_queries": 1677,
+        "cached": 1434,
+        "missing": 243,
+        "phase": "scores4",
+        "domain": "alchemy",
+        "actual_candidate_queries_only": false,
+        "model": "Qwen3.5-9B NF4 eval offline"
+      }
+    },
+    "scores4/scene": {
+      "cost": {
+        "status": "complete",
+        "logical_unique": 2591,
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "distinct_forwards": 436,
+        "input_tokens": 154802,
+        "gpu_seconds": 46.592827905002196
+      },
+      "inventory": {
+        "unique_queries": 2591,
+        "cached": 2155,
+        "missing": 436,
+        "phase": "scores4",
+        "domain": "scene",
+        "actual_candidate_queries_only": false,
+        "model": "Qwen3.5-9B NF4 eval offline"
+      }
+    },
+    "scores4/tangram": {
+      "cost": {
+        "status": "complete",
+        "logical_unique": 2111,
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "distinct_forwards": 247,
+        "input_tokens": 68819,
+        "gpu_seconds": 22.053164610999374
+      },
+      "inventory": {
+        "unique_queries": 2111,
+        "cached": 1864,
+        "missing": 247,
+        "phase": "scores4",
+        "domain": "tangram",
+        "actual_candidate_queries_only": false,
+        "model": "Qwen3.5-9B NF4 eval offline"
+      }
+    },
+    "scores5/alchemy": {
+      "cost": {
+        "status": "complete",
+        "logical_unique": 1915,
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "distinct_forwards": 373,
+        "input_tokens": 126191,
+        "gpu_seconds": 37.42961898499925
+      },
+      "inventory": {
+        "unique_queries": 1915,
+        "cached": 1542,
+        "missing": 373,
+        "phase": "scores5",
+        "domain": "alchemy",
+        "actual_candidate_queries_only": true,
+        "model": "Qwen3.5-9B NF4 eval offline"
+      }
+    },
+    "scores5/scene": {
+      "cost": {
+        "status": "complete",
+        "logical_unique": 3048,
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "distinct_forwards": 635,
+        "input_tokens": 247079,
+        "gpu_seconds": 71.64017921400227
+      },
+      "inventory": {
+        "unique_queries": 3048,
+        "cached": 2413,
+        "missing": 635,
+        "phase": "scores5",
+        "domain": "scene",
+        "actual_candidate_queries_only": true,
+        "model": "Qwen3.5-9B NF4 eval offline"
+      }
+    },
+    "scores5/tangram": {
+      "cost": {
+        "status": "complete",
+        "logical_unique": 2458,
+        "model": "Qwen3.5-9B NF4 eval offline",
+        "distinct_forwards": 396,
+        "input_tokens": 125840,
+        "gpu_seconds": 36.91897704900657
+      },
+      "inventory": {
+        "unique_queries": 2458,
+        "cached": 2062,
+        "missing": 396,
+        "phase": "scores5",
+        "domain": "tangram",
+        "actual_candidate_queries_only": true,
+        "model": "Qwen3.5-9B NF4 eval offline"
+      }
+    }
+  },
+  "new_distinct_forwards": 2330,
+  "new_input_tokens": 797856,
+  "gpu_forward_seconds": 237.64817054500963,
+  "scope": "Physical new score acquisition; policy logical calls separately reported",
+  "model": "unchanged original Qwen3.5-9B NF4 bf16 batch8"
+}

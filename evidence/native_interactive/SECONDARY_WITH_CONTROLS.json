@@ -1,0 +1,2245 @@
+{
+  "n_fit": 64,
+  "n_cal": 800,
+  "n_eval": 800,
+  "full_reference": {
+    "n": 800,
+    "actionable": 735,
+    "reference_successes": 446,
+    "actionable_reference_successes": 381,
+    "won": 446,
+    "lost": 0,
+    "gained": 0,
+    "base": 16938,
+    "expert": 5326,
+    "handbacks": 0,
+    "reentries": 0,
+    "actions": 20774
+  },
+  "procedures": {
+    "0.25%": {
+      "actionable_marginal": {
+        "calibration": {
+          "permanent": {
+            "n": 728,
+            "rank": 1,
+            "threshold": [
+              0,
+              0.009077017495489201
+            ],
+            "finite_loss_keys": 173,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 0,
+            "evaluation_handback_keys_equal": 0
+          },
+          "reentry": {
+            "n": 728,
+            "rank": 1,
+            "threshold": [
+              0,
+              0.017040205468688452
+            ],
+            "finite_loss_keys": 116,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 0,
+            "evaluation_handback_keys_equal": 0
+          }
+        },
+        "handback_sets": {
+          "permanent_only_handbacks": 0,
+          "reentry_only_handbacks": 15,
+          "both_handback": 6,
+          "neither_handback": 779
+        },
+        "deployment": {
+          "permanent_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 443,
+            "lost": 3,
+            "gained": 0,
+            "base": 17011,
+            "expert": 5294,
+            "handbacks": 6,
+            "reentries": 0,
+            "actions": 20821,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54701,
+              "expert": 11128
+            }
+          },
+          "reentry_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 445,
+            "lost": 1,
+            "gained": 0,
+            "base": 16954,
+            "expert": 5300,
+            "handbacks": 6,
+            "reentries": 2,
+            "actions": 20768,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54644,
+              "expert": 11134
+            }
+          },
+          "permanent_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17292,
+            "expert": 5208,
+            "handbacks": 21,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52072,
+              "expert": 11929
+            }
+          },
+          "reentry_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17201,
+            "expert": 5231,
+            "handbacks": 21,
+            "reentries": 8,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 51981,
+              "expert": 11952
+            }
+          }
+        }
+      },
+      "actionable_conditional_ref_win": {
+        "calibration": {
+          "permanent": {
+            "n": 387,
+            "rank": 0,
+            "threshold": "keep reference",
+            "finite_loss_keys": 173,
+            "equal_loss_keys": 0,
+            "strictly_lower_loss_keys": 0,
+            "evaluation_handback_keys_equal": 0
+          },
+          "reentry": {
+            "n": 387,
+            "rank": 0,
+            "threshold": "keep reference",
+            "finite_loss_keys": 116,
+            "equal_loss_keys": 0,
+            "strictly_lower_loss_keys": 0,
+            "evaluation_handback_keys_equal": 0
+          }
+        },
+        "handback_sets": {
+          "permanent_only_handbacks": 0,
+          "reentry_only_handbacks": 0,
+          "both_handback": 0,
+          "neither_handback": 800
+        },
+        "deployment": {
+          "permanent_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 446,
+            "lost": 0,
+            "gained": 0,
+            "base": 16938,
+            "expert": 5326,
+            "handbacks": 0,
+            "reentries": 0,
+            "actions": 20774,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54628,
+              "expert": 11160
+            }
+          },
+          "reentry_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 446,
+            "lost": 0,
+            "gained": 0,
+            "base": 16938,
+            "expert": 5326,
+            "handbacks": 0,
+            "reentries": 0,
+            "actions": 20774,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54628,
+              "expert": 11160
+            }
+          },
+          "permanent_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 446,
+            "lost": 0,
+            "gained": 0,
+            "base": 16938,
+            "expert": 5326,
+            "handbacks": 0,
+            "reentries": 0,
+            "actions": 20774,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 51718,
+              "expert": 12047
+            }
+          },
+          "reentry_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 446,
+            "lost": 0,
+            "gained": 0,
+            "base": 16938,
+            "expert": 5326,
+            "handbacks": 0,
+            "reentries": 0,
+            "actions": 20774,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 51718,
+              "expert": 12047
+            }
+          }
+        }
+      },
+      "all_entered_marginal": {
+        "calibration": {
+          "permanent": {
+            "n": 741,
+            "rank": 1,
+            "threshold": [
+              0,
+              0.009077017495489201
+            ],
+            "finite_loss_keys": 173,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 0,
+            "evaluation_handback_keys_equal": 0
+          },
+          "reentry": {
+            "n": 741,
+            "rank": 1,
+            "threshold": [
+              0,
+              0.017040205468688452
+            ],
+            "finite_loss_keys": 116,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 0,
+            "evaluation_handback_keys_equal": 0
+          }
+        },
+        "handback_sets": {
+          "permanent_only_handbacks": 0,
+          "reentry_only_handbacks": 15,
+          "both_handback": 6,
+          "neither_handback": 779
+        },
+        "deployment": {
+          "permanent_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 443,
+            "lost": 3,
+            "gained": 0,
+            "base": 17011,
+            "expert": 5294,
+            "handbacks": 6,
+            "reentries": 0,
+            "actions": 20821,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54701,
+              "expert": 11128
+            }
+          },
+          "reentry_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 445,
+            "lost": 1,
+            "gained": 0,
+            "base": 16954,
+            "expert": 5300,
+            "handbacks": 6,
+            "reentries": 2,
+            "actions": 20768,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54644,
+              "expert": 11134
+            }
+          },
+          "permanent_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17292,
+            "expert": 5208,
+            "handbacks": 21,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52072,
+              "expert": 11929
+            }
+          },
+          "reentry_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17201,
+            "expert": 5231,
+            "handbacks": 21,
+            "reentries": 8,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 51981,
+              "expert": 11952
+            }
+          }
+        }
+      }
+    },
+    "0.5%": {
+      "actionable_marginal": {
+        "calibration": {
+          "permanent": {
+            "n": 728,
+            "rank": 3,
+            "threshold": [
+              0,
+              0.017040205468688452
+            ],
+            "finite_loss_keys": 173,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 2,
+            "evaluation_handback_keys_equal": 0
+          },
+          "reentry": {
+            "n": 728,
+            "rank": 3,
+            "threshold": [
+              0,
+              0.018078142021572097
+            ],
+            "finite_loss_keys": 116,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 2,
+            "evaluation_handback_keys_equal": 0
+          }
+        },
+        "handback_sets": {
+          "permanent_only_handbacks": 0,
+          "reentry_only_handbacks": 2,
+          "both_handback": 21,
+          "neither_handback": 777
+        },
+        "deployment": {
+          "permanent_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17292,
+            "expert": 5208,
+            "handbacks": 21,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54982,
+              "expert": 11042
+            }
+          },
+          "reentry_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17201,
+            "expert": 5231,
+            "handbacks": 21,
+            "reentries": 8,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54891,
+              "expert": 11065
+            }
+          },
+          "permanent_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17300,
+            "expert": 5198,
+            "handbacks": 23,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52080,
+              "expert": 11919
+            }
+          },
+          "reentry_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17209,
+            "expert": 5222,
+            "handbacks": 23,
+            "reentries": 9,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 51989,
+              "expert": 11943
+            }
+          }
+        }
+      },
+      "actionable_conditional_ref_win": {
+        "calibration": {
+          "permanent": {
+            "n": 387,
+            "rank": 1,
+            "threshold": [
+              0,
+              0.009077017495489201
+            ],
+            "finite_loss_keys": 173,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 0,
+            "evaluation_handback_keys_equal": 0
+          },
+          "reentry": {
+            "n": 387,
+            "rank": 1,
+            "threshold": [
+              0,
+              0.017040205468688452
+            ],
+            "finite_loss_keys": 116,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 0,
+            "evaluation_handback_keys_equal": 0
+          }
+        },
+        "handback_sets": {
+          "permanent_only_handbacks": 0,
+          "reentry_only_handbacks": 15,
+          "both_handback": 6,
+          "neither_handback": 779
+        },
+        "deployment": {
+          "permanent_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 443,
+            "lost": 3,
+            "gained": 0,
+            "base": 17011,
+            "expert": 5294,
+            "handbacks": 6,
+            "reentries": 0,
+            "actions": 20821,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54701,
+              "expert": 11128
+            }
+          },
+          "reentry_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 445,
+            "lost": 1,
+            "gained": 0,
+            "base": 16954,
+            "expert": 5300,
+            "handbacks": 6,
+            "reentries": 2,
+            "actions": 20768,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54644,
+              "expert": 11134
+            }
+          },
+          "permanent_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17292,
+            "expert": 5208,
+            "handbacks": 21,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52072,
+              "expert": 11929
+            }
+          },
+          "reentry_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17201,
+            "expert": 5231,
+            "handbacks": 21,
+            "reentries": 8,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 51981,
+              "expert": 11952
+            }
+          }
+        }
+      },
+      "all_entered_marginal": {
+        "calibration": {
+          "permanent": {
+            "n": 741,
+            "rank": 3,
+            "threshold": [
+              0,
+              0.017040205468688452
+            ],
+            "finite_loss_keys": 173,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 2,
+            "evaluation_handback_keys_equal": 0
+          },
+          "reentry": {
+            "n": 741,
+            "rank": 3,
+            "threshold": [
+              0,
+              0.018078142021572097
+            ],
+            "finite_loss_keys": 116,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 2,
+            "evaluation_handback_keys_equal": 0
+          }
+        },
+        "handback_sets": {
+          "permanent_only_handbacks": 0,
+          "reentry_only_handbacks": 2,
+          "both_handback": 21,
+          "neither_handback": 777
+        },
+        "deployment": {
+          "permanent_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17292,
+            "expert": 5208,
+            "handbacks": 21,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54982,
+              "expert": 11042
+            }
+          },
+          "reentry_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17201,
+            "expert": 5231,
+            "handbacks": 21,
+            "reentries": 8,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54891,
+              "expert": 11065
+            }
+          },
+          "permanent_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17300,
+            "expert": 5198,
+            "handbacks": 23,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52080,
+              "expert": 11919
+            }
+          },
+          "reentry_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17209,
+            "expert": 5222,
+            "handbacks": 23,
+            "reentries": 9,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 51989,
+              "expert": 11943
+            }
+          }
+        }
+      }
+    },
+    "1%": {
+      "actionable_marginal": {
+        "calibration": {
+          "permanent": {
+            "n": 728,
+            "rank": 7,
+            "threshold": [
+              0,
+              0.019736001771480494
+            ],
+            "finite_loss_keys": 173,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 6,
+            "evaluation_handback_keys_equal": 0
+          },
+          "reentry": {
+            "n": 728,
+            "rank": 7,
+            "threshold": [
+              0,
+              0.022385798746780594
+            ],
+            "finite_loss_keys": 116,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 6,
+            "evaluation_handback_keys_equal": 0
+          }
+        },
+        "handback_sets": {
+          "permanent_only_handbacks": 0,
+          "reentry_only_handbacks": 9,
+          "both_handback": 25,
+          "neither_handback": 766
+        },
+        "deployment": {
+          "permanent_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17311,
+            "expert": 5185,
+            "handbacks": 25,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 55001,
+              "expert": 11019
+            }
+          },
+          "reentry_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17220,
+            "expert": 5209,
+            "handbacks": 25,
+            "reentries": 9,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54910,
+              "expert": 11043
+            }
+          },
+          "permanent_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 435,
+            "lost": 11,
+            "gained": 0,
+            "base": 17449,
+            "expert": 5144,
+            "handbacks": 34,
+            "reentries": 0,
+            "actions": 21138,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52229,
+              "expert": 11865
+            }
+          },
+          "reentry_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 438,
+            "lost": 8,
+            "gained": 0,
+            "base": 17323,
+            "expert": 5174,
+            "handbacks": 34,
+            "reentries": 12,
+            "actions": 21030,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52103,
+              "expert": 11895
+            }
+          }
+        }
+      },
+      "actionable_conditional_ref_win": {
+        "calibration": {
+          "permanent": {
+            "n": 387,
+            "rank": 3,
+            "threshold": [
+              0,
+              0.017040205468688452
+            ],
+            "finite_loss_keys": 173,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 2,
+            "evaluation_handback_keys_equal": 0
+          },
+          "reentry": {
+            "n": 387,
+            "rank": 3,
+            "threshold": [
+              0,
+              0.018078142021572097
+            ],
+            "finite_loss_keys": 116,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 2,
+            "evaluation_handback_keys_equal": 0
+          }
+        },
+        "handback_sets": {
+          "permanent_only_handbacks": 0,
+          "reentry_only_handbacks": 2,
+          "both_handback": 21,
+          "neither_handback": 777
+        },
+        "deployment": {
+          "permanent_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17292,
+            "expert": 5208,
+            "handbacks": 21,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54982,
+              "expert": 11042
+            }
+          },
+          "reentry_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17201,
+            "expert": 5231,
+            "handbacks": 21,
+            "reentries": 8,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54891,
+              "expert": 11065
+            }
+          },
+          "permanent_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17300,
+            "expert": 5198,
+            "handbacks": 23,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52080,
+              "expert": 11919
+            }
+          },
+          "reentry_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17209,
+            "expert": 5222,
+            "handbacks": 23,
+            "reentries": 9,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 51989,
+              "expert": 11943
+            }
+          }
+        }
+      },
+      "all_entered_marginal": {
+        "calibration": {
+          "permanent": {
+            "n": 741,
+            "rank": 7,
+            "threshold": [
+              0,
+              0.019736001771480494
+            ],
+            "finite_loss_keys": 173,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 6,
+            "evaluation_handback_keys_equal": 0
+          },
+          "reentry": {
+            "n": 741,
+            "rank": 7,
+            "threshold": [
+              0,
+              0.022385798746780594
+            ],
+            "finite_loss_keys": 116,
+            "equal_loss_keys": 1,
+            "strictly_lower_loss_keys": 6,
+            "evaluation_handback_keys_equal": 0
+          }
+        },
+        "handback_sets": {
+          "permanent_only_handbacks": 0,
+          "reentry_only_handbacks": 9,
+          "both_handback": 25,
+          "neither_handback": 766
+        },
+        "deployment": {
+          "permanent_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 439,
+            "lost": 7,
+            "gained": 0,
+            "base": 17311,
+            "expert": 5185,
+            "handbacks": 25,
+            "reentries": 0,
+            "actions": 21032,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 55001,
+              "expert": 11019
+            }
+          },
+          "reentry_at_permanent_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 441,
+            "lost": 5,
+            "gained": 0,
+            "base": 17220,
+            "expert": 5209,
+            "handbacks": 25,
+            "reentries": 9,
+            "actions": 20956,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 34287,
+              "expert": 5337
+            },
+            "full_matched_bill": {
+              "base": 54910,
+              "expert": 11043
+            }
+          },
+          "permanent_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 435,
+            "lost": 11,
+            "gained": 0,
+            "base": 17449,
+            "expert": 5144,
+            "handbacks": 34,
+            "reentries": 0,
+            "actions": 21138,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52229,
+              "expert": 11865
+            }
+          },
+          "reentry_at_reentry_cutoff": {
+            "n": 800,
+            "actionable": 735,
+            "reference_successes": 446,
+            "actionable_reference_successes": 381,
+            "won": 438,
+            "lost": 8,
+            "gained": 0,
+            "base": 17323,
+            "expert": 5174,
+            "handbacks": 34,
+            "reentries": 12,
+            "actions": 21030,
+            "common_fit": {
+              "base": 3403,
+              "expert": 497
+            },
+            "calibration": {
+              "base": 31377,
+              "expert": 6224
+            },
+            "full_matched_bill": {
+              "base": 52103,
+              "expert": 11895
+            }
+          }
+        }
+      }
+    }
+  },
+  "family_primary": {
+    "look_at_obj_in_light": {
+      "reference": {
+        "n": 75,
+        "actionable": 63,
+        "reference_successes": 47,
+        "actionable_reference_successes": 35,
+        "won": 47,
+        "lost": 0,
+        "gained": 0,
+        "base": 1314,
+        "expert": 423,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 1605
+      },
+      "actionable_marginal": {
+        "permanent_at_permanent_cutoff": {
+          "n": 75,
+          "actionable": 63,
+          "reference_successes": 47,
+          "actionable_reference_successes": 35,
+          "won": 46,
+          "lost": 1,
+          "gained": 0,
+          "base": 1357,
+          "expert": 409,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 1638
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 75,
+          "actionable": 63,
+          "reference_successes": 47,
+          "actionable_reference_successes": 35,
+          "won": 47,
+          "lost": 0,
+          "gained": 0,
+          "base": 1322,
+          "expert": 417,
+          "handbacks": 3,
+          "reentries": 3,
+          "actions": 1608
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 75,
+          "actionable": 63,
+          "reference_successes": 47,
+          "actionable_reference_successes": 35,
+          "won": 46,
+          "lost": 1,
+          "gained": 0,
+          "base": 1357,
+          "expert": 409,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 1638
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 75,
+          "actionable": 63,
+          "reference_successes": 47,
+          "actionable_reference_successes": 35,
+          "won": 47,
+          "lost": 0,
+          "gained": 0,
+          "base": 1322,
+          "expert": 417,
+          "handbacks": 3,
+          "reentries": 3,
+          "actions": 1608
+        }
+      },
+      "actionable_conditional_ref_win": {
+        "permanent_at_permanent_cutoff": {
+          "n": 75,
+          "actionable": 63,
+          "reference_successes": 47,
+          "actionable_reference_successes": 35,
+          "won": 46,
+          "lost": 1,
+          "gained": 0,
+          "base": 1320,
+          "expert": 416,
+          "handbacks": 1,
+          "reentries": 0,
+          "actions": 1605
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 75,
+          "actionable": 63,
+          "reference_successes": 47,
+          "actionable_reference_successes": 35,
+          "won": 47,
+          "lost": 0,
+          "gained": 0,
+          "base": 1291,
+          "expert": 419,
+          "handbacks": 1,
+          "reentries": 1,
+          "actions": 1578
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 75,
+          "actionable": 63,
+          "reference_successes": 47,
+          "actionable_reference_successes": 35,
+          "won": 46,
+          "lost": 1,
+          "gained": 0,
+          "base": 1357,
+          "expert": 409,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 1638
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 75,
+          "actionable": 63,
+          "reference_successes": 47,
+          "actionable_reference_successes": 35,
+          "won": 47,
+          "lost": 0,
+          "gained": 0,
+          "base": 1322,
+          "expert": 417,
+          "handbacks": 3,
+          "reentries": 3,
+          "actions": 1608
+        }
+      },
+      "base_only": {
+        "n": 75,
+        "actionable": 63,
+        "reference_successes": 47,
+        "actionable_reference_successes": 35,
+        "won": 24,
+        "lost": 25,
+        "gained": 2,
+        "base": 2438,
+        "expert": 0,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 2438
+      },
+      "expert_only": {
+        "n": 75,
+        "actionable": 63,
+        "reference_successes": 47,
+        "actionable_reference_successes": 35,
+        "won": 72,
+        "lost": 0,
+        "gained": 25,
+        "base": 0,
+        "expert": 1050,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 1050
+      }
+    },
+    "pick_and_place_simple": {
+      "reference": {
+        "n": 176,
+        "actionable": 132,
+        "reference_successes": 145,
+        "actionable_reference_successes": 101,
+        "won": 145,
+        "lost": 0,
+        "gained": 0,
+        "base": 2527,
+        "expert": 879,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 3136
+      },
+      "actionable_marginal": {
+        "permanent_at_permanent_cutoff": {
+          "n": 176,
+          "actionable": 132,
+          "reference_successes": 145,
+          "actionable_reference_successes": 101,
+          "won": 145,
+          "lost": 0,
+          "gained": 0,
+          "base": 2530,
+          "expert": 874,
+          "handbacks": 2,
+          "reentries": 0,
+          "actions": 3136
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 176,
+          "actionable": 132,
+          "reference_successes": 145,
+          "actionable_reference_successes": 101,
+          "won": 145,
+          "lost": 0,
+          "gained": 0,
+          "base": 2530,
+          "expert": 874,
+          "handbacks": 2,
+          "reentries": 0,
+          "actions": 3136
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 176,
+          "actionable": 132,
+          "reference_successes": 145,
+          "actionable_reference_successes": 101,
+          "won": 145,
+          "lost": 0,
+          "gained": 0,
+          "base": 2532,
+          "expert": 871,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 3136
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 176,
+          "actionable": 132,
+          "reference_successes": 145,
+          "actionable_reference_successes": 101,
+          "won": 145,
+          "lost": 0,
+          "gained": 0,
+          "base": 2532,
+          "expert": 871,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 3136
+        }
+      },
+      "actionable_conditional_ref_win": {
+        "permanent_at_permanent_cutoff": {
+          "n": 176,
+          "actionable": 132,
+          "reference_successes": 145,
+          "actionable_reference_successes": 101,
+          "won": 145,
+          "lost": 0,
+          "gained": 0,
+          "base": 2528,
+          "expert": 877,
+          "handbacks": 1,
+          "reentries": 0,
+          "actions": 3136
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 176,
+          "actionable": 132,
+          "reference_successes": 145,
+          "actionable_reference_successes": 101,
+          "won": 145,
+          "lost": 0,
+          "gained": 0,
+          "base": 2528,
+          "expert": 877,
+          "handbacks": 1,
+          "reentries": 0,
+          "actions": 3136
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 176,
+          "actionable": 132,
+          "reference_successes": 145,
+          "actionable_reference_successes": 101,
+          "won": 145,
+          "lost": 0,
+          "gained": 0,
+          "base": 2530,
+          "expert": 874,
+          "handbacks": 2,
+          "reentries": 0,
+          "actions": 3136
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 176,
+          "actionable": 132,
+          "reference_successes": 145,
+          "actionable_reference_successes": 101,
+          "won": 145,
+          "lost": 0,
+          "gained": 0,
+          "base": 2530,
+          "expert": 874,
+          "handbacks": 2,
+          "reentries": 0,
+          "actions": 3136
+        }
+      },
+      "base_only": {
+        "n": 176,
+        "actionable": 132,
+        "reference_successes": 145,
+        "actionable_reference_successes": 101,
+        "won": 136,
+        "lost": 15,
+        "gained": 6,
+        "base": 3599,
+        "expert": 0,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 3599
+      },
+      "expert_only": {
+        "n": 176,
+        "actionable": 132,
+        "reference_successes": 145,
+        "actionable_reference_successes": 101,
+        "won": 171,
+        "lost": 1,
+        "gained": 27,
+        "base": 0,
+        "expert": 2312,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 2312
+      }
+    },
+    "pick_clean_then_place_in_recep": {
+      "reference": {
+        "n": 147,
+        "actionable": 141,
+        "reference_successes": 70,
+        "actionable_reference_successes": 64,
+        "won": 70,
+        "lost": 0,
+        "gained": 0,
+        "base": 3392,
+        "expert": 1011,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 4116
+      },
+      "actionable_marginal": {
+        "permanent_at_permanent_cutoff": {
+          "n": 147,
+          "actionable": 141,
+          "reference_successes": 70,
+          "actionable_reference_successes": 64,
+          "won": 68,
+          "lost": 2,
+          "gained": 0,
+          "base": 3456,
+          "expert": 991,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 4163
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 147,
+          "actionable": 141,
+          "reference_successes": 70,
+          "actionable_reference_successes": 64,
+          "won": 69,
+          "lost": 1,
+          "gained": 0,
+          "base": 3428,
+          "expert": 994,
+          "handbacks": 3,
+          "reentries": 1,
+          "actions": 4137
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 147,
+          "actionable": 141,
+          "reference_successes": 70,
+          "actionable_reference_successes": 64,
+          "won": 68,
+          "lost": 2,
+          "gained": 0,
+          "base": 3462,
+          "expert": 984,
+          "handbacks": 4,
+          "reentries": 0,
+          "actions": 4163
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 147,
+          "actionable": 141,
+          "reference_successes": 70,
+          "actionable_reference_successes": 64,
+          "won": 69,
+          "lost": 1,
+          "gained": 0,
+          "base": 3434,
+          "expert": 988,
+          "handbacks": 4,
+          "reentries": 2,
+          "actions": 4137
+        }
+      },
+      "actionable_conditional_ref_win": {
+        "permanent_at_permanent_cutoff": {
+          "n": 147,
+          "actionable": 141,
+          "reference_successes": 70,
+          "actionable_reference_successes": 64,
+          "won": 68,
+          "lost": 2,
+          "gained": 0,
+          "base": 3450,
+          "expert": 998,
+          "handbacks": 2,
+          "reentries": 0,
+          "actions": 4163
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 147,
+          "actionable": 141,
+          "reference_successes": 70,
+          "actionable_reference_successes": 64,
+          "won": 69,
+          "lost": 1,
+          "gained": 0,
+          "base": 3422,
+          "expert": 1001,
+          "handbacks": 2,
+          "reentries": 1,
+          "actions": 4137
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 147,
+          "actionable": 141,
+          "reference_successes": 70,
+          "actionable_reference_successes": 64,
+          "won": 68,
+          "lost": 2,
+          "gained": 0,
+          "base": 3456,
+          "expert": 991,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 4163
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 147,
+          "actionable": 141,
+          "reference_successes": 70,
+          "actionable_reference_successes": 64,
+          "won": 69,
+          "lost": 1,
+          "gained": 0,
+          "base": 3428,
+          "expert": 994,
+          "handbacks": 3,
+          "reentries": 1,
+          "actions": 4137
+        }
+      },
+      "base_only": {
+        "n": 147,
+        "actionable": 141,
+        "reference_successes": 70,
+        "actionable_reference_successes": 64,
+        "won": 31,
+        "lost": 44,
+        "gained": 5,
+        "base": 5121,
+        "expert": 0,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 5117
+      },
+      "expert_only": {
+        "n": 147,
+        "actionable": 141,
+        "reference_successes": 70,
+        "actionable_reference_successes": 64,
+        "won": 101,
+        "lost": 6,
+        "gained": 37,
+        "base": 0,
+        "expert": 3303,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 3300
+      }
+    },
+    "pick_cool_then_place_in_recep": {
+      "reference": {
+        "n": 116,
+        "actionable": 116,
+        "reference_successes": 51,
+        "actionable_reference_successes": 51,
+        "won": 51,
+        "lost": 0,
+        "gained": 0,
+        "base": 3002,
+        "expert": 883,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 3653
+      },
+      "actionable_marginal": {
+        "permanent_at_permanent_cutoff": {
+          "n": 116,
+          "actionable": 116,
+          "reference_successes": 51,
+          "actionable_reference_successes": 51,
+          "won": 51,
+          "lost": 0,
+          "gained": 0,
+          "base": 3016,
+          "expert": 866,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 3653
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 116,
+          "actionable": 116,
+          "reference_successes": 51,
+          "actionable_reference_successes": 51,
+          "won": 51,
+          "lost": 0,
+          "gained": 0,
+          "base": 3016,
+          "expert": 866,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 3653
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 116,
+          "actionable": 116,
+          "reference_successes": 51,
+          "actionable_reference_successes": 51,
+          "won": 51,
+          "lost": 0,
+          "gained": 0,
+          "base": 3016,
+          "expert": 866,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 3653
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 116,
+          "actionable": 116,
+          "reference_successes": 51,
+          "actionable_reference_successes": 51,
+          "won": 51,
+          "lost": 0,
+          "gained": 0,
+          "base": 3016,
+          "expert": 866,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 3653
+        }
+      },
+      "actionable_conditional_ref_win": {
+        "permanent_at_permanent_cutoff": {
+          "n": 116,
+          "actionable": 116,
+          "reference_successes": 51,
+          "actionable_reference_successes": 51,
+          "won": 51,
+          "lost": 0,
+          "gained": 0,
+          "base": 3010,
+          "expert": 873,
+          "handbacks": 2,
+          "reentries": 0,
+          "actions": 3653
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 116,
+          "actionable": 116,
+          "reference_successes": 51,
+          "actionable_reference_successes": 51,
+          "won": 51,
+          "lost": 0,
+          "gained": 0,
+          "base": 3010,
+          "expert": 873,
+          "handbacks": 2,
+          "reentries": 0,
+          "actions": 3653
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 116,
+          "actionable": 116,
+          "reference_successes": 51,
+          "actionable_reference_successes": 51,
+          "won": 51,
+          "lost": 0,
+          "gained": 0,
+          "base": 3016,
+          "expert": 866,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 3653
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 116,
+          "actionable": 116,
+          "reference_successes": 51,
+          "actionable_reference_successes": 51,
+          "won": 51,
+          "lost": 0,
+          "gained": 0,
+          "base": 3016,
+          "expert": 866,
+          "handbacks": 3,
+          "reentries": 0,
+          "actions": 3653
+        }
+      },
+      "base_only": {
+        "n": 116,
+        "actionable": 116,
+        "reference_successes": 51,
+        "actionable_reference_successes": 51,
+        "won": 32,
+        "lost": 23,
+        "gained": 4,
+        "base": 4137,
+        "expert": 0,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 4137
+      },
+      "expert_only": {
+        "n": 116,
+        "actionable": 116,
+        "reference_successes": 51,
+        "actionable_reference_successes": 51,
+        "won": 74,
+        "lost": 9,
+        "gained": 32,
+        "base": 0,
+        "expert": 3219,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 3219
+      }
+    },
+    "pick_heat_then_place_in_recep": {
+      "reference": {
+        "n": 110,
+        "actionable": 107,
+        "reference_successes": 50,
+        "actionable_reference_successes": 47,
+        "won": 50,
+        "lost": 0,
+        "gained": 0,
+        "base": 2608,
+        "expert": 785,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 3176
+      },
+      "actionable_marginal": {
+        "permanent_at_permanent_cutoff": {
+          "n": 110,
+          "actionable": 107,
+          "reference_successes": 50,
+          "actionable_reference_successes": 47,
+          "won": 50,
+          "lost": 0,
+          "gained": 0,
+          "base": 2612,
+          "expert": 780,
+          "handbacks": 1,
+          "reentries": 0,
+          "actions": 3176
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 110,
+          "actionable": 107,
+          "reference_successes": 50,
+          "actionable_reference_successes": 47,
+          "won": 50,
+          "lost": 0,
+          "gained": 0,
+          "base": 2610,
+          "expert": 783,
+          "handbacks": 1,
+          "reentries": 1,
+          "actions": 3176
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 110,
+          "actionable": 107,
+          "reference_successes": 50,
+          "actionable_reference_successes": 47,
+          "won": 50,
+          "lost": 0,
+          "gained": 0,
+          "base": 2612,
+          "expert": 780,
+          "handbacks": 1,
+          "reentries": 0,
+          "actions": 3176
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 110,
+          "actionable": 107,
+          "reference_successes": 50,
+          "actionable_reference_successes": 47,
+          "won": 50,
+          "lost": 0,
+          "gained": 0,
+          "base": 2610,
+          "expert": 783,
+          "handbacks": 1,
+          "reentries": 1,
+          "actions": 3176
+        }
+      },
+      "actionable_conditional_ref_win": {
+        "permanent_at_permanent_cutoff": {
+          "n": 110,
+          "actionable": 107,
+          "reference_successes": 50,
+          "actionable_reference_successes": 47,
+          "won": 50,
+          "lost": 0,
+          "gained": 0,
+          "base": 2608,
+          "expert": 785,
+          "handbacks": 0,
+          "reentries": 0,
+          "actions": 3176
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 110,
+          "actionable": 107,
+          "reference_successes": 50,
+          "actionable_reference_successes": 47,
+          "won": 50,
+          "lost": 0,
+          "gained": 0,
+          "base": 2608,
+          "expert": 785,
+          "handbacks": 0,
+          "reentries": 0,
+          "actions": 3176
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 110,
+          "actionable": 107,
+          "reference_successes": 50,
+          "actionable_reference_successes": 47,
+          "won": 50,
+          "lost": 0,
+          "gained": 0,
+          "base": 2612,
+          "expert": 780,
+          "handbacks": 1,
+          "reentries": 0,
+          "actions": 3176
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 110,
+          "actionable": 107,
+          "reference_successes": 50,
+          "actionable_reference_successes": 47,
+          "won": 50,
+          "lost": 0,
+          "gained": 0,
+          "base": 2610,
+          "expert": 783,
+          "handbacks": 1,
+          "reentries": 1,
+          "actions": 3176
+        }
+      },
+      "base_only": {
+        "n": 110,
+        "actionable": 107,
+        "reference_successes": 50,
+        "actionable_reference_successes": 47,
+        "won": 20,
+        "lost": 35,
+        "gained": 5,
+        "base": 3952,
+        "expert": 0,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 3951
+      },
+      "expert_only": {
+        "n": 110,
+        "actionable": 107,
+        "reference_successes": 50,
+        "actionable_reference_successes": 47,
+        "won": 72,
+        "lost": 8,
+        "gained": 30,
+        "base": 0,
+        "expert": 2922,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 2922
+      }
+    },
+    "pick_two_obj_and_place": {
+      "reference": {
+        "n": 176,
+        "actionable": 176,
+        "reference_successes": 83,
+        "actionable_reference_successes": 83,
+        "won": 83,
+        "lost": 0,
+        "gained": 0,
+        "base": 4095,
+        "expert": 1345,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 5088
+      },
+      "actionable_marginal": {
+        "permanent_at_permanent_cutoff": {
+          "n": 176,
+          "actionable": 176,
+          "reference_successes": 83,
+          "actionable_reference_successes": 83,
+          "won": 79,
+          "lost": 4,
+          "gained": 0,
+          "base": 4321,
+          "expert": 1288,
+          "handbacks": 9,
+          "reentries": 0,
+          "actions": 5266
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 176,
+          "actionable": 176,
+          "reference_successes": 83,
+          "actionable_reference_successes": 83,
+          "won": 79,
+          "lost": 4,
+          "gained": 0,
+          "base": 4295,
+          "expert": 1297,
+          "handbacks": 9,
+          "reentries": 3,
+          "actions": 5246
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 176,
+          "actionable": 176,
+          "reference_successes": 83,
+          "actionable_reference_successes": 83,
+          "won": 79,
+          "lost": 4,
+          "gained": 0,
+          "base": 4321,
+          "expert": 1288,
+          "handbacks": 9,
+          "reentries": 0,
+          "actions": 5266
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 176,
+          "actionable": 176,
+          "reference_successes": 83,
+          "actionable_reference_successes": 83,
+          "won": 79,
+          "lost": 4,
+          "gained": 0,
+          "base": 4295,
+          "expert": 1297,
+          "handbacks": 9,
+          "reentries": 3,
+          "actions": 5246
+        }
+      },
+      "actionable_conditional_ref_win": {
+        "permanent_at_permanent_cutoff": {
+          "n": 176,
+          "actionable": 176,
+          "reference_successes": 83,
+          "actionable_reference_successes": 83,
+          "won": 83,
+          "lost": 0,
+          "gained": 0,
+          "base": 4095,
+          "expert": 1345,
+          "handbacks": 0,
+          "reentries": 0,
+          "actions": 5088
+        },
+        "reentry_at_permanent_cutoff": {
+          "n": 176,
+          "actionable": 176,
+          "reference_successes": 83,
+          "actionable_reference_successes": 83,
+          "won": 83,
+          "lost": 0,
+          "gained": 0,
+          "base": 4095,
+          "expert": 1345,
+          "handbacks": 0,
+          "reentries": 0,
+          "actions": 5088
+        },
+        "permanent_at_reentry_cutoff": {
+          "n": 176,
+          "actionable": 176,
+          "reference_successes": 83,
+          "actionable_reference_successes": 83,
+          "won": 79,
+          "lost": 4,
+          "gained": 0,
+          "base": 4321,
+          "expert": 1288,
+          "handbacks": 9,
+          "reentries": 0,
+          "actions": 5266
+        },
+        "reentry_at_reentry_cutoff": {
+          "n": 176,
+          "actionable": 176,
+          "reference_successes": 83,
+          "actionable_reference_successes": 83,
+          "won": 79,
+          "lost": 4,
+          "gained": 0,
+          "base": 4295,
+          "expert": 1297,
+          "handbacks": 9,
+          "reentries": 3,
+          "actions": 5246
+        }
+      },
+      "base_only": {
+        "n": 176,
+        "actionable": 176,
+        "reference_successes": 83,
+        "actionable_reference_successes": 83,
+        "won": 49,
+        "lost": 43,
+        "gained": 9,
+        "base": 6384,
+        "expert": 0,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 6383
+      },
+      "expert_only": {
+        "n": 176,
+        "actionable": 176,
+        "reference_successes": 83,
+        "actionable_reference_successes": 83,
+        "won": 160,
+        "lost": 2,
+        "gained": 79,
+        "base": 0,
+        "expert": 3616,
+        "handbacks": 0,
+        "reentries": 0,
+        "actions": 3616
+      }
+    }
+  },
+  "standalone_coverage": "complete",
+  "costs": "Each cutoff's matched bill sums the same 64-task fit bank, the union of calibration REF and that cutoff's training arm inputs, and evaluation calls on its chosen paths."
+}

@@ -1,0 +1,360 @@
+{
+  "cell": {
+    "181121/raw/permanent": {
+      "calls4": 492.7418368209577,
+      "calls5": 412.2700178122896,
+      "target_wins": 241.5391772296082,
+      "misses": 3.655504172268909,
+      "recoveries": 8.295210502406269,
+      "reentries": 0.0,
+      "target_calls": 905.0118546332474,
+      "formal_calls": 794.7089947089947,
+      "full_calls": 4659.720849342242,
+      "full_wins": 2704.6397063301374
+    },
+    "181121/failure/permanent": {
+      "calls4": 513.9499312242132,
+      "calls5": 486.57946852605056,
+      "target_wins": 242.4049788299591,
+      "misses": 3.655504172268909,
+      "recoveries": 9.16101210275713,
+      "reentries": 0.0,
+      "target_calls": 1000.5293997502638,
+      "formal_calls": 794.7089947089947,
+      "full_calls": 4755.238394459258,
+      "full_wins": 2705.505507930488
+    },
+    "181121/rescue/permanent": {
+      "calls4": 517.4944179074143,
+      "calls5": 358.4052360016353,
+      "target_wins": 239.050733663173,
+      "misses": 3.6555041722689094,
+      "recoveries": 5.8067669359710345,
+      "reentries": 0.0,
+      "target_calls": 875.8996539090497,
+      "formal_calls": 794.7089947089947,
+      "full_calls": 4630.608648618045,
+      "full_wins": 2702.151262763702
+    },
+    "181121/selected/permanent": {
+      "calls4": 513.9499312242132,
+      "calls5": 486.57946852605056,
+      "target_wins": 242.4049788299591,
+      "misses": 3.655504172268909,
+      "recoveries": 9.16101210275713,
+      "reentries": 0.0,
+      "target_calls": 1000.5293997502638,
+      "formal_calls": 794.7089947089947,
+      "full_calls": 4755.238394459258,
+      "full_wins": 2705.505507930488
+    },
+    "181121/raw/reentry": {
+      "calls4": 258.6229042849682,
+      "calls5": 284.4102053601574,
+      "target_wins": 245.60470685760583,
+      "misses": 3.6555041722689094,
+      "recoveries": 12.360740130403851,
+      "reentries": 130.20972054298915,
+      "target_calls": 543.0331096451256,
+      "formal_calls": 808.4656084656085,
+      "full_calls": 4311.498718110734,
+      "full_wins": 2708.705235958135
+    },
+    "181121/failure/reentry": {
+      "calls4": 377.05806803686727,
+      "calls5": 431.98433734714376,
+      "target_wins": 244.85186077058606,
+      "misses": 3.655504172268909,
+      "recoveries": 11.607894043384116,
+      "reentries": 101.08229686329112,
+      "target_calls": 809.0424053840111,
+      "formal_calls": 812.6984126984127,
+      "full_calls": 4581.740818082424,
+      "full_wins": 2707.952389871115
+    },
+    "181121/rescue/reentry": {
+      "calls4": 490.1369571322838,
+      "calls5": 418.59870629900064,
+      "target_wins": 238.43253524626667,
+      "misses": 3.655504172268908,
+      "recoveries": 5.188568519064694,
+      "reentries": 92.60980454626802,
+      "target_calls": 908.7356634312844,
+      "formal_calls": 807.4074074074074,
+      "full_calls": 4676.1430708386915,
+      "full_wins": 2701.5330643467955
+    },
+    "181121/selected/reentry": {
+      "calls4": 377.05806803686727,
+      "calls5": 431.98433734714376,
+      "target_wins": 244.85186077058606,
+      "misses": 3.655504172268909,
+      "recoveries": 11.607894043384116,
+      "reentries": 101.08229686329112,
+      "target_calls": 809.0424053840111,
+      "formal_calls": 812.6984126984127,
+      "full_calls": 4581.740818082424,
+      "full_wins": 2707.952389871115
+    },
+    "181122/raw/permanent": {
+      "calls4": 599.3230314253099,
+      "calls5": 534.0553348542804,
+      "target_wins": 232.0907818069965,
+      "misses": 3.6603815574350125,
+      "recoveries": 2.0880240346255095,
+      "reentries": 0.0,
+      "target_calls": 1133.3783662795904,
+      "formal_calls": 795.4144620811287,
+      "full_calls": 4871.792828360719,
+      "full_wins": 2675.42764247719
+    },
+    "181122/failure/permanent": {
+      "calls4": 580.5961606695602,
+      "calls5": 556.7707633089949,
+      "target_wins": 236.38524180464154,
+      "misses": 3.6603815574350134,
+      "recoveries": 6.382484032270543,
+      "reentries": 0.0,
+      "target_calls": 1137.366923978555,
+      "formal_calls": 795.4144620811287,
+      "full_calls": 4875.781386059683,
+      "full_wins": 2679.7221024748355
+    },
+    "181122/rescue/permanent": {
+      "calls4": 562.6685496538312,
+      "calls5": 419.08634499605046,
+      "target_wins": 235.49066863817006,
+      "misses": 3.6603815574350134,
+      "recoveries": 5.487910865799012,
+      "reentries": 0.0,
+      "target_calls": 981.7548946498816,
+      "formal_calls": 795.4144620811287,
+      "full_calls": 4720.16935673101,
+      "full_wins": 2678.827529308364
+    },
+    "181122/selected/permanent": {
+      "calls4": 562.6685496538312,
+      "calls5": 419.08634499605046,
+      "target_wins": 235.49066863817006,
+      "misses": 3.6603815574350134,
+      "recoveries": 5.487910865799012,
+      "reentries": 0.0,
+      "target_calls": 981.7548946498816,
+      "formal_calls": 795.4144620811287,
+      "full_calls": 4720.16935673101,
+      "full_wins": 2678.827529308364
+    },
+    "181122/raw/reentry": {
+      "calls4": 354.51148388904244,
+      "calls5": 365.17506791036845,
+      "target_wins": 236.09341714919125,
+      "misses": 3.6603815574350125,
+      "recoveries": 6.090659376820214,
+      "reentries": 119.23997300706465,
+      "target_calls": 719.6865517994108,
+      "formal_calls": 805.6437389770723,
+      "full_calls": 4468.330290776483,
+      "full_wins": 2679.430277819385
+    },
+    "181122/failure/reentry": {
+      "calls4": 455.15530056583344,
+      "calls5": 493.9024485281296,
+      "target_wins": 236.82481555852664,
+      "misses": 3.6603815574350134,
+      "recoveries": 6.8220577861556535,
+      "reentries": 87.18592852513834,
+      "target_calls": 949.057749093963,
+      "formal_calls": 809.1710758377425,
+      "full_calls": 4701.228824931705,
+      "full_wins": 2680.1616762287204
+    },
+    "181122/rescue/reentry": {
+      "calls4": 429.6411022008755,
+      "calls5": 350.82981943208966,
+      "target_wins": 236.2695746874587,
+      "misses": 3.6603815574350125,
+      "recoveries": 6.266816915087702,
+      "reentries": 79.38781619904266,
+      "target_calls": 780.4709216329652,
+      "formal_calls": 804.5855379188713,
+      "full_calls": 4528.056459551837,
+      "full_wins": 2679.6064353576526
+    },
+    "181122/selected/reentry": {
+      "calls4": 354.51148388904244,
+      "calls5": 365.17506791036845,
+      "target_wins": 236.09341714919125,
+      "misses": 3.6603815574350125,
+      "recoveries": 6.090659376820214,
+      "reentries": 119.23997300706465,
+      "target_calls": 719.6865517994108,
+      "formal_calls": 805.6437389770723,
+      "full_calls": 4468.330290776483,
+      "full_wins": 2679.430277819385
+    },
+    "181123/raw/permanent": {
+      "calls4": 627.9008063541185,
+      "calls5": 563.7855193383249,
+      "target_wins": 255.12862822122125,
+      "misses": 3.6608477869443483,
+      "recoveries": 1.8247493767722642,
+      "reentries": 0.0,
+      "target_calls": 1191.6863256924435,
+      "formal_calls": 794.3562610229277,
+      "full_calls": 4914.042586715372,
+      "full_wins": 2656.163901589828
+    },
+    "181123/failure/permanent": {
+      "calls4": 655.1072643780258,
+      "calls5": 646.1807564219989,
+      "target_wins": 255.41835545378325,
+      "misses": 3.6608477869443474,
+      "recoveries": 2.1144766093342553,
+      "reentries": 0.0,
+      "target_calls": 1301.2880208000247,
+      "formal_calls": 794.3562610229277,
+      "full_calls": 5023.6442818229525,
+      "full_wins": 2656.45362882239
+    },
+    "181123/rescue/permanent": {
+      "calls4": 602.3420591010997,
+      "calls5": 469.76305129710727,
+      "target_wins": 256.67166132969356,
+      "misses": 3.6608477869443474,
+      "recoveries": 3.367782485244617,
+      "reentries": 0.0,
+      "target_calls": 1072.105110398207,
+      "formal_calls": 794.3562610229277,
+      "full_calls": 4794.461371421135,
+      "full_wins": 2657.7069346983003
+    },
+    "181123/selected/permanent": {
+      "calls4": 602.3420591010997,
+      "calls5": 469.76305129710727,
+      "target_wins": 256.67166132969356,
+      "misses": 3.6608477869443474,
+      "recoveries": 3.367782485244617,
+      "reentries": 0.0,
+      "target_calls": 1072.105110398207,
+      "formal_calls": 794.3562610229277,
+      "full_calls": 4794.461371421135,
+      "full_wins": 2657.7069346983003
+    },
+    "181123/raw/reentry": {
+      "calls4": 507.4750582297922,
+      "calls5": 514.3268938659643,
+      "target_wins": 257.5435012599823,
+      "misses": 3.6608477869443483,
+      "recoveries": 4.239622415533346,
+      "reentries": 110.4157948139077,
+      "target_calls": 1021.8019520957564,
+      "formal_calls": 808.8183421516754,
+      "full_calls": 4758.620294247432,
+      "full_wins": 2658.578774628589
+    },
+    "181123/failure/reentry": {
+      "calls4": 522.9641086756342,
+      "calls5": 567.1803379365989,
+      "target_wins": 256.77160518128875,
+      "misses": 3.6608477869443483,
+      "recoveries": 3.467726336839772,
+      "reentries": 78.14474765184008,
+      "target_calls": 1090.144446612233,
+      "formal_calls": 810.5820105820105,
+      "full_calls": 4828.726457194243,
+      "full_wins": 2657.8068785498954
+    },
+    "181123/rescue/reentry": {
+      "calls4": 488.90639571376624,
+      "calls5": 398.69217834454076,
+      "target_wins": 258.3794091976282,
+      "misses": 3.6608477869443474,
+      "recoveries": 5.075530353179191,
+      "reentries": 76.05810690302624,
+      "target_calls": 887.598574058307,
+      "formal_calls": 804.2328042328043,
+      "full_calls": 4619.831378291112,
+      "full_wins": 2659.414682566235
+    },
+    "181123/selected/reentry": {
+      "calls4": 507.4750582297922,
+      "calls5": 514.3268938659643,
+      "target_wins": 257.5435012599823,
+      "misses": 3.6608477869443483,
+      "recoveries": 4.239622415533346,
+      "reentries": 110.4157948139077,
+      "target_calls": 1021.8019520957564,
+      "formal_calls": 808.8183421516754,
+      "full_calls": 4758.620294247432,
+      "full_wins": 2658.578774628589
+    }
+  },
+  "pair": {
+    "181121/raw": {
+      "full_calls_saved": 348.2221312315078,
+      "wins_gained": 4.06552962799762
+    },
+    "181122/raw": {
+      "full_calls_saved": 403.4625375842361,
+      "wins_gained": 4.002635342194765
+    },
+    "181123/raw": {
+      "full_calls_saved": 155.42229246793977,
+      "wins_gained": 2.414873038761044
+    },
+    "equal_mean/raw": {
+      "full_calls_saved": 302.3689870945612,
+      "wins_gained": 3.4943460029844764
+    },
+    "181121/failure": {
+      "full_calls_saved": 173.49757637683433,
+      "wins_gained": 2.4468819406269517
+    },
+    "181122/failure": {
+      "full_calls_saved": 174.55256112797815,
+      "wins_gained": 0.43957375388509945
+    },
+    "181123/failure": {
+      "full_calls_saved": 194.91782462870924,
+      "wins_gained": 1.3532497275054993
+    },
+    "equal_mean/failure": {
+      "full_calls_saved": 180.98932071117392,
+      "wins_gained": 1.4132351406725168
+    },
+    "181121/rescue": {
+      "full_calls_saved": -45.534422220646775,
+      "wins_gained": -0.6181984169063242
+    },
+    "181122/rescue": {
+      "full_calls_saved": 192.11289717917316,
+      "wins_gained": 0.7789060492886222
+    },
+    "181123/rescue": {
+      "full_calls_saved": 174.62999313002274,
+      "wins_gained": 1.7077478679346427
+    },
+    "equal_mean/rescue": {
+      "full_calls_saved": 107.06948936284971,
+      "wins_gained": 0.6228185001056469
+    },
+    "181121/selected": {
+      "full_calls_saved": 173.49757637683433,
+      "wins_gained": 2.4468819406269517
+    },
+    "181122/selected": {
+      "full_calls_saved": 251.83906595452754,
+      "wins_gained": 0.6027485110211899
+    },
+    "181123/selected": {
+      "full_calls_saved": 35.841077173702615,
+      "wins_gained": 0.8718399302887292
+    },
+    "equal_mean/selected": {
+      "full_calls_saved": 153.72590650168817,
+      "wins_gained": 1.307156793978957
+    }
+  },
+  "fixed_verified": 24,
+  "adaptations": "Original exact expectation; average denominator changed from 2 to len(SEEDS)=3. Zero-MCSE numeric check permits 1e-8 roundoff; no policy/label/scoring change."
+}

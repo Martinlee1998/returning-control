@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "groups": [
+    {
+      "domain": "alchemy",
+      "original_four_arm_strict_call_token_equalities": 3008,
+      "fourth_union": 1677,
+      "fourth_missing": 254,
+      "fifth_upper_bound_union": 2180,
+      "fifth_upper_bound_missing": 646,
+      "pending_union_upper_bound": 900
+    },
+    {
+      "domain": "scene",
+      "original_four_arm_strict_call_token_equalities": 4480,
+      "fourth_union": 2591,
+      "fourth_missing": 451,
+      "fifth_upper_bound_union": 3504,
+      "fifth_upper_bound_missing": 1100,
+      "pending_union_upper_bound": 1551
+    },
+    {
+      "domain": "tangram",
+      "original_four_arm_strict_call_token_equalities": 4256,
+      "fourth_union": 2111,
+      "fourth_missing": 258,
+      "fifth_upper_bound_union": 2740,
+      "fifth_upper_bound_missing": 692,
+      "pending_union_upper_bound": 950
+    }
+  ],
+  "stage": "CPU pre-export and original-margin equality; no new GPU or margin outcomes yet"
+}

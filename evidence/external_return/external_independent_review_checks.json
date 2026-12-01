@@ -1,0 +1,14 @@
+{
+  "finite_family_adversarial_cases": 73728,
+  "posterior_dynamic_checks": 3,
+  "archive_checks": [
+    "181119/thrifty/OOF_selection",
+    "181119/sltd/OOF_selection",
+    "181119/strict_family_cutoffs",
+    "181120/thrifty/OOF_selection",
+    "181120/sltd/OOF_selection",
+    "181120/strict_family_cutoffs"
+  ],
+  "passed": true,
+  "scope": "independent finite-family rank/tie/infinity enumeration, future mixture/cost and support fallback; manual source review separately"
+}

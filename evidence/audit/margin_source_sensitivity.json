@@ -1,0 +1,260 @@
+{
+  "source": "results\\consequence_20261119\\speaker\\scone\\decisions.jsonl",
+  "source_panel_tasks": 2066,
+  "purpose": "Retrospective source-only sensitivity; not new primary held-out return evidence",
+  "endpoints": [
+    "original panel suffix success",
+    "original panel final-state success"
+  ],
+  "margins": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "results": {
+    "alchemy": {
+      "selected_margin": 0.25,
+      "candidates": [
+        {
+          "margin": 0.1,
+          "equal_domain_suffix_gain": -0.00641025641025641,
+          "switches": 76,
+          "source_domains": {
+            "scene": {
+              "n": 198,
+              "switches": 50,
+              "suffix_gain": 3,
+              "terminal_gain": 3
+            },
+            "tangram": {
+              "n": 143,
+              "switches": 26,
+              "suffix_gain": -4,
+              "terminal_gain": -3
+            }
+          }
+        },
+        {
+          "margin": 0.25,
+          "equal_domain_suffix_gain": 0.011072261072261072,
+          "switches": 45,
+          "source_domains": {
+            "scene": {
+              "n": 198,
+              "switches": 29,
+              "suffix_gain": 3,
+              "terminal_gain": 1
+            },
+            "tangram": {
+              "n": 143,
+              "switches": 16,
+              "suffix_gain": 1,
+              "terminal_gain": 2
+            }
+          }
+        },
+        {
+          "margin": 0.5,
+          "equal_domain_suffix_gain": 0.006993006993006993,
+          "switches": 15,
+          "source_domains": {
+            "scene": {
+              "n": 198,
+              "switches": 6,
+              "suffix_gain": 0,
+              "terminal_gain": 0
+            },
+            "tangram": {
+              "n": 143,
+              "switches": 9,
+              "suffix_gain": 2,
+              "terminal_gain": 3
+            }
+          }
+        },
+        {
+          "margin": 1.0,
+          "equal_domain_suffix_gain": 0.006993006993006993,
+          "switches": 5,
+          "source_domains": {
+            "scene": {
+              "n": 198,
+              "switches": 1,
+              "suffix_gain": 0,
+              "terminal_gain": 0
+            },
+            "tangram": {
+              "n": 143,
+              "switches": 4,
+              "suffix_gain": 2,
+              "terminal_gain": 3
+            }
+          }
+        }
+      ]
+    },
+    "scene": {
+      "selected_margin": 0.25,
+      "candidates": [
+        {
+          "margin": 0.1,
+          "equal_domain_suffix_gain": 0.01474961819789406,
+          "switches": 71,
+          "source_domains": {
+            "alchemy": {
+              "n": 174,
+              "switches": 45,
+              "suffix_gain": 10,
+              "terminal_gain": 8
+            },
+            "tangram": {
+              "n": 143,
+              "switches": 26,
+              "suffix_gain": -4,
+              "terminal_gain": -3
+            }
+          }
+        },
+        {
+          "margin": 0.25,
+          "equal_domain_suffix_gain": 0.026485009243629933,
+          "switches": 44,
+          "source_domains": {
+            "alchemy": {
+              "n": 174,
+              "switches": 28,
+              "suffix_gain": 8,
+              "terminal_gain": 6
+            },
+            "tangram": {
+              "n": 143,
+              "switches": 16,
+              "suffix_gain": 1,
+              "terminal_gain": 2
+            }
+          }
+        },
+        {
+          "margin": 0.5,
+          "equal_domain_suffix_gain": 0.021360823084961015,
+          "switches": 15,
+          "source_domains": {
+            "alchemy": {
+              "n": 174,
+              "switches": 6,
+              "suffix_gain": 5,
+              "terminal_gain": 5
+            },
+            "tangram": {
+              "n": 143,
+              "switches": 9,
+              "suffix_gain": 2,
+              "terminal_gain": 3
+            }
+          }
+        },
+        {
+          "margin": 1.0,
+          "equal_domain_suffix_gain": 0.009866570211397797,
+          "switches": 5,
+          "source_domains": {
+            "alchemy": {
+              "n": 174,
+              "switches": 1,
+              "suffix_gain": 1,
+              "terminal_gain": 1
+            },
+            "tangram": {
+              "n": 143,
+              "switches": 4,
+              "suffix_gain": 2,
+              "terminal_gain": 3
+            }
+          }
+        }
+      ]
+    },
+    "tangram": {
+      "selected_margin": 0.1,
+      "candidates": [
+        {
+          "margin": 0.1,
+          "equal_domain_suffix_gain": 0.03631138975966562,
+          "switches": 95,
+          "source_domains": {
+            "alchemy": {
+              "n": 174,
+              "switches": 45,
+              "suffix_gain": 10,
+              "terminal_gain": 8
+            },
+            "scene": {
+              "n": 198,
+              "switches": 50,
+              "suffix_gain": 3,
+              "terminal_gain": 3
+            }
+          }
+        },
+        {
+          "margin": 0.25,
+          "equal_domain_suffix_gain": 0.030564263322884012,
+          "switches": 57,
+          "source_domains": {
+            "alchemy": {
+              "n": 174,
+              "switches": 28,
+              "suffix_gain": 8,
+              "terminal_gain": 6
+            },
+            "scene": {
+              "n": 198,
+              "switches": 29,
+              "suffix_gain": 3,
+              "terminal_gain": 1
+            }
+          }
+        },
+        {
+          "margin": 0.5,
+          "equal_domain_suffix_gain": 0.014367816091954023,
+          "switches": 12,
+          "source_domains": {
+            "alchemy": {
+              "n": 174,
+              "switches": 6,
+              "suffix_gain": 5,
+              "terminal_gain": 5
+            },
+            "scene": {
+              "n": 198,
+              "switches": 6,
+              "suffix_gain": 0,
+              "terminal_gain": 0
+            }
+          }
+        },
+        {
+          "margin": 1.0,
+          "equal_domain_suffix_gain": 0.0028735632183908046,
+          "switches": 2,
+          "source_domains": {
+            "alchemy": {
+              "n": 174,
+              "switches": 1,
+              "suffix_gain": 1,
+              "terminal_gain": 1
+            },
+            "scene": {
+              "n": 198,
+              "switches": 1,
+              "suffix_gain": 0,
+              "terminal_gain": 0
+            }
+          }
+        }
+      ]
+    }
+  }
+}

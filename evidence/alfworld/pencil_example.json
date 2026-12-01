@@ -1,0 +1,97 @@
+{
+  "id": "0a42210ac205a203",
+  "game_id": "json_2.1.1/valid_unseen/look_at_obj_in_light-Pencil-None-DeskLamp-308/trial_T20190908_220545_153480/game.tw-pddl",
+  "public_observations": {
+    "task": "look at pencil under the desklamp.",
+    "trigger": {
+      "step": 7,
+      "action": "take pencil 1 from desk 2",
+      "feedback": "You pick up the pencil 1 from the desk 2."
+    },
+    "expert_after_trigger": [
+      {
+        "step": 8,
+        "action": "examine pencil 1",
+        "feedback": "There's nothing special about pencil 1."
+      },
+      {
+        "step": 9,
+        "action": "go to desk 1",
+        "feedback": "You arrive at desk 1. On the desk 1, you see a bowl 2, a creditcard 2, a desklamp 1, a laptop 1, a mug 1, and a pen 2."
+      }
+    ],
+    "program_after_trigger": [
+      {
+        "step": 8,
+        "action": "go to desk 1"
+      }
+    ],
+    "base_first_action": {
+      "step": 8,
+      "action": "examine pencil 1"
+    }
+  },
+  "offline_scoring": {
+    "dynamic_goal_conditions": 4,
+    "max_satisfied_before_trigger": 2,
+    "expert_suffix": [
+      {
+        "step": 7,
+        "max_satisfied": 3,
+        "won": false
+      },
+      {
+        "step": 8,
+        "max_satisfied": 3,
+        "won": false
+      },
+      {
+        "step": 9,
+        "max_satisfied": 4,
+        "won": true
+      }
+    ],
+    "unsatisfied_after_trigger": [
+      "atlocation"
+    ],
+    "program_endpoint": {
+      "step": 8,
+      "won": true
+    },
+    "base_endpoint": {
+      "step": 40,
+      "won": false
+    }
+  },
+  "provenance": {
+    "public_task": "alfworld_event_audit/official134.json",
+    "expert_and_goal_counts": "alfworld_event_audit/official134_FACTS.json",
+    "program": "alfworld_receiver_crossover/episodes.jsonl",
+    "base_alignment": "return_path_decomposition/official134_pairs.jsonl",
+    "base_first_action_basis": "At step 8 the four-action arm still used the expert. Its public trajectory matched the event-to-4B arm from start to endpoint.",
+    "comparison": {
+      "arms": [
+        "feedback_fixed4",
+        "return4"
+      ],
+      "handoff_positions": [
+        7,
+        8
+      ],
+      "actual_handbacks": [
+        true,
+        true
+      ],
+      "public_trajectory_diverged": false,
+      "first_divergence_native_step": null,
+      "native_trace_lengths": [
+        40,
+        40
+      ],
+      "success": [
+        false,
+        false
+      ]
+    }
+  }
+}

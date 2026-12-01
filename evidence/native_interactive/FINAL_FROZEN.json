@@ -1,0 +1,1 @@
+{"protocol": "CURRENT_PROTOCOL.md", "semantic_source_archive": "FROZEN_SOURCE.tar.gz", "alpha": 0.005, "n_fit": 64, "n_cal": 800, "n_evaluation": 800, "fit_successful_opportunities": 28, "gate": 0.12550677366639795, "geometry": 12, "assignment_seed": 202611303202, "execution_seed": 202611303203, "formal_budget_USD": 85, "complete_fit_replay": 5655}

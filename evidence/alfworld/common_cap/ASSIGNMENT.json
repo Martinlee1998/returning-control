@@ -1,0 +1,926 @@
+{
+  "newroom96": {
+    "0395900de6968827": {
+      "donor": "d0af21b26067cbf0",
+      "duration": 3
+    },
+    "08aa0a53ec46397d": {
+      "donor": "6041007f39f560db",
+      "duration": 4
+    },
+    "0a0778af16b2dfa7": {
+      "donor": "89625d29f277cf0b",
+      "duration": 4
+    },
+    "10770cdf6d189aef": {
+      "donor": "11dadf675759fc50",
+      "duration": 4
+    },
+    "11dadf675759fc50": {
+      "donor": "640be1ed4b10b060",
+      "duration": 4
+    },
+    "1311d9a3853e0d20": {
+      "donor": "3e5b360f2f5c8ef7",
+      "duration": 4
+    },
+    "16d2bc63ec4f248a": {
+      "donor": "535624fde6228fbe",
+      "duration": 4
+    },
+    "17f189ee669e4a6c": {
+      "donor": "1a2319e1822308fe",
+      "duration": 4
+    },
+    "1a2319e1822308fe": {
+      "donor": "9b9bd6198a165295",
+      "duration": 4
+    },
+    "1a9d3fa6ad7d1784": {
+      "donor": "c2f6b81b0a2fe164",
+      "duration": 4
+    },
+    "1d45c34aa0bc63ec": {
+      "donor": "42a2e29ea0cff9da",
+      "duration": 4
+    },
+    "1f9b942ea653832e": {
+      "donor": "6e868e8de110e476",
+      "duration": 4
+    },
+    "218a469001d92bce": {
+      "donor": "7bf234a104b0524b",
+      "duration": 4
+    },
+    "21d880d49558e05a": {
+      "donor": "e0ba5a3ee0614f3d",
+      "duration": 4
+    },
+    "228755b9a0263381": {
+      "donor": "a4224cbac59fae8a",
+      "duration": 0
+    },
+    "24c0c7b2468c68b8": {
+      "donor": "2a6a315d9aeb4af1",
+      "duration": 4
+    },
+    "259181da0ea970c2": {
+      "donor": "68cc016f83024097",
+      "duration": 4
+    },
+    "283799f2832bd6e7": {
+      "donor": "eaa5487b11b2b3ac",
+      "duration": 4
+    },
+    "287593c7a0c34cbe": {
+      "donor": "61ff6ac0dd6b4435",
+      "duration": 4
+    },
+    "2a6a315d9aeb4af1": {
+      "donor": "9c80f9fd265f7551",
+      "duration": 4
+    },
+    "2c40a68bbfd253b0": {
+      "donor": "fac1bed9f48f33d0",
+      "duration": 4
+    },
+    "34294d8df06f4a4f": {
+      "donor": "b4c7c074f9002bfa",
+      "duration": 4
+    },
+    "36a00f3354d7a8c6": {
+      "donor": "7c148302f937a8f5",
+      "duration": 4
+    },
+    "3e5b360f2f5c8ef7": {
+      "donor": "f30c1c952095d827",
+      "duration": 4
+    },
+    "42a2e29ea0cff9da": {
+      "donor": "2c40a68bbfd253b0",
+      "duration": 4
+    },
+    "4b8bb3ad0152e279": {
+      "donor": "efbc4e6c506b8fd8",
+      "duration": 4
+    },
+    "4d0a07813251e2bb": {
+      "donor": "8562c31f78b34c9d",
+      "duration": 4
+    },
+    "4d1683cdd52b749f": {
+      "donor": "f7fe3be425bd569e",
+      "duration": 4
+    },
+    "50a86114b3453d4a": {
+      "donor": "beec61582ba93f7f",
+      "duration": 4
+    },
+    "535624fde6228fbe": {
+      "donor": "b823d534ae6c2b28",
+      "duration": 4
+    },
+    "57044eda50bb6eee": {
+      "donor": "57044eda50bb6eee",
+      "duration": 4
+    },
+    "584b1de8446b86e3": {
+      "donor": "831b7101dc5fcc1d",
+      "duration": 1
+    },
+    "5d5cab9bef4254c5": {
+      "donor": "93267b634cdc4929",
+      "duration": 1
+    },
+    "5f1e53714bb2ce78": {
+      "donor": "4d1683cdd52b749f",
+      "duration": 4
+    },
+    "6041007f39f560db": {
+      "donor": "584b1de8446b86e3",
+      "duration": 4
+    },
+    "6162be3dab5ed0c7": {
+      "donor": "b375505f84cfe861",
+      "duration": 4
+    },
+    "61ff6ac0dd6b4435": {
+      "donor": "4b8bb3ad0152e279",
+      "duration": 1
+    },
+    "640be1ed4b10b060": {
+      "donor": "0a0778af16b2dfa7",
+      "duration": 4
+    },
+    "68cc016f83024097": {
+      "donor": "4d0a07813251e2bb",
+      "duration": 4
+    },
+    "6e868e8de110e476": {
+      "donor": "50a86114b3453d4a",
+      "duration": 4
+    },
+    "7304a3a4e3e7b445": {
+      "donor": "1a9d3fa6ad7d1784",
+      "duration": 4
+    },
+    "741408a48f6ac90c": {
+      "donor": "cb5857664380177e",
+      "duration": 4
+    },
+    "74efbf25662ecbe3": {
+      "donor": "940fc5690093f4aa",
+      "duration": 4
+    },
+    "7bf234a104b0524b": {
+      "donor": "7c7e154b006eccb1",
+      "duration": 4
+    },
+    "7c148302f937a8f5": {
+      "donor": "84384915144c9552",
+      "duration": 4
+    },
+    "7c7e154b006eccb1": {
+      "donor": "c465e0cd16a27d32",
+      "duration": 4
+    },
+    "831b7101dc5fcc1d": {
+      "donor": "e7319c2936e6d051",
+      "duration": 4
+    },
+    "84384915144c9552": {
+      "donor": "0395900de6968827",
+      "duration": 4
+    },
+    "8562c31f78b34c9d": {
+      "donor": "24c0c7b2468c68b8",
+      "duration": 4
+    },
+    "89625d29f277cf0b": {
+      "donor": "34294d8df06f4a4f",
+      "duration": 4
+    },
+    "91b9982bb7d3b575": {
+      "donor": "74efbf25662ecbe3",
+      "duration": 4
+    },
+    "93267b634cdc4929": {
+      "donor": "16d2bc63ec4f248a",
+      "duration": 1
+    },
+    "940fc5690093f4aa": {
+      "donor": "6162be3dab5ed0c7",
+      "duration": 4
+    },
+    "94f8470a1dd743ba": {
+      "donor": "741408a48f6ac90c",
+      "duration": 4
+    },
+    "98f2c1b5ca398539": {
+      "donor": "1d45c34aa0bc63ec",
+      "duration": 4
+    },
+    "9b9bd6198a165295": {
+      "donor": "5d5cab9bef4254c5",
+      "duration": 2
+    },
+    "9c80f9fd265f7551": {
+      "donor": "e1581f8ad5309ba6",
+      "duration": 2
+    },
+    "9cc23bfb6304abfd": {
+      "donor": "9cc23bfb6304abfd",
+      "duration": 2
+    },
+    "a4224cbac59fae8a": {
+      "donor": "228755b9a0263381",
+      "duration": 0
+    },
+    "a639429b9ff591b1": {
+      "donor": "a639429b9ff591b1",
+      "duration": 3
+    },
+    "a66693684b722d99": {
+      "donor": "259181da0ea970c2",
+      "duration": 4
+    },
+    "a778ab7e01b93319": {
+      "donor": "ff8cc48398d78acf",
+      "duration": 4
+    },
+    "a80178beed4034d8": {
+      "donor": "a66693684b722d99",
+      "duration": 4
+    },
+    "ab13844d03445afd": {
+      "donor": "218a469001d92bce",
+      "duration": 4
+    },
+    "b375505f84cfe861": {
+      "donor": "94f8470a1dd743ba",
+      "duration": 4
+    },
+    "b4c7c074f9002bfa": {
+      "donor": "a80178beed4034d8",
+      "duration": 4
+    },
+    "b4da5547aa75ab47": {
+      "donor": "98f2c1b5ca398539",
+      "duration": 4
+    },
+    "b823d534ae6c2b28": {
+      "donor": "f9f4ea68f7898229",
+      "duration": 4
+    },
+    "ba18c8061e7259b1": {
+      "donor": "17f189ee669e4a6c",
+      "duration": 4
+    },
+    "beec61582ba93f7f": {
+      "donor": "e1afa12d26b9ed3c",
+      "duration": 4
+    },
+    "c23b786ff2d4e600": {
+      "donor": "db6c8a8eba646565",
+      "duration": 2
+    },
+    "c2f6b81b0a2fe164": {
+      "donor": "c23b786ff2d4e600",
+      "duration": 2
+    },
+    "c35ed963f0239f07": {
+      "donor": "21d880d49558e05a",
+      "duration": 4
+    },
+    "c465e0cd16a27d32": {
+      "donor": "c7d1a4b72be48d9a",
+      "duration": 4
+    },
+    "c7d1a4b72be48d9a": {
+      "donor": "cf1cc7f315ebff9c",
+      "duration": 4
+    },
+    "cb5857664380177e": {
+      "donor": "283799f2832bd6e7",
+      "duration": 4
+    },
+    "cf1cc7f315ebff9c": {
+      "donor": "e2f3fc1f3c51729b",
+      "duration": 4
+    },
+    "d0af21b26067cbf0": {
+      "donor": "c35ed963f0239f07",
+      "duration": 4
+    },
+    "d74f61a5746d252b": {
+      "donor": "287593c7a0c34cbe",
+      "duration": 4
+    },
+    "d904f1e54058a8c2": {
+      "donor": "e2aaf2012a984735",
+      "duration": 4
+    },
+    "db6c8a8eba646565": {
+      "donor": "d74f61a5746d252b",
+      "duration": 4
+    },
+    "dce152160ed05ae7": {
+      "donor": "36a00f3354d7a8c6",
+      "duration": 2
+    },
+    "df8767ef681cf9ad": {
+      "donor": "df8767ef681cf9ad",
+      "duration": 2
+    },
+    "e0ba5a3ee0614f3d": {
+      "donor": "ba18c8061e7259b1",
+      "duration": 4
+    },
+    "e1581f8ad5309ba6": {
+      "donor": "ab13844d03445afd",
+      "duration": 2
+    },
+    "e1afa12d26b9ed3c": {
+      "donor": "91b9982bb7d3b575",
+      "duration": 3
+    },
+    "e2aaf2012a984735": {
+      "donor": "dce152160ed05ae7",
+      "duration": 4
+    },
+    "e2f3fc1f3c51729b": {
+      "donor": "1f9b942ea653832e",
+      "duration": 4
+    },
+    "e7319c2936e6d051": {
+      "donor": "7304a3a4e3e7b445",
+      "duration": 3
+    },
+    "eaa5487b11b2b3ac": {
+      "donor": "5f1e53714bb2ce78",
+      "duration": 4
+    },
+    "efbc4e6c506b8fd8": {
+      "donor": "b4da5547aa75ab47",
+      "duration": 4
+    },
+    "f30c1c952095d827": {
+      "donor": "10770cdf6d189aef",
+      "duration": 4
+    },
+    "f7fe3be425bd569e": {
+      "donor": "a778ab7e01b93319",
+      "duration": 4
+    },
+    "f9f4ea68f7898229": {
+      "donor": "1311d9a3853e0d20",
+      "duration": 4
+    },
+    "fac1bed9f48f33d0": {
+      "donor": "08aa0a53ec46397d",
+      "duration": 4
+    },
+    "ff8cc48398d78acf": {
+      "donor": "d904f1e54058a8c2",
+      "duration": 4
+    }
+  },
+  "official134": {
+    "014366d366d7de1f": {
+      "donor": "5bb61f21e7484c23",
+      "duration": 4
+    },
+    "0197e055249d0188": {
+      "donor": "a4c8232a8f6512f7",
+      "duration": 4
+    },
+    "061040dfb5921f3f": {
+      "donor": "33cac6cd986865f5",
+      "duration": 4
+    },
+    "076895bfb5a489e3": {
+      "donor": "2b44b2f5e5af502f",
+      "duration": 4
+    },
+    "0783b5a0cdb3100b": {
+      "donor": "6c75547ffa9e9639",
+      "duration": 4
+    },
+    "07df74f7d340e096": {
+      "donor": "330d43b2a2556077",
+      "duration": 2
+    },
+    "08d7ae019792e1ce": {
+      "donor": "ad49ff706e5b4736",
+      "duration": 4
+    },
+    "0a42210ac205a203": {
+      "donor": "11138157e965e6a8",
+      "duration": 4
+    },
+    "0a5024bf6cf15f12": {
+      "donor": "dcfa8dafda93ae85",
+      "duration": 4
+    },
+    "10ab98061cb7da94": {
+      "donor": "b5e45d69cfbc6bc7",
+      "duration": 4
+    },
+    "11138157e965e6a8": {
+      "donor": "265b989ded0fdf91",
+      "duration": 2
+    },
+    "144030a423c1a66d": {
+      "donor": "514dd69cdfcb9855",
+      "duration": 4
+    },
+    "17be1558ff114454": {
+      "donor": "b8989b03cd67788b",
+      "duration": 4
+    },
+    "1b305f496572d845": {
+      "donor": "014366d366d7de1f",
+      "duration": 4
+    },
+    "1b4e49ebc9ae4cb4": {
+      "donor": "fc6060c598bd2bda",
+      "duration": 4
+    },
+    "1d7f9e67fed5802e": {
+      "donor": "484bef24360dd916",
+      "duration": 4
+    },
+    "1eae92a3d9cd4860": {
+      "donor": "6ce3b21ee9ac5e9e",
+      "duration": 4
+    },
+    "1eaebdcfff5ab797": {
+      "donor": "575e4600e60bff24",
+      "duration": 4
+    },
+    "1f25362b58a9dbcd": {
+      "donor": "1b305f496572d845",
+      "duration": 4
+    },
+    "22ca7950a418a87c": {
+      "donor": "61312601e47e82f8",
+      "duration": 4
+    },
+    "22d434931f3b6f5d": {
+      "donor": "f522971c5a4102d9",
+      "duration": 4
+    },
+    "265b989ded0fdf91": {
+      "donor": "3c255b9cd67a3015",
+      "duration": 4
+    },
+    "27cc1fd15678a6fa": {
+      "donor": "e24055c44eabfad6",
+      "duration": 4
+    },
+    "27e0814080e58460": {
+      "donor": "2dd6bf952bbbd40d",
+      "duration": 3
+    },
+    "2b44b2f5e5af502f": {
+      "donor": "65a116dff083939d",
+      "duration": 4
+    },
+    "2dbd72f7057fd2ec": {
+      "donor": "1d7f9e67fed5802e",
+      "duration": 4
+    },
+    "2dd6bf952bbbd40d": {
+      "donor": "380b8583c1b3529c",
+      "duration": 4
+    },
+    "2e6eae26d45b8eac": {
+      "donor": "c54609e8fcf1d99a",
+      "duration": 4
+    },
+    "2ff44482be170dd8": {
+      "donor": "c574e5599041a7c6",
+      "duration": 4
+    },
+    "30aca4483468e0bf": {
+      "donor": "c13e788f27eb102b",
+      "duration": 4
+    },
+    "330d43b2a2556077": {
+      "donor": "1eaebdcfff5ab797",
+      "duration": 3
+    },
+    "33cac6cd986865f5": {
+      "donor": "1eae92a3d9cd4860",
+      "duration": 3
+    },
+    "34e5952cfe67fc45": {
+      "donor": "fd444b2f66291a97",
+      "duration": 4
+    },
+    "364637099738773d": {
+      "donor": "c510e80ba35459e8",
+      "duration": 4
+    },
+    "380b8583c1b3529c": {
+      "donor": "9103683d9aec5251",
+      "duration": 4
+    },
+    "3c255b9cd67a3015": {
+      "donor": "be3e8e77e58ff632",
+      "duration": 4
+    },
+    "3e093327ac5e7584": {
+      "donor": "df3e4217872ec910",
+      "duration": 4
+    },
+    "46cd0c6fae205419": {
+      "donor": "07df74f7d340e096",
+      "duration": 2
+    },
+    "4717dd0042f4b70e": {
+      "donor": "17be1558ff114454",
+      "duration": 2
+    },
+    "484bef24360dd916": {
+      "donor": "ca5a58554553e7cc",
+      "duration": 4
+    },
+    "49b5b0f048e3b656": {
+      "donor": "4717dd0042f4b70e",
+      "duration": 2
+    },
+    "4ab33de4ad0d7702": {
+      "donor": "67f0dc7c7b032155",
+      "duration": 4
+    },
+    "4d3d535361a6ec65": {
+      "donor": "3e093327ac5e7584",
+      "duration": 4
+    },
+    "4eeb58fc6be179e5": {
+      "donor": "d03866d936432dda",
+      "duration": 4
+    },
+    "514dd69cdfcb9855": {
+      "donor": "904ba5e8296c45eb",
+      "duration": 4
+    },
+    "5266bdb22c85d170": {
+      "donor": "d7f880d1df8527fa",
+      "duration": 4
+    },
+    "575e4600e60bff24": {
+      "donor": "0a42210ac205a203",
+      "duration": 3
+    },
+    "58e6af8c65dd6828": {
+      "donor": "89c7f244fa6a40e5",
+      "duration": 2
+    },
+    "5bb61f21e7484c23": {
+      "donor": "c6efb0240b1fcee8",
+      "duration": 4
+    },
+    "60814652a7a522b9": {
+      "donor": "34e5952cfe67fc45",
+      "duration": 3
+    },
+    "61312601e47e82f8": {
+      "donor": "49b5b0f048e3b656",
+      "duration": 3
+    },
+    "64768c976d24530c": {
+      "donor": "fd295b24cf14b79c",
+      "duration": 2
+    },
+    "6492f7e37622e04b": {
+      "donor": "97a3aebba24801e3",
+      "duration": 2
+    },
+    "64a596dc7be29759": {
+      "donor": "076895bfb5a489e3",
+      "duration": 4
+    },
+    "64eee2c8f5f2b3f7": {
+      "donor": "27cc1fd15678a6fa",
+      "duration": 1
+    },
+    "65a116dff083939d": {
+      "donor": "061040dfb5921f3f",
+      "duration": 4
+    },
+    "67f0dc7c7b032155": {
+      "donor": "0a5024bf6cf15f12",
+      "duration": 4
+    },
+    "694951a98696c20e": {
+      "donor": "60814652a7a522b9",
+      "duration": 4
+    },
+    "6b4ae4f1cbb970e0": {
+      "donor": "b7a7767366dd24a3",
+      "duration": 4
+    },
+    "6c75547ffa9e9639": {
+      "donor": "dcf7c07908b7fb02",
+      "duration": 4
+    },
+    "6ce3b21ee9ac5e9e": {
+      "donor": "fa25dfea674b95ed",
+      "duration": 3
+    },
+    "7041a4760e82ab40": {
+      "donor": "bf63a000f88b5a02",
+      "duration": 4
+    },
+    "70988f5bb8c357ce": {
+      "donor": "bd7f48077fd74642",
+      "duration": 4
+    },
+    "70a018321d6514f9": {
+      "donor": "947a92be7d80b7d8",
+      "duration": 1
+    },
+    "7f01fd3e1995b259": {
+      "donor": "8a29a51e162a213b",
+      "duration": 4
+    },
+    "804929e53a557cd0": {
+      "donor": "b8d93e1755299d4f",
+      "duration": 2
+    },
+    "83eddd3960dc325f": {
+      "donor": "08d7ae019792e1ce",
+      "duration": 4
+    },
+    "8760ee4a753c1773": {
+      "donor": "8f30774d33b8ffb8",
+      "duration": 2
+    },
+    "89c7f244fa6a40e5": {
+      "donor": "f17e51d5cf67abb0",
+      "duration": 4
+    },
+    "8a29a51e162a213b": {
+      "donor": "7f01fd3e1995b259",
+      "duration": 4
+    },
+    "8d4a7d1cb011ae88": {
+      "donor": "d02ed4ae366a3edb",
+      "duration": 4
+    },
+    "8f14cf0e2275409b": {
+      "donor": "8760ee4a753c1773",
+      "duration": 4
+    },
+    "8f30774d33b8ffb8": {
+      "donor": "4eeb58fc6be179e5",
+      "duration": 4
+    },
+    "904ba5e8296c45eb": {
+      "donor": "4d3d535361a6ec65",
+      "duration": 4
+    },
+    "9103683d9aec5251": {
+      "donor": "8f14cf0e2275409b",
+      "duration": 2
+    },
+    "947a92be7d80b7d8": {
+      "donor": "a4cbcf85d0aa23f5",
+      "duration": 4
+    },
+    "97a3aebba24801e3": {
+      "donor": "f26d2beccff2abd9",
+      "duration": 4
+    },
+    "999596ec2eae3655": {
+      "donor": "b695f85e727c461f",
+      "duration": 3
+    },
+    "a2afc0a1ecbf92f9": {
+      "donor": "999596ec2eae3655",
+      "duration": 4
+    },
+    "a3c2e044c47a4f43": {
+      "donor": "4ab33de4ad0d7702",
+      "duration": 4
+    },
+    "a4c8232a8f6512f7": {
+      "donor": "1f25362b58a9dbcd",
+      "duration": 2
+    },
+    "a4cbcf85d0aa23f5": {
+      "donor": "1b4e49ebc9ae4cb4",
+      "duration": 4
+    },
+    "a5a0763eceb56a21": {
+      "donor": "7041a4760e82ab40",
+      "duration": 4
+    },
+    "ad49ff706e5b4736": {
+      "donor": "83eddd3960dc325f",
+      "duration": 4
+    },
+    "b05ee021e86962ec": {
+      "donor": "eab1b23b30119ae6",
+      "duration": 4
+    },
+    "b40e9b6c1678e1c1": {
+      "donor": "22d434931f3b6f5d",
+      "duration": 4
+    },
+    "b49dbb83d2328b4a": {
+      "donor": "e7f5f58d4bbf0c1a",
+      "duration": 4
+    },
+    "b4fc44367e8484f1": {
+      "donor": "ebeefd0c565b6de4",
+      "duration": 4
+    },
+    "b5e45d69cfbc6bc7": {
+      "donor": "2ff44482be170dd8",
+      "duration": 4
+    },
+    "b695f85e727c461f": {
+      "donor": "64eee2c8f5f2b3f7",
+      "duration": 4
+    },
+    "b7a7767366dd24a3": {
+      "donor": "dd40340a249de6a3",
+      "duration": 4
+    },
+    "b8989b03cd67788b": {
+      "donor": "d625a1a9cb5901e6",
+      "duration": 3
+    },
+    "b8d93e1755299d4f": {
+      "donor": "22ca7950a418a87c",
+      "duration": 4
+    },
+    "bd7f48077fd74642": {
+      "donor": "364637099738773d",
+      "duration": 4
+    },
+    "be3e8e77e58ff632": {
+      "donor": "b49dbb83d2328b4a",
+      "duration": 4
+    },
+    "bf63a000f88b5a02": {
+      "donor": "e5337ca88d261de5",
+      "duration": 4
+    },
+    "c13e788f27eb102b": {
+      "donor": "694951a98696c20e",
+      "duration": 4
+    },
+    "c510e80ba35459e8": {
+      "donor": "64a596dc7be29759",
+      "duration": 4
+    },
+    "c54609e8fcf1d99a": {
+      "donor": "27e0814080e58460",
+      "duration": 4
+    },
+    "c574e5599041a7c6": {
+      "donor": "70988f5bb8c357ce",
+      "duration": 4
+    },
+    "c6efb0240b1fcee8": {
+      "donor": "df8c7d717a9e2e82",
+      "duration": 4
+    },
+    "c9ab571be639c911": {
+      "donor": "46cd0c6fae205419",
+      "duration": 2
+    },
+    "ca5a58554553e7cc": {
+      "donor": "db81392486b201f1",
+      "duration": 2
+    },
+    "cc348d1213cbda86": {
+      "donor": "144030a423c1a66d",
+      "duration": 4
+    },
+    "cccd42fe02636e24": {
+      "donor": "cccd42fe02636e24",
+      "duration": 0
+    },
+    "d02ed4ae366a3edb": {
+      "donor": "70a018321d6514f9",
+      "duration": 4
+    },
+    "d03866d936432dda": {
+      "donor": "0197e055249d0188",
+      "duration": 4
+    },
+    "d27709c1edf5e668": {
+      "donor": "f84bb4aa2d6590c0",
+      "duration": 4
+    },
+    "d625a1a9cb5901e6": {
+      "donor": "a2afc0a1ecbf92f9",
+      "duration": 4
+    },
+    "d7f880d1df8527fa": {
+      "donor": "d27709c1edf5e668",
+      "duration": 4
+    },
+    "db81392486b201f1": {
+      "donor": "58e6af8c65dd6828",
+      "duration": 4
+    },
+    "dc45817f9bd330ed": {
+      "donor": "64768c976d24530c",
+      "duration": 4
+    },
+    "dc997ae20f7d905a": {
+      "donor": "c9ab571be639c911",
+      "duration": 4
+    },
+    "dcf7c07908b7fb02": {
+      "donor": "0783b5a0cdb3100b",
+      "duration": 4
+    },
+    "dcfa8dafda93ae85": {
+      "donor": "30aca4483468e0bf",
+      "duration": 4
+    },
+    "dd40340a249de6a3": {
+      "donor": "a5a0763eceb56a21",
+      "duration": 4
+    },
+    "df3e4217872ec910": {
+      "donor": "b40e9b6c1678e1c1",
+      "duration": 4
+    },
+    "df4046739a2ee83e": {
+      "donor": "f798033fc9379a58",
+      "duration": 2
+    },
+    "df8c7d717a9e2e82": {
+      "donor": "cc348d1213cbda86",
+      "duration": 4
+    },
+    "e24055c44eabfad6": {
+      "donor": "6b4ae4f1cbb970e0",
+      "duration": 4
+    },
+    "e5337ca88d261de5": {
+      "donor": "e968d9aac3075f47",
+      "duration": 4
+    },
+    "e7f5f58d4bbf0c1a": {
+      "donor": "dc997ae20f7d905a",
+      "duration": 4
+    },
+    "e968d9aac3075f47": {
+      "donor": "df4046739a2ee83e",
+      "duration": 4
+    },
+    "eab1b23b30119ae6": {
+      "donor": "a3c2e044c47a4f43",
+      "duration": 3
+    },
+    "ebeefd0c565b6de4": {
+      "donor": "b05ee021e86962ec",
+      "duration": 4
+    },
+    "f17e51d5cf67abb0": {
+      "donor": "10ab98061cb7da94",
+      "duration": 4
+    },
+    "f26d2beccff2abd9": {
+      "donor": "5266bdb22c85d170",
+      "duration": 4
+    },
+    "f522971c5a4102d9": {
+      "donor": "6492f7e37622e04b",
+      "duration": 4
+    },
+    "f798033fc9379a58": {
+      "donor": "804929e53a557cd0",
+      "duration": 4
+    },
+    "f84bb4aa2d6590c0": {
+      "donor": "dc45817f9bd330ed",
+      "duration": 4
+    },
+    "fa25dfea674b95ed": {
+      "donor": "8d4a7d1cb011ae88",
+      "duration": 4
+    },
+    "fc6060c598bd2bda": {
+      "donor": "b4fc44367e8484f1",
+      "duration": 4
+    },
+    "fd295b24cf14b79c": {
+      "donor": "2e6eae26d45b8eac",
+      "duration": 4
+    },
+    "fd444b2f66291a97": {
+      "donor": "2dbd72f7057fd2ec",
+      "duration": 2
+    }
+  }
+}

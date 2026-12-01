@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "start": 1796024782.854804,
+  "end": 1796025098.4095705,
+  "completed": [
+    {
+      "phase": "scores4",
+      "domain": "alchemy",
+      "end": 1796024814.7718835
+    },
+    {
+      "phase": "scores4",
+      "domain": "tangram",
+      "end": 1796024852.21623
+    },
+    {
+      "phase": "scores4",
+      "domain": "scene",
+      "end": 1796024912.8972855
+    },
+    {
+      "phase": "scores5",
+      "domain": "alchemy",
+      "end": 1796024961.2635927
+    },
+    {
+      "phase": "scores5",
+      "domain": "tangram",
+      "end": 1796025009.9194596
+    },
+    {
+      "phase": "scores5",
+      "domain": "scene",
+      "end": 1796025093.9139209
+    }
+  ],
+  "model": "unchanged original Qwen3.5-9B NF4 bf16 scorer batch8",
+  "risk_roster_only": true,
+  "statistics_pending": true
+}

@@ -1,0 +1,326 @@
+{
+  "181119": {
+    "selected": {
+      "permanent": "raw_2^-6",
+      "reentry": "raw_2^6"
+    },
+    "oof": {
+      "permanent": {
+        "raw": {
+          "calls": 508,
+          "wins": 89,
+          "misses": 0
+        },
+        "failure": {
+          "calls": 610,
+          "wins": 90,
+          "misses": 0
+        },
+        "rescue": {
+          "calls": 664,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^-1": {
+          "calls": 502,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^1": {
+          "calls": 510,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^-2": {
+          "calls": 498,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^2": {
+          "calls": 513,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^-3": {
+          "calls": 495,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^3": {
+          "calls": 517,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^-4": {
+          "calls": 494,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^4": {
+          "calls": 518,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^-5": {
+          "calls": 488,
+          "wins": 90,
+          "misses": 0
+        },
+        "raw_2^5": {
+          "calls": 522,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^-6": {
+          "calls": 485,
+          "wins": 90,
+          "misses": 0
+        },
+        "raw_2^6": {
+          "calls": 525,
+          "wins": 89,
+          "misses": 0
+        }
+      },
+      "reentry": {
+        "raw": {
+          "calls": 492,
+          "wins": 91,
+          "misses": 0
+        },
+        "failure": {
+          "calls": 595,
+          "wins": 90,
+          "misses": 0
+        },
+        "rescue": {
+          "calls": 664,
+          "wins": 89,
+          "misses": 0
+        },
+        "raw_2^-1": {
+          "calls": 495,
+          "wins": 91,
+          "misses": 0
+        },
+        "raw_2^1": {
+          "calls": 484,
+          "wins": 91,
+          "misses": 0
+        },
+        "raw_2^-2": {
+          "calls": 499,
+          "wins": 91,
+          "misses": 0
+        },
+        "raw_2^2": {
+          "calls": 473,
+          "wins": 91,
+          "misses": 0
+        },
+        "raw_2^-3": {
+          "calls": 505,
+          "wins": 91,
+          "misses": 0
+        },
+        "raw_2^3": {
+          "calls": 466,
+          "wins": 91,
+          "misses": 0
+        },
+        "raw_2^-4": {
+          "calls": 512,
+          "wins": 91,
+          "misses": 0
+        },
+        "raw_2^4": {
+          "calls": 452,
+          "wins": 92,
+          "misses": 0
+        },
+        "raw_2^-5": {
+          "calls": 516,
+          "wins": 91,
+          "misses": 0
+        },
+        "raw_2^5": {
+          "calls": 444,
+          "wins": 93,
+          "misses": 0
+        },
+        "raw_2^-6": {
+          "calls": 521,
+          "wins": 90,
+          "misses": 0
+        },
+        "raw_2^6": {
+          "calls": 440,
+          "wins": 93,
+          "misses": 0
+        }
+      }
+    }
+  },
+  "181120": {
+    "selected": {
+      "permanent": "rescue",
+      "reentry": "raw"
+    },
+    "oof": {
+      "permanent": {
+        "raw": {
+          "calls": 638,
+          "wins": 99,
+          "misses": 0
+        },
+        "failure": {
+          "calls": 524,
+          "wins": 100,
+          "misses": 0
+        },
+        "rescue": {
+          "calls": 503,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^-1": {
+          "calls": 637,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^1": {
+          "calls": 639,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^-2": {
+          "calls": 636,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^2": {
+          "calls": 641,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^-3": {
+          "calls": 632,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^3": {
+          "calls": 641,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^-4": {
+          "calls": 630,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^4": {
+          "calls": 641,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^-5": {
+          "calls": 629,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^5": {
+          "calls": 644,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^-6": {
+          "calls": 623,
+          "wins": 99,
+          "misses": 0
+        },
+        "raw_2^6": {
+          "calls": 645,
+          "wins": 99,
+          "misses": 0
+        }
+      },
+      "reentry": {
+        "raw": {
+          "calls": 231,
+          "wins": 103,
+          "misses": 0
+        },
+        "failure": {
+          "calls": 424,
+          "wins": 102,
+          "misses": 0
+        },
+        "rescue": {
+          "calls": 512,
+          "wins": 100,
+          "misses": 0
+        },
+        "raw_2^-1": {
+          "calls": 252,
+          "wins": 103,
+          "misses": 0
+        },
+        "raw_2^1": {
+          "calls": 246,
+          "wins": 103,
+          "misses": 0
+        },
+        "raw_2^-2": {
+          "calls": 271,
+          "wins": 102,
+          "misses": 0
+        },
+        "raw_2^2": {
+          "calls": 261,
+          "wins": 103,
+          "misses": 0
+        },
+        "raw_2^-3": {
+          "calls": 294,
+          "wins": 102,
+          "misses": 0
+        },
+        "raw_2^3": {
+          "calls": 275,
+          "wins": 103,
+          "misses": 0
+        },
+        "raw_2^-4": {
+          "calls": 315,
+          "wins": 100,
+          "misses": 0
+        },
+        "raw_2^4": {
+          "calls": 295,
+          "wins": 103,
+          "misses": 0
+        },
+        "raw_2^-5": {
+          "calls": 328,
+          "wins": 100,
+          "misses": 0
+        },
+        "raw_2^5": {
+          "calls": 320,
+          "wins": 103,
+          "misses": 0
+        },
+        "raw_2^-6": {
+          "calls": 341,
+          "wins": 100,
+          "misses": 0
+        },
+        "raw_2^6": {
+          "calls": 338,
+          "wins": 102,
+          "misses": 0
+        }
+      }
+    }
+  }
+}
