@@ -42,3 +42,5 @@ This supplement replays recorded actions, branch outcomes and model scores. The 
 The restart stress varies the probability of selecting the other legal candidate after returning control and consulting again. It uses recorded native continuations under an imposed substitution rule. The rates describe the simulation. The native ordering audit uses the original actions and outcomes.
 
 The independent native ALFWorld records and their numerical replay are included. End-to-end simulator and model execution requires the original research dependencies described in the native study's README.
+
+[Quantity and progress](quantity_return/) covers the later study of human instructions. The replay rebuilds 16 offer schedules on 2,044 trials, calibrates them and reports the paired results for the 303 reserved trials in `quantity_return.json`. The file includes the separate costs of calibration and deployment, room intervals and the distinction between introducing a handback and moving it earlier.
