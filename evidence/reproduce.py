@@ -79,6 +79,7 @@ def table_inputs(work):
         quantity_return=load(work / "quantity_return.json"),
         progress_return=load(work / "progress_return.json"),
         destination_check=load(work / "destination_check.json"),
+        service_repeat=load(work / "service_repeat.json"),
         native_timing_development=dict(
             raw=timing["raw"],
             calibrated={scorer: {risk: panel["pooled"] for risk, panel in populations.items()}
@@ -157,6 +158,9 @@ def replay_revisions(work, refit):
     run(HERE / "destination_check/replay.py", work,
         "--output", work / "destination_check.json", log_name="destination_check")
     print("Destination checks, language transfer, resource totals and retrospective reuse verified.")
+    run(HERE / "service_repeat/replay.py", work,
+        "--output", work / "service_repeat.json", log_name="service_repeat")
+    print("Paired interpretation repeat and service fingerprint groups verified.")
     if refit:
         run(HERE / "scone/fair_rankers/verify.py", work, "--refit", log_name="ranker_refit")
         fitted = work / "external_refit.json.gz"

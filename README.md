@@ -16,6 +16,8 @@ On [583 further trials](evidence/progress_return/) in familiar rooms, the primar
 
 On [291 held-out human instructions](evidence/destination_check/) for familiar games, the checked rule completed 246 tasks against 224 for the broader rule. Both preserved all 117 actionable reference wins. The destination check itself kept one reference win but gave up three other completions. With a shared full interpreter the timing change yielded 249 wins, and a permissive late return gave 251. The checked rule saved 584 Qwen and 158 Flash calls in deployment. With one full calibration it saved 584 Qwen calls, used 44 additional Flash calls and took 1,120 extra actions.
 
+After a Flash service update, we [repeated interpretation](evidence/service_repeat/) with the same reference actions and thresholds. Checked progress completed 248 tasks against 224. The advantage changed by 0.69 percentage points across runs (95% paired room interval from -1.14 to 2.33). Both policies again retained all 117 actionable reference wins.
+
 ## Reproduce the numerical results
 
 Use Python 3.10 or newer. From the repository root, install NumPy and run the replay.
@@ -45,6 +47,7 @@ python reproduce.py --refit --output-dir refit
 | [`evidence/quantity_return/`](evidence/quantity_return/) | Handback decisions from observed instruction and pickup cues, paired room comparisons, matched offer simulations and complete resource accounts. |
 | [`evidence/progress_return/`](evidence/progress_return/) | Timing and interpreter effort on a further 583 trials, calibration costs, matched offer counts and sensitivity to three transport failures. |
 | [`evidence/destination_check/`](evidence/destination_check/) | Navigation menu checks, held-out human instructions and the cost of sharing calibration. |
+| [`evidence/service_repeat/`](evidence/service_repeat/) | Paired interpreter replication, original expert fingerprint groups and transport sensitivity. |
 | [`experiments/native_alfworld/`](experiments/native_alfworld/) | Original native acquisition, branch policy, and reporting source snapshots with runtime and dependency notes. |
 | [`evidence/`](evidence/) | Complete replay guide, including additional analyses and provenance checks. |
 

@@ -48,3 +48,5 @@ The independent native ALFWorld records and their numerical replay are included.
 [Handback after a confirmed action](progress_return/) compares 27 schedules with three ways of interpreting instructions. The four earlier populations informed development. The further 583 trials test the frozen policies. See `progress_return.json` for the paired results, two calibration accounts, the matched allocation experiment and the sensitivity to empty provider responses. The prespecified adaptive rule exceeded its observed loss target. The comparison at fixed interpreter effort met it.
 
 [Checking the proposed destination](destination_check/) tests 291 human instructions on games previously used with template goals. See `destination_check.json` for the four rejected offers, the ten comparisons and the trade-off between deployment and calibration costs. The five-sample reuse calculation includes development data.
+
+[Repeating the interpretations](service_repeat/) holds the same 291 tasks and all reference actions fixed across a provider update. See `service_repeat.json` for reference fingerprint groups, decision changes and bounds for two empty responses.
