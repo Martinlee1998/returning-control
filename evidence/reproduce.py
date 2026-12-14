@@ -77,6 +77,8 @@ def table_inputs(work):
         native_timing_pilot=load(work / "native_timing_pilot.json"),
         native_rescue_timing=load(work / "native_rescue_timing.json"),
         quantity_return=load(work / "quantity_return.json"),
+        progress_return=load(work / "progress_return.json"),
+        destination_check=load(work / "destination_check.json"),
         native_timing_development=dict(
             raw=timing["raw"],
             calibrated={scorer: {risk: panel["pooled"] for risk, panel in populations.items()}
@@ -149,6 +151,12 @@ def replay_revisions(work, refit):
     run(HERE / "quantity_return/replay.py", work,
         "--output", work / "quantity_return.json", log_name="quantity_return")
     print("Quantity and progress offers, cutoffs and paired room comparisons reproduced.")
+    run(HERE / "progress_return/replay.py", work,
+        "--output", work / "progress_return.json", log_name="progress_return")
+    print("Progress, interpreter effort, matched offers and transport sensitivity verified.")
+    run(HERE / "destination_check/replay.py", work,
+        "--output", work / "destination_check.json", log_name="destination_check")
+    print("Destination checks, language transfer, resource totals and retrospective reuse verified.")
     if refit:
         run(HERE / "scone/fair_rankers/verify.py", work, "--refit", log_name="ranker_refit")
         fitted = work / "external_refit.json.gz"

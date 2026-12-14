@@ -12,6 +12,10 @@ A paired rescue-timing study then acquired 540 native paths on 180 sampled devel
 
 On 303 additional trials with human instructions, the [quantity and progress rule](evidence/quantity_return/) completed 219 tasks compared with 208 under the grammar schedule. Both lost the same reference win in 267 opportunities. The eleven gains came from eleven familiar rooms and all involved tasks where the grammar schedule would have kept control. Ten required moving two objects. Including calibration, the new rule saved 123 Flash and 452 Qwen calls and required 271 more simulator actions. A partial-parse alternative completed 214 tasks and a broader plural rule completed 220.
 
+On [583 further trials](evidence/progress_return/) in familiar rooms, the primary adaptive policy completed 410 tasks against 341 for the broader rule. It lost four reference successes in 566 opportunities, exceeding the 0.5% target. Changing the handback rule alone while retaining full interpretation yielded 418 completions and one lost reference success. This saved 2,203 Qwen calls and 265 Flash calls including full calibration. Longer translations added $0.42 at uncached rates, and the simulator executed 744 more actions. A more permissive handback at command 20 completed 417 tasks.
+
+On [291 held-out human instructions](evidence/destination_check/) for familiar games, the checked rule completed 246 tasks against 224 for the broader rule. Both preserved all 117 actionable reference wins. The destination check itself kept one reference win but gave up three other completions. With a shared full interpreter the timing change yielded 249 wins, and a permissive late return gave 251. The checked rule saved 584 Qwen and 158 Flash calls in deployment. With one full calibration it saved 584 Qwen calls, used 44 additional Flash calls and took 1,120 extra actions.
+
 ## Reproduce the numerical results
 
 Use Python 3.10 or newer. From the repository root, install NumPy and run the replay.
@@ -39,6 +43,8 @@ python reproduce.py --refit --output-dir refit
 | [`evidence/alfworld/`](evidence/alfworld/) and [`evidence/native_interactive/`](evidence/native_interactive/) | Household crossover and independent native studies, reset controls, logical cost ledgers and a frozen public-observation receiver with a recorded action fixture. |
 | [`evidence/native_development/`](evidence/native_development/) | Public-state and training-budget comparisons, exact ordered acquisition, handback and rescue timing, and learned whole-policy control with independent numerical replays. |
 | [`evidence/quantity_return/`](evidence/quantity_return/) | Handback decisions from observed instruction and pickup cues, paired room comparisons, matched offer simulations and complete resource accounts. |
+| [`evidence/progress_return/`](evidence/progress_return/) | Timing and interpreter effort on a further 583 trials, calibration costs, matched offer counts and sensitivity to three transport failures. |
+| [`evidence/destination_check/`](evidence/destination_check/) | Navigation menu checks, held-out human instructions and the cost of sharing calibration. |
 | [`experiments/native_alfworld/`](experiments/native_alfworld/) | Original native acquisition, branch policy, and reporting source snapshots with runtime and dependency notes. |
 | [`evidence/`](evidence/) | Complete replay guide, including additional analyses and provenance checks. |
 
