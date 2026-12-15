@@ -18,6 +18,8 @@ On [291 held-out human instructions](evidence/destination_check/) for familiar g
 
 After a Flash service update, we [repeated interpretation](evidence/service_repeat/) with the same reference actions and thresholds. Checked progress completed 248 tasks against 224. The advantage changed by 0.69 percentage points across runs (95% paired room interval from -1.14 to 2.33). Both policies again retained all 117 actionable reference wins.
 
+With [second descriptions of all 2,341 games](evidence/second_instruction/), checked progress completed 1,795 tasks against 1,590, but lost 11 reference wins in 2,154 opportunities. The observed 0.5% criterion allowed ten. Holding the full interpreter fixed, progress completed 1,842 tasks, lost nine reference wins and saved 6,849 Qwen and 1,519 Flash calls including calibration. The uncached Flash bill increased by $0.089.
+
 ## Reproduce the numerical results
 
 Use Python 3.10 or newer. From the repository root, install NumPy and run the replay.
@@ -48,6 +50,7 @@ python reproduce.py --refit --output-dir refit
 | [`evidence/progress_return/`](evidence/progress_return/) | Timing and interpreter effort on a further 583 trials, calibration costs, matched offer counts and sensitivity to three transport failures. |
 | [`evidence/destination_check/`](evidence/destination_check/) | Navigation menu checks, held-out human instructions and the cost of sharing calibration. |
 | [`evidence/service_repeat/`](evidence/service_repeat/) | Paired interpreter replication, original expert fingerprint groups and transport sensitivity. |
+| [`evidence/second_instruction/`](evidence/second_instruction/) | Second descriptions, all five cohorts, matched room intervals and sensitivity to six disrupted calls. |
 | [`experiments/native_alfworld/`](experiments/native_alfworld/) | Original native acquisition, branch policy, and reporting source snapshots with runtime and dependency notes. |
 | [`evidence/`](evidence/) | Complete replay guide, including additional analyses and provenance checks. |
 
