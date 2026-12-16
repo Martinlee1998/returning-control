@@ -20,6 +20,8 @@ After a Flash service update, we [repeated interpretation](evidence/service_repe
 
 With [second descriptions of all 2,341 games](evidence/second_instruction/), checked progress completed 1,795 tasks against 1,590, but lost 11 reference wins in 2,154 opportunities. The observed 0.5% criterion allowed ten. Holding the full interpreter fixed, progress completed 1,842 tasks, lost nine reference wins and saved 6,849 Qwen and 1,519 Flash calls including calibration. The uncached Flash bill increased by $0.089.
 
+On the [third descriptions](evidence/confirmed_return/), the same cascade interpreter served both timing rules. Progress completed 1,805 games against 1,570 and saved 7,985 Qwen calls, 1,495 Flash calls, 1,857 actions and $0.222 at uncached rates, including calibration. It lost 15 reference successes among 2,156 opportunities. Broad lost 13. The limit was ten.
+
 ## Reproduce the numerical results
 
 Use Python 3.10 or newer. From the repository root, install NumPy and run the replay.
@@ -51,6 +53,7 @@ python reproduce.py --refit --output-dir refit
 | [`evidence/destination_check/`](evidence/destination_check/) | Navigation menu checks, held-out human instructions and the cost of sharing calibration. |
 | [`evidence/service_repeat/`](evidence/service_repeat/) | Paired interpreter replication, original expert fingerprint groups and transport sensitivity. |
 | [`evidence/second_instruction/`](evidence/second_instruction/) | Second descriptions, all five cohorts, matched room intervals and sensitivity to six disrupted calls. |
+| [`evidence/confirmed_return/`](evidence/confirmed_return/) | Third descriptions, paired timing rules using the same interpreter, costs and two empty responses. |
 | [`experiments/native_alfworld/`](experiments/native_alfworld/) | Original native acquisition, branch policy, and reporting source snapshots with runtime and dependency notes. |
 | [`evidence/`](evidence/) | Complete replay guide, including additional analyses and provenance checks. |
 

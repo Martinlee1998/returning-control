@@ -81,6 +81,7 @@ def table_inputs(work):
         destination_check=load(work / "destination_check.json"),
         service_repeat=load(work / "service_repeat.json"),
         second_instruction=load(work / "second_instruction.json"),
+        confirmed_return=load(work / "confirmed_return.json"),
         native_timing_development=dict(
             raw=timing["raw"],
             calibrated={scorer: {risk: panel["pooled"] for risk, panel in populations.items()}
@@ -165,6 +166,9 @@ def replay_revisions(work, refit):
     run(HERE / "second_instruction/replay.py", work,
         "--output", work / "second_instruction.json", log_name="second_instruction")
     print("Second instructions, calibration costs, transport bounds and fixed-interpreter comparison verified.")
+    run(HERE / "confirmed_return/replay.py", work,
+        "--output", work / "confirmed_return.json", log_name="confirmed_return")
+    print("Third descriptions, cascade routing, paired outcomes and calibration accounts verified.")
     if refit:
         run(HERE / "scone/fair_rankers/verify.py", work, "--refit", log_name="ranker_refit")
         fitted = work / "external_refit.json.gz"

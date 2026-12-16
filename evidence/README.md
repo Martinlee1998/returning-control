@@ -52,3 +52,5 @@ The independent native ALFWorld records and their numerical replay are included.
 [Repeating the interpretations](service_repeat/) holds the same 291 tasks and all reference actions fixed across a provider update. See `service_repeat.json` for reference fingerprint groups, decision changes and bounds for two empty responses.
 
 [Second human instructions](second_instruction/) reruns all five samples from reset. The primary comparison exceeded its loss target by one. The last comparison isolates timing at fixed interpreter effort. See `second_instruction.json`.
+
+[Third human instructions](confirmed_return/) use a shared interpreter to compare progress and broad. Progress gained 235 completions and reduced all four primary costs. Both policies lost more reference wins than the observed 0.5% criterion allowed. See `confirmed_return.json`.
