@@ -24,6 +24,8 @@ On the [third descriptions](evidence/confirmed_return/), the same cascade interp
 
 The [5080 study](evidence/platform_return/) repeated calibration and deployment from the original descriptions of familiar games. Accounting for the amount of search left to do gave 1,218 completions against 1,190 for progress and lost three reference wins in 1,529 opportunities. Search used fewer calls and actions and saved $0.053 at uncached rates, including calibration.
 
+On [second descriptions of those 1,692 games](evidence/search_handoff/), the 4080 run gave 1,404 completions for search and 1,363 for progress. Search improved all four cost totals. It lost nine reference successes in 1,526 opportunities, two above the limit. Progress lost twelve.
+
 ## Reproduce the numerical results
 
 Use Python 3.10 or newer. From the repository root, install NumPy and run the replay.
@@ -57,6 +59,7 @@ python reproduce.py --refit --output-dir refit
 | [`evidence/second_instruction/`](evidence/second_instruction/) | Second descriptions, all five cohorts, matched room intervals and sensitivity to six disrupted calls. |
 | [`evidence/confirmed_return/`](evidence/confirmed_return/) | Third descriptions, paired timing rules using the same interpreter, costs and two empty responses. |
 | [`evidence/platform_return/`](evidence/platform_return/) | First descriptions on a second system, independent calibration and four timing rules. |
+| [`evidence/search_handoff/`](evidence/search_handoff/) | Second descriptions, search decisions, 37 timing rules and one empty response. |
 | [`experiments/native_alfworld/`](experiments/native_alfworld/) | Original native acquisition, branch policy, and reporting source snapshots with runtime and dependency notes. |
 | [`evidence/`](evidence/) | Complete replay guide, including additional analyses and provenance checks. |
 

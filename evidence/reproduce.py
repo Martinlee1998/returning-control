@@ -83,6 +83,7 @@ def table_inputs(work):
         second_instruction=load(work / "second_instruction.json"),
         confirmed_return=load(work / "confirmed_return.json"),
         platform_return=load(work / "platform_return.json"),
+        search_handoff=load(work / "search_handoff.json"),
         native_timing_development=dict(
             raw=timing["raw"],
             calibrated={scorer: {risk: panel["pooled"] for risk, panel in populations.items()}
@@ -173,6 +174,9 @@ def replay_revisions(work, refit):
     run(HERE / "platform_return/replay.py", work,
         "--output", work / "platform_return.json", log_name="platform_return")
     print("First descriptions, new calibration, search and progress on the 5080 verified.")
+    run(HERE / "search_handoff/replay.py", work,
+        "--output", work / "search_handoff.json", log_name="search_handoff")
+    print("Second descriptions on the transfer games, search decisions, room comparisons and charges verified.")
     if refit:
         run(HERE / "scone/fair_rankers/verify.py", work, "--refit", log_name="ranker_refit")
         fitted = work / "external_refit.json.gz"
