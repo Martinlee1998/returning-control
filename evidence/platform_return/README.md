@@ -1,0 +1,11 @@
+# Search before handback on the 5080
+
+Run `python -B replay.py --output report.json` with Python 3.10 or later and NumPy. The adjacent `platform.npz` contains numerical observations only. Rows 1 through 577 are calibration runs. The remaining 1,692 rows cover the original first descriptions of familiar training games, grouped by historical sample and room overlap. The shared receiver was developed in part on games in the smaller historical sample. The second descriptions were evaluated separately.
+
+Each decision uses the same two-stage interpreter. The search rule can decline a handback, return after the first expert action or wait until command 20. Progress is the primary comparator. A broader timing rule and a more permissive late return provide two additional comparisons. For each rule the script learns its cutoff on the 577 calibration games, evaluates the selected continuation, and charges for previews, commands and model calls. The inputs are the observed candidate decisions, scores, native outcomes and costs. They support numerical replay from those candidates onward. The raw instructions, model generations, private billing receipts and simulator are outside this package.
+
+Search and progress shared a cutoff of 0.097726939 on non-repeated states. Search won 55 paired games and lost 27, for 1,218 completions against 1,190. The room interval for the difference was 0.49 to 2.89 percentage points. Search lost three reference successes in 1,529 opportunities. Progress lost eight. The fixed observed limit allowed seven.
+
+With one exhaustive calibration per policy, search used 759 fewer Qwen calls, 384 fewer Flash calls and 692 fewer actions. Uncached peak charges fell by USD 0.05342. The room intervals for the Flash call and charge differences include zero. Output grew by 11,542 Flash tokens and the controller used an extra 0.46 CPU seconds. Search completed three more games than permissive late return, with a room interval spanning zero. That comparator lost 11 reference successes. Hardware, inference software and service time are bundled in this run.
+
+In `report.json`, see `cuts`, `arms`, `comparisons`, `cases`, `groups` and `criteria`. Case identifiers are one-based positions. The complete numerical report matched the archived run after mapping identifiers to row numbers.

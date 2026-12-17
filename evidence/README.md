@@ -54,3 +54,5 @@ The independent native ALFWorld records and their numerical replay are included.
 [Second human instructions](second_instruction/) reruns all five samples from reset. The primary comparison exceeded its loss target by one. The last comparison isolates timing at fixed interpreter effort. See `second_instruction.json`.
 
 [Third human instructions](confirmed_return/) use a shared interpreter to compare progress and broad. Progress gained 235 completions and reduced all four primary costs. Both policies lost more reference wins than the observed 0.5% criterion allowed. See `confirmed_return.json`.
+
+[Platform sensitivity](platform_return/) uses 577 calibration and 1,692 deployment games with their original descriptions. Search gained 28 completions over progress and lost three reference wins in 1,529 opportunities. See `platform_return.json` for the four policies, rooms and costs.
