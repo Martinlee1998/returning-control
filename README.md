@@ -26,6 +26,10 @@ The [5080 study](evidence/platform_return/) repeated calibration and deployment 
 
 On [second descriptions of those 1,692 games](evidence/search_handoff/), the 4080 run gave 1,404 completions for search and 1,363 for progress. Search improved all four cost totals. It lost nine reference successes in 1,526 opportunities, two above the limit. Progress lost twelve.
 
+With [third descriptions on the 5080](evidence/replication_return/), search completed 1,160 tasks and progress completed 1,139. Search met the loss limit exactly. The saving of USD 0.0073 at uncached peak prices disappeared at recorded cache and time rates. These games and the calibration are shared with the first-description run.
+
+[Allowing more time for two deliveries](evidence/quantity_search/) gained four completions on the 4080 relative to the same rule without the quantity distinction. Requiring a listed destination cost twelve against the original search rule. The variant missed the joint criterion on both systems.
+
 ## Reproduce the numerical results
 
 Use Python 3.10 or newer. From the repository root, install NumPy and run the replay.
@@ -60,6 +64,8 @@ python reproduce.py --refit --output-dir refit
 | [`evidence/confirmed_return/`](evidence/confirmed_return/) | Third descriptions, paired timing rules using the same interpreter, costs and two empty responses. |
 | [`evidence/platform_return/`](evidence/platform_return/) | First descriptions on a second system, independent calibration and four timing rules. |
 | [`evidence/search_handoff/`](evidence/search_handoff/) | Second descriptions, search decisions, 37 timing rules and one empty response. |
+| [`evidence/replication_return/`](evidence/replication_return/) | Fixed 5080 calibration on third descriptions, historical groups and prices. |
+| [`evidence/quantity_search/`](evidence/quantity_search/) | Quantity and destination checks, nine timing rules and matched outcomes. |
 | [`experiments/native_alfworld/`](experiments/native_alfworld/) | Original native acquisition, branch policy, and reporting source snapshots with runtime and dependency notes. |
 | [`evidence/`](evidence/) | Complete replay guide, including additional analyses and provenance checks. |
 

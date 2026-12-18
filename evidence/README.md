@@ -58,3 +58,7 @@ The independent native ALFWorld records and their numerical replay are included.
 [Platform sensitivity](platform_return/) uses 577 calibration and 1,692 deployment games with their original descriptions. Search gained 28 completions over progress and lost three reference wins in 1,529 opportunities. See `platform_return.json` for the four policies, rooms and costs.
 
 [Second descriptions on the transfer games](search_handoff/) compare search with progress on the 4080. The new rule gained 41 completions and reduced the four costs, but lost nine reference successes where seven were allowed. See `search_handoff.json` for the 37 timings and the transport sensitivity calculation.
+
+The [fixed-cutoff replication](replication_return/) uses third descriptions of the same 1,692 games and the original 5080 calibration. Search gained 21 completions relative to progress, lost seven reference successes in 1,530 opportunities and reduced all four cost totals at peak prices. At recorded cache and time rates it cost USD 0.0051 more.
+
+The [quantity comparison](quantity_search/) tests whether an earlier handback helps a program making two deliveries. The 4080 comparison gained 17 completions relative to progress but missed the loss criterion. A separate analysis of the 5080 replication gained 14. Both room intervals include zero. The matched analysis links the three runs by game and checks repeated instructions.

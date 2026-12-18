@@ -84,6 +84,9 @@ def table_inputs(work):
         confirmed_return=load(work / "confirmed_return.json"),
         platform_return=load(work / "platform_return.json"),
         search_handoff=load(work / "search_handoff.json"),
+        replication_return=load(work / "replication_return.json"),
+        quantity_search=load(work / "quantity_search.json"),
+        matched_search=load(work / "matched_search.json"),
         native_timing_development=dict(
             raw=timing["raw"],
             calibrated={scorer: {risk: panel["pooled"] for risk, panel in populations.items()}
@@ -177,6 +180,16 @@ def replay_revisions(work, refit):
     run(HERE / "search_handoff/replay.py", work,
         "--output", work / "search_handoff.json", log_name="search_handoff")
     print("Second descriptions on the transfer games, search decisions, room comparisons and charges verified.")
+    run(HERE / "replication_return/replay.py", work,
+        "--output", work / "replication_return.json", log_name="replication_return")
+    print("Third descriptions with the first 5080 calibration, paired outcomes and costs verified.")
+    run(HERE / "quantity_search/replay.py", work,
+        "--output", work / "quantity_search.json", log_name="quantity_search")
+    run(HERE / "quantity_search/paired.py", work,
+        work / "platform_return.json", work / "replication_return.json",
+        work / "quantity_search.json", "--output", work / "matched_search.json",
+        log_name="matched_search")
+    print("Quantity rule and matched language and system comparisons verified.")
     if refit:
         run(HERE / "scone/fair_rankers/verify.py", work, "--refit", log_name="ranker_refit")
         fitted = work / "external_refit.json.gz"
